@@ -23,6 +23,7 @@ import analysis_scores
 import analysis_text
 import analysis_turnover
 import analysis_waves
+import build_briefings
 import build_dashboard
 import generate_survey
 import tool_reference
@@ -105,6 +106,12 @@ reported alongside, so the reader can see all three agree on the top of the list
 means and intervals, but do not claim statistical significance and are not adjusted for
 multiple comparisons. The company mean includes the teams being compared.
 
+**Manager briefings.** The one-page-per-team pack is the exception: it does tell a manager where the team differs
+from the company, so its intervals are adjusted. Each is a t interval on the team's respondents, Bonferroni-corrected
+over the nine lines of a page, so a page calls a difference by chance about one time in ten. Shuffling respondents
+across teams at random, which leaves only chance differences, the pack flags about one page in seven: five to twelve
+answers are lumpy, and the correction is close rather than exact. No item-level results or comments appear.
+
 {TEXT_LIMIT}
 
 **Limits.** One survey, one moment, one organisation. Cross-sectional data cannot establish
@@ -138,6 +145,9 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
     REPORT.write_text(HEADER + body + FOOTER, encoding="utf-8")
     figures = sorted((OUTPUT / "figures").glob("*.svg"))
     print(f"     reports/survey_report.md  ({REPORT.stat().st_size / 1024:.0f} KB)")
+    if generate_synthetic:            # one page per team names teams: the synthetic demo only, never local mode
+        pack = build_briefings.build()
+        print(f"     deliverables/manager_briefings.html  ({pack['shown']} of {pack['teams']} teams)")
     print(f"     reports/figures/          ({len(figures)} charts)")
 
     if write_dashboard:

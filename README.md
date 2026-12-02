@@ -73,6 +73,21 @@ python3 tools/build_workbook.py
 excel-twin recalc deliverables/engagement_survey.xlsx build/ && excel-twin check build/engagement_survey.xlsx
 ```
 
+## The manager briefing pack
+
+[`deliverables/manager_briefings.html`](deliverables/manager_briefings.html): one printable page per team for the
+conversation after the survey. Each page answers the three questions a manager has: where the team stands against
+the company, what to keep, and what to work on first, with two questions to open the discussion for each priority.
+
+- **Only differences the data can carry.** A line says *above* or *below* the company only when the team's interval
+  leaves the company figure out; the intervals are sized for the whole page, so chance alone calls a difference on
+  about one page in ten. Shuffling respondents across teams checks it: about one in seven, which the page's limits
+  say. 114 of the 144 teams with results differ from the company somewhere; the rest are told so plainly.
+- **Priorities that matter.** What to work on weighs each gap by how much that dimension drives engagement across
+  the company (the relative weights of section 2).
+- **Confidentiality.** No item-level results and no comments; the 5 teams with fewer than five answers get a page
+  that shows nothing and says why.
+
 ## Analyse a survey locally
 
 The public workflow above regenerates only the synthetic demo. For a private CSV export,
@@ -250,6 +265,7 @@ correlation matrix.
 │   ├── analysis_drivers.py       module 2 - key driver analysis
 │   ├── analysis_text.py          module 3 - free text, scored before it is believed
 │   ├── build_dashboard.py        payload + HTML + JS for the dashboard
+│   ├── build_briefings.py        one printable page per team: deliverables/manager_briefings.html
 │   ├── run_all.py                synthetic demo pipeline
 │   └── local_run.py              validated local CSV workflow
 ├── data/                         generated CSVs + data dictionary
