@@ -148,6 +148,7 @@ th{font-weight:600;font-size:12px;color:var(--muted)}td.n{text-align:right;font-
 .above{color:var(--good);font-weight:600}.below{color:var(--bad);font-weight:600}.in{color:var(--muted)}
 .box{background:var(--soft);border-radius:10px;padding:10px 14px;margin:8px 0}
 ul{margin:4px 0 4px 18px;padding:0}.legend{font-size:12px}
+.scroll{overflow-x:auto}
 @media print{main{padding:0;max-width:none}.page{page-break-before:always;margin-top:0;border-top:none}
 .index{page-break-after:always}a{color:inherit;text-decoration:none}}
 """
@@ -191,8 +192,8 @@ def page(b: dict) -> str:
     return (head +
             f'<p><b>Engagement: {eng["score"]:.0%} favourable</b> (interval {eng["lo"]:.0%} to {eng["hi"]:.0%}), '
             f'company {eng["company"]:.0%}: {_status(eng["status"]).lower()}.</p>'
-            '<table><thead><tr><th>Dimension</th><th>Team</th><th>Interval · ● team · | company</th>'
-            '<th>Company</th><th>Reading</th></tr></thead><tbody>' + rows + "</tbody></table>" + caution +
+            '<div class="scroll" tabindex="0" role="region" aria-label="Dimensions against the company"><table><thead><tr><th>Dimension</th><th>Team</th><th>Interval · ● team · | company</th>'
+            '<th>Company</th><th>Reading</th></tr></thead><tbody>' + rows + "</tbody></table></div>" + caution +
             f'<h3>Keep doing</h3><ul>{keep}</ul><h3>Work on first</h3><ul>{work}</ul>'
             '<h3>Agreed with the team</h3><div class="box">Action: ______________________ · Owner: __________ · '
             "By: __________ · How we will know: ______________________</div></section>")
@@ -221,8 +222,9 @@ def build() -> dict:
         "company out. "
         "Priorities weigh each gap by how much the dimension drives engagement across the company. No item-level "
         "results and no comments are shown.</p>"
-        '<table><thead><tr><th>Team</th><th>Department</th><th>Country</th><th>Answered</th><th>Engagement</th>'
-        f"<th>Reading</th></tr></thead><tbody>{index}</tbody></table></section>"
+        '<div class="scroll" tabindex="0" role="region" aria-label="All teams"><table><thead><tr><th>Team</th>'
+        '<th>Department</th><th>Country</th><th>Answered</th><th>Engagement</th>'
+        f"<th>Reading</th></tr></thead><tbody>{index}</tbody></table></div></section>"
         + "".join(page(b) for b in bs) + "</main></body></html>\n")
     OUT.parent.mkdir(exist_ok=True)
     OUT.write_text(doc, encoding="utf-8")
