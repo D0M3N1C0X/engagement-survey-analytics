@@ -19,11 +19,23 @@ from __future__ import annotations
 import random
 
 import viz
-from statlib import mean, pearson, quantile, relative_weights, ols_standardised
-from surveylib import (DIMENSION_ORDER, FIGURES, dimension_score, driver_items,
-                       engagement_index, group_by, load_instrument,
-                       load_responses, md_table, outcome_items, pct,
-                       respondent_dimension_means, respondent_favourable, respondents)
+from statlib import mean, ols_standardised, pearson, quantile, relative_weights
+from surveylib import (
+    DIMENSION_ORDER,
+    FIGURES,
+    dimension_score,
+    driver_items,
+    engagement_index,
+    group_by,
+    load_instrument,
+    load_responses,
+    md_table,
+    outcome_items,
+    pct,
+    respondent_dimension_means,
+    respondent_favourable,
+    respondents,
+)
 
 BOOTSTRAP_REPS = 120
 BOOTSTRAP_SEED = 11
@@ -135,7 +147,7 @@ def run() -> str:
     # teams that score well on the top driver from the teams that do not.
     top = table[0]["dimension"]
     team_rows = []
-    for team_id, group in group_by(answered, "team_id").items():
+    for _team_id, group in group_by(answered, "team_id").items():
         if len(group) < 10:
             continue
         driver_rates = [value for r in group
@@ -197,7 +209,7 @@ def run() -> str:
         "",
         "### The priority quadrant",
         "",
-        f"High impact and a low score is the only quadrant that earns investment: "
+        "High impact and a low score is the only quadrant that earns investment: "
         + ", ".join(f"**{t['dimension']}** ({t['weight']:.0%} impact, "
                     f"{pct(t['favourable'])} favourable)" for t in priorities) + ".",
         "",

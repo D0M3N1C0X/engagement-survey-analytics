@@ -26,7 +26,7 @@ import analysis_waves
 import build_dashboard
 import generate_survey
 import tool_reference
-from surveylib import FIELD_WINDOW, MIN_GROUP, OUTPUT, PRIVATE_MODE, ROOT, SURVEY_NAME, md_text
+from surveylib import FIELD_WINDOW, MIN_GROUP, OUTPUT, PRIVATE_MODE, SURVEY_NAME, md_text
 
 REPORT = OUTPUT / "survey_report.md"
 

@@ -19,9 +19,20 @@ import csv
 import math
 
 import viz
-from statlib import mean, poisson_regression, two_sided_p
-from surveylib import (DATA, FIGURES, MIN_GROUP, driver_items, group_by, load_instrument, load_responses, load_teams,
-                       md_table, outcome_items, respondent_favourable)
+from statlib import mean, poisson_regression
+from surveylib import (
+    DATA,
+    FIGURES,
+    MIN_GROUP,
+    driver_items,
+    group_by,
+    load_instrument,
+    load_responses,
+    load_teams,
+    md_table,
+    outcome_items,
+    respondent_favourable,
+)
 
 FOLLOWUP = DATA / "team_followup.csv"
 PER = 0.10            # rate ratios are quoted per 10 points of favourable score
@@ -50,7 +61,7 @@ def team_frame() -> tuple[list[dict], dict]:
             left_out["headcount"] += f["headcount"]
             left_out["exits"] += f["exits"]
             continue
-        score = lambda items: mean([v for r in answered if (v := respondent_favourable(r, items)) is not None])
+        score = lambda items, answered=answered: mean([v for r in answered if (v := respondent_favourable(r, items)) is not None])
         frame.append({"team_id": team_id, "department": teams[team_id]["department"],
                       "headcount": f["headcount"], "exits": f["exits"], "responded": len(answered),
                       "response_rate": len(answered) / len(members), "engagement": score(outcome),
@@ -86,7 +97,7 @@ def top_driver() -> str:
     columns, y, _ = analysis_drivers.build_matrix([r for r in rows if r["responded"]], dims, outcome_items(instrument))
     from statlib import relative_weights
     weights, _ = relative_weights(columns, y)
-    return max(zip(analysis_drivers.DIMENSION_ORDER, weights), key=lambda t: t[1])[0]
+    return max(zip(analysis_drivers.DIMENSION_ORDER, weights, strict=True), key=lambda t: t[1])[0]
 
 
 def quartiles(frame: list[dict]) -> list[dict]:
@@ -120,7 +131,7 @@ def run() -> str:
     # the fitted rate across the range of team engagement, departments at their average mix
     b0, b1 = main["coef"][0], main["coef"][1]
     mix = [sum(t["department"] == d for t in frame) / len(frame) for d in sorted({t["department"] for t in frame})[1:]]
-    base = b0 + sum(c * m for c, m in zip(main["coef"][2:], mix))
+    base = b0 + sum(c * m for c, m in zip(main["coef"][2:], mix, strict=True))
     curve = [(x / 100, math.exp(base + b1 * (x / 100) / PER)) for x in range(10, 96, 5)]
     viz.team_scatter(FIGURES / "07_team_engagement_vs_exits.svg",
                      [t["engagement"] for t in frame], [t["exits"] / t["headcount"] for t in frame],
@@ -148,7 +159,7 @@ def run() -> str:
         "",
         md_table(["Teams by engagement", "Score range", "Teams", "Employees", "Resigned", "Rate"],
                  [[name, f"{r['low']:.0%}-{r['high']:.0%}", str(r["teams"]), f"{r['headcount']:,}", str(r["exits"]),
-                   f"{r['rate']:.1%}"] for name, r in zip(["Lowest quarter", "Second", "Third", "Highest quarter"], q)],
+                   f"{r['rate']:.1%}"] for name, r in zip(["Lowest quarter", "Second", "Third", "Highest quarter"], q, strict=True)],
                  align="lrrrrr"),
         "",
         f"**The lowest-scoring quarter of teams lost {bottom['rate']:.1%} of its people in a year; the highest, "

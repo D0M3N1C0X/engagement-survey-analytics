@@ -17,11 +17,31 @@ from __future__ import annotations
 
 import viz
 from statlib import bootstrap_mean_interval, quantile
-from surveylib import (DIMENSION_ORDER, FIELD_WINDOW, FIGURES, MIN_GROUP, PRIVATE_MODE, SURVEY_NAME,
-                       dimension_score, driver_items, enps, group_by,
-                       load_instrument, load_responses, load_teams, md_table, md_text, outcome_items,
-                       pct, reportable, representation_gap, respondent_favourable,
-                       respondents, response_rate, segment_comparison)
+from surveylib import (
+    DIMENSION_ORDER,
+    FIELD_WINDOW,
+    FIGURES,
+    MIN_GROUP,
+    PRIVATE_MODE,
+    SURVEY_NAME,
+    dimension_score,
+    driver_items,
+    enps,
+    group_by,
+    load_instrument,
+    load_responses,
+    load_teams,
+    md_table,
+    md_text,
+    outcome_items,
+    pct,
+    reportable,
+    representation_gap,
+    respondent_favourable,
+    respondents,
+    response_rate,
+    segment_comparison,
+)
 
 
 def enps_verdict(net: dict) -> str:
@@ -222,7 +242,7 @@ def run() -> str:
 
     # ---- narrative ------------------------------------------------------
     md = [
-        f"## 1. Participation and scores",
+        "## 1. Participation and scores",
         "",
         f"**{md_text(SURVEY_NAME)}** ran {md_text(FIELD_WINDOW)}. **{len(answered):,} of {len(rows):,}** "
         f"employees responded - **{pct(overall_rate, 1)}** "

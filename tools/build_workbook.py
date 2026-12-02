@@ -30,8 +30,16 @@ sys.path.insert(0, str(ROOT / "src"))
 
 import analysis_turnover as turn  # noqa: E402
 from statlib import mean  # noqa: E402
-from surveylib import (DIMENSION_ORDER, MIN_GROUP, driver_items, enps, load_instrument, load_responses,  # noqa: E402
-                       outcome_items, respondent_favourable)
+from surveylib import (  # noqa: E402
+    DIMENSION_ORDER,
+    MIN_GROUP,
+    driver_items,
+    enps,
+    load_instrument,
+    load_responses,
+    outcome_items,
+    respondent_favourable,
+)
 
 OUT = ROOT / "deliverables" / "engagement_survey.xlsx"
 BLUE, GREEN, INK, MUTED = "0B57D0", "137333", "1D1D1F", "6E6E73"
@@ -100,7 +108,7 @@ class Builder:
             values += [row[i] for i in self.items]
             for i, v in enumerate(values):
                 ws.cell(row=r, column=i + 1, value=v).font = Font(color=BLUE)
-            for k, (name, items) in enumerate(self.sets.items()):
+            for k, (_name, items) in enumerate(self.sets.items()):
                 first, last = self.cols[items[0]], self.cols[items[-1]]
                 rngr = f"{first}{r}:{last}{r}"
                 ws.cell(row=r, column=len(BASE) + len(self.items) + k + 1,

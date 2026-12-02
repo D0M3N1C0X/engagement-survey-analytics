@@ -17,6 +17,7 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter, defaultdict
+from itertools import pairwise
 
 TOKEN_RE = re.compile(r"[a-z][a-z'\-]+")
 
@@ -76,7 +77,7 @@ def tokenize(text: str, drop_stopwords: bool = True) -> list[str]:
 
 
 def bigrams(tokens: list[str]) -> list[str]:
-    return [f"{a} {b}" for a, b in zip(tokens, tokens[1:])]
+    return [f"{a} {b}" for a, b in pairwise(tokens)]
 
 
 SENTENCE_SPLIT = re.compile(r"[.;:!?]")
@@ -95,7 +96,7 @@ def content_bigrams(text: str) -> list[str]:
     out = []
     for sentence in SENTENCE_SPLIT.split(text.lower()):
         words = TOKEN_RE.findall(sentence)
-        for first, second in zip(words, words[1:]):
+        for first, second in pairwise(words):
             if first in STOPWORDS or second in STOPWORDS:
                 continue
             a, b = normalise(first), normalise(second)
@@ -203,7 +204,7 @@ _NEGATIVE_RAW = {
     "delay", "delays", "chaos", "shortage", "excuse", "backlog", "waiting", "waste",
     "pointless", "stress", "stressed", "exhausted", "micromanage", "favouritism",
     "blocked", "stuck", "silo", "twice", "longer", "chaotic", "excluded", "refuse",
-    "exhausting", "overwhelmed", "unsustainable", "understaffing",
+    "exhausting", "overwhelmed", "understaffing",
 }
 
 # Both lexicons are stored in the same normalised form the tokeniser produces.
