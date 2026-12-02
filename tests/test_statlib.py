@@ -56,7 +56,7 @@ class LinearAlgebra(unittest.TestCase):
         a = [[4.0, 1.0, 0.5], [1.0, 3.0, 0.2], [0.5, 0.2, 2.0]]
         values, vectors = statlib.jacobi_eigen(a)
         lam = [[values[i] if i == j else 0.0 for j in range(3)] for i in range(3)]
-        back = statlib.matmul(statlib.matmul(vectors, lam), [list(r) for r in zip(*vectors)])
+        back = statlib.matmul(statlib.matmul(vectors, lam), [list(r) for r in zip(*vectors, strict=True)])
         for i in range(3):
             for j in range(3):
                 self.assertAlmostEqual(back[i][j], a[i][j], places=9)
@@ -70,7 +70,7 @@ class RelativeWeights(unittest.TestCase):
         recognition = [0.7 * m + 0.7 * rng.gauss(0, 1) for m in manager]      # correlated drivers
         pay = [rng.gauss(0, 1) for _ in range(n)]
         self.X = [manager, recognition, pay]
-        self.y = [0.6 * m + 0.3 * r + 0.1 * p + rng.gauss(0, 1) for m, r, p in zip(manager, recognition, pay)]
+        self.y = [0.6 * m + 0.3 * r + 0.1 * p + rng.gauss(0, 1) for m, r, p in zip(manager, recognition, pay, strict=True)]
 
     def test_weights_sum_to_one_and_r2_is_the_regression_r2(self):
         w, r2 = statlib.relative_weights(self.X, self.y)
@@ -83,10 +83,10 @@ class RelativeWeights(unittest.TestCase):
         h1 = [1, 1, 1, 1, -1, -1, -1, -1]
         h2 = [1, 1, -1, -1, 1, 1, -1, -1]
         h3 = [1, -1, 1, -1, 1, -1, 1, -1]
-        y = [2 * a + b + 0.5 * c + e for a, b, c, e in zip(h1, h2, h3, [0.3, -0.1, 0.2, 0.0, -0.4, 0.1, 0.05, -0.15])]
+        y = [2 * a + b + 0.5 * c + e for a, b, c, e in zip(h1, h2, h3, [0.3, -0.1, 0.2, 0.0, -0.4, 0.1, 0.05, -0.15], strict=True)]
         w, r2 = statlib.relative_weights([h1, h2, h3], y)
         r = [statlib.pearson(h, y) for h in (h1, h2, h3)]
-        for wi, ri in zip(w, r):
+        for wi, ri in zip(w, r, strict=True):
             self.assertAlmostEqual(wi * r2, ri ** 2, places=9)
 
 
@@ -120,7 +120,9 @@ class PoissonRates(unittest.TestCase):
                 k += 1
                 p *= lam / k
                 c += p
-            X.append([1.0, x]); counts.append(k); exposure.append(float(e))
+            X.append([1.0, x])
+            counts.append(k)
+            exposure.append(float(e))
         fit = statlib.poisson_regression(X, counts, exposure)
         self.assertLess(abs(fit["coef"][1] + 0.4), 3 * fit["se"][1])     # within sampling error
         self.assertAlmostEqual(fit["dispersion"], 1.0, delta=0.1)

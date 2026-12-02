@@ -111,7 +111,7 @@ def dot_plot_ci(path, labels, values, lows, highs, title, subtitle="",
                          color=SECONDARY, anchor="middle", weight="600"))
 
     slot = (bottom - top) / len(values)
-    for i, (label, value, low, high) in enumerate(zip(labels, values, lows, highs)):
+    for i, (label, value, low, high) in enumerate(zip(labels, values, lows, highs, strict=True)):
         y = top + slot * (i + 0.5)
         body.append(f'<line x1="{sx(low):.1f}" y1="{y:.1f}" x2="{sx(high):.1f}" y2="{y:.1f}" '
                     f'stroke="{color}" stroke-width="2" opacity="0.42" stroke-linecap="round"/>')
@@ -223,7 +223,7 @@ def quadrant(path, labels, x_values, y_values, title, subtitle="",
         body.append(text(qx, qy, label.upper(), size=11, color=MUTED, anchor=anchor,
                          weight="600"))
 
-    for label, xv, yv in zip(labels, x_values, y_values):
+    for label, xv, yv in zip(labels, x_values, y_values, strict=True):
         priority = xv > x_mid and yv < y_mid
         colour = ORANGE if priority or label in highlight else BLUE
         body.append(f'<circle cx="{sx(xv):.1f}" cy="{sy(yv):.1f}" r="8" fill="{colour}" '
@@ -267,7 +267,7 @@ def diverging_bars(path, labels, values, counts, title, subtitle="",
 
     slot = (bottom - top) / len(values)
     height = min(slot * 0.55, 26)
-    for i, (label, value, count) in enumerate(zip(labels, values, counts)):
+    for i, (label, value, count) in enumerate(zip(labels, values, counts, strict=True)):
         y = top + slot * (i + 0.5) - height / 2
         x0, x1 = (sx(0), sx(value)) if value >= 0 else (sx(value), sx(0))
         body.append(f'<rect x="{x0:.1f}" y="{y:.1f}" width="{max(2, x1 - x0):.1f}" '
@@ -360,7 +360,7 @@ def team_scatter(path, xs, ys, sizes, title, subtitle="", xlabel="", ylabel="", 
         v = i / 5
         body.append(text(sx(v), bottom + 24, x_fmt(v), size=12, color=MUTED, anchor="middle"))
     biggest = max(sizes)
-    for x, y, s in zip(xs, ys, sizes):
+    for x, y, s in zip(xs, ys, sizes, strict=True):
         r = 3 + 9 * math.sqrt(s / biggest)
         body.append(f'<circle cx="{sx(x):.1f}" cy="{sy(y):.1f}" r="{r:.1f}" fill="{BLUE}" fill-opacity="0.35" '
                     f'stroke="{BLUE}" stroke-width="1"/>')
@@ -383,7 +383,7 @@ def paired_bars(path, groups, before, after, title, subtitle="", labels=("wave 1
     sy = lambda v: bottom - v / hi * (bottom - top)
     slot = (right - left) / len(groups)
     bw = min(slot * 0.28, 70)
-    for i, (g, b, a) in enumerate(zip(groups, before, after)):
+    for i, (g, b, a) in enumerate(zip(groups, before, after, strict=True)):
         cx = left + slot * (i + 0.5)
         for x, v, colour in ((cx - bw - 4, b, GRID), (cx + 4, a, BLUE)):
             body.append(f'<rect x="{x:.1f}" y="{sy(v):.1f}" width="{bw:.1f}" height="{bottom - sy(v):.1f}" rx="4" fill="{colour}"/>')
@@ -392,7 +392,7 @@ def paired_bars(path, groups, before, after, title, subtitle="", labels=("wave 1
         body.append(text(cx, top - 4, f"{'+' if change >= 0 else '−'}{abs(change) * 100:.1f} pts", size=14,
                          color=INK, anchor="middle", weight="600"))
         body.append(text(cx, bottom + 24, g, size=12.5, color=SECONDARY, anchor="middle"))
-    for k, (lab, colour) in enumerate(zip(labels, (GRID, BLUE))):
+    for k, (lab, colour) in enumerate(zip(labels, (GRID, BLUE), strict=True)):
         x = right - 200 + k * 100
         body.append(f'<rect x="{x}" y="{M["top"] - 34}" width="12" height="12" rx="2" fill="{colour}"/>')
         body.append(text(x + 18, M["top"] - 24, lab, size=12, color=MUTED))

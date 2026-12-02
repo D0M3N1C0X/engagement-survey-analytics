@@ -21,9 +21,20 @@ from collections import Counter, defaultdict
 import textlib as T
 import viz
 from statlib import mean, pearson
-from surveylib import (DATA, FIGURES, MIN_GROUP, PRIVATE_MODE, driver_items,
-                       load_comments, load_instrument, load_responses, md_table, pct,
-                       respondent_favourable, respondents)
+from surveylib import (
+    DATA,
+    FIGURES,
+    MIN_GROUP,
+    PRIVATE_MODE,
+    driver_items,
+    load_comments,
+    load_instrument,
+    load_responses,
+    md_table,
+    pct,
+    respondent_favourable,
+    respondents,
+)
 
 # Which quantitative dimension each text theme should agree with. Used to
 # check the words and the numbers tell the same story - and to notice when

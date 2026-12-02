@@ -13,7 +13,6 @@ from __future__ import annotations
 import math
 import random
 
-
 # --------------------------------------------------------------------------
 # Descriptives
 # --------------------------------------------------------------------------
@@ -60,7 +59,7 @@ def bootstrap_mean_interval(xs: list[float], confidence: float = 0.95,
     rng = random.Random(seed)
     grouped = {}
     if clusters is not None:
-        for value, cluster in zip(xs, clusters):
+        for value, cluster in zip(xs, clusters, strict=True):
             grouped.setdefault(cluster, []).append(value)
     draws = []
     if len(grouped) > 1:
@@ -82,7 +81,7 @@ def zscores(xs: list[float]) -> list[float]:
 
 def pearson(xs: list[float], ys: list[float]) -> float:
     mx, my = mean(xs), mean(ys)
-    num = math.fsum((x - mx) * (y - my) for x, y in zip(xs, ys))
+    num = math.fsum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True))
     den = math.sqrt(math.fsum((x - mx) ** 2 for x in xs) * math.fsum((y - my) ** 2 for y in ys))
     return num / den if den else float("nan")
 
@@ -143,13 +142,13 @@ def invert(matrix: list[list[float]]) -> list[list[float]]:
         for r in range(n):
             if r != col and a[r][col]:
                 factor = a[r][col]
-                a[r] = [v - factor * p for v, p in zip(a[r], a[col])]
+                a[r] = [v - factor * p for v, p in zip(a[r], a[col], strict=True)]
     return [row[n:] for row in a]
 
 
 def matmul(a: list[list[float]], b: list[list[float]]) -> list[list[float]]:
-    cols = list(zip(*b))
-    return [[sum(x * y for x, y in zip(row, col)) for col in cols] for row in a]
+    cols = list(zip(*b, strict=True))
+    return [[sum(x * y for x, y in zip(row, col, strict=True)) for col in cols] for row in a]
 
 
 def jacobi_eigen(matrix: list[list[float]], sweeps: int = 100
@@ -211,7 +210,7 @@ def ols_standardised(predictors: list[list[float]], outcome: list[float]) -> tup
     beta = [sum(inv[i][j] * xty[j] for j in range(k)) for i in range(k)]
 
     fitted = [sum(beta[i] * X[i][r] for i in range(k)) for r in range(n)]
-    rss = sum((yr - f) ** 2 for yr, f in zip(y, fitted))
+    rss = sum((yr - f) ** 2 for yr, f in zip(y, fitted, strict=True))
     tss = sum(yr * yr for yr in y)
     return beta, 1 - rss / tss
 
@@ -234,7 +233,7 @@ def relative_weights(predictors: list[list[float]], outcome: list[float]
     """
     X = [zscores(col) for col in predictors]
     y = zscores(outcome)
-    k, n = len(X), len(y)
+    k, _n = len(X), len(y)
 
     corr = [[pearson(X[i], X[j]) for j in range(k)] for i in range(k)]
     rxy = [pearson(X[i], y) for i in range(k)]
@@ -244,7 +243,7 @@ def relative_weights(predictors: list[list[float]], outcome: list[float]
 
     # Delta = V * sqrt(Lambda) * V'  - the orthogonal approximation of X
     sqrt_lambda = [[math.sqrt(values[j]) if i == j else 0.0 for j in range(k)] for i in range(k)]
-    delta = matmul(matmul(vectors, sqrt_lambda), list(map(list, zip(*vectors))))
+    delta = matmul(matmul(vectors, sqrt_lambda), list(map(list, zip(*vectors, strict=True))))
 
     # beta on the orthogonal variables
     beta_star = [sum(invert(delta)[i][j] * rxy[j] for j in range(k)) for i in range(k)]
@@ -268,19 +267,19 @@ def poisson_regression(X: list[list[float]], counts: list[int], exposure: list[f
     beta = [math.log(max(sum(counts), 0.5) / sum(exposure))] + [0.0] * (k - 1)
     dev = float("inf")
     for _ in range(max_iter):
-        mu = [math.exp(o + sum(b * x for b, x in zip(beta, row))) for o, row in zip(offset, X)]
-        info = [[sum(m * row[i] * row[j] for m, row in zip(mu, X)) for j in range(k)] for i in range(k)]
-        score = [sum((y - m) * row[i] for y, m, row in zip(counts, mu, X)) for i in range(k)]
+        mu = [math.exp(o + sum(b * x for b, x in zip(beta, row, strict=True))) for o, row in zip(offset, X, strict=True)]
+        info = [[sum(m * row[i] * row[j] for m, row in zip(mu, X, strict=True)) for j in range(k)] for i in range(k)]
+        score = [sum((y - m) * row[i] for y, m, row in zip(counts, mu, X, strict=True)) for i in range(k)]
         inv = invert(info)
         beta = [b + sum(inv[i][j] * score[j] for j in range(k)) for i, b in enumerate(beta)]
-        new = 2 * sum((y * math.log(y / m) if y else 0.0) - (y - m) for y, m in zip(counts, mu))
+        new = 2 * sum((y * math.log(y / m) if y else 0.0) - (y - m) for y, m in zip(counts, mu, strict=True))
         if abs(new - dev) < tol:
             break
         dev = new
-    mu = [math.exp(o + sum(b * x for b, x in zip(beta, row))) for o, row in zip(offset, X)]
-    inv = invert([[sum(m * row[i] * row[j] for m, row in zip(mu, X)) for j in range(k)] for i in range(k)])
-    dispersion = sum((y - m) ** 2 / m for y, m in zip(counts, mu)) / max(n - k, 1)
+    mu = [math.exp(o + sum(b * x for b, x in zip(beta, row, strict=True))) for o, row in zip(offset, X, strict=True)]
+    inv = invert([[sum(m * row[i] * row[j] for m, row in zip(mu, X, strict=True)) for j in range(k)] for i in range(k)])
+    dispersion = sum((y - m) ** 2 / m for y, m in zip(counts, mu, strict=True)) / max(n - k, 1)
     scale = math.sqrt(max(1.0, dispersion))
     se = [math.sqrt(inv[i][i]) * scale for i in range(k)]
-    return {"coef": beta, "se": se, "p": [two_sided_p(b / s) for b, s in zip(beta, se)],
+    return {"coef": beta, "se": se, "p": [two_sided_p(b / s) for b, s in zip(beta, se, strict=True)],
             "dispersion": dispersion, "n": n}

@@ -21,9 +21,21 @@ import sys
 from pathlib import Path
 
 import textlib as T
-from surveylib import (DIMENSION_ORDER, FIELD_WINDOW, MIN_GROUP, OUTPUT, PRIVATE_MODE, ROOT, SEGMENTS,
-                       SURVEY_NAME, driver_items, load_comments, load_instrument,
-                       load_responses, outcome_items)
+from surveylib import (
+    DIMENSION_ORDER,
+    FIELD_WINDOW,
+    MIN_GROUP,
+    OUTPUT,
+    PRIVATE_MODE,
+    ROOT,
+    SEGMENTS,
+    SURVEY_NAME,
+    driver_items,
+    load_comments,
+    load_instrument,
+    load_responses,
+    outcome_items,
+)
 
 TITLE = "Voice 2026 Survey Explorer"
 QUESTIONS = ["what_to_change", "what_works"]

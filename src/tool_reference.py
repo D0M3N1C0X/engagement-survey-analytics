@@ -21,8 +21,7 @@ import json
 import random
 
 from statlib import mean, relative_weights
-from surveylib import (DIMENSION_ORDER, MIN_GROUP, ROOT, driver_items, load_instrument, load_responses,
-                       outcome_items)
+from surveylib import DIMENSION_ORDER, MIN_GROUP, ROOT, driver_items, load_instrument, load_responses, outcome_items
 
 VECTORS = ROOT / "tests" / "fixtures" / "tool_vectors.json"
 REPS, SEED = 1000, 31
@@ -45,7 +44,7 @@ def bootstrap(values: list[float], clusters: list[str]) -> list[float] | None:
         return state % n
 
     groups: dict[str, list[float]] = {}
-    for v, c in zip(values, clusters):
+    for v, c in zip(values, clusters, strict=True):
         groups.setdefault(c, []).append(v)
     draws = []
     if len(groups) > 1:
@@ -138,7 +137,7 @@ def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) ->
     if len(y) >= MIN_DRIVER_RESPONDENTS and len(set(groups)) >= MIN_DRIVER_GROUPS and len(dims) >= 2:
         try:
             weights, r2 = relative_weights(cols, y)
-            out["drivers"] = {"n": len(y), "r2": r2, "weights": dict(zip(dims, weights))}
+            out["drivers"] = {"n": len(y), "r2": r2, "weights": dict(zip(dims, weights, strict=True))}
         except (ValueError, ZeroDivisionError):
             out["drivers"] = None
     return out

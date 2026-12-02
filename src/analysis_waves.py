@@ -18,8 +18,16 @@ import random
 
 import viz
 from statlib import mean, quantile
-from surveylib import (DATA, FIGURES, MIN_GROUP, driver_items, load_instrument, md_table, outcome_items,
-                       respondent_favourable)
+from surveylib import (
+    DATA,
+    FIGURES,
+    MIN_GROUP,
+    driver_items,
+    load_instrument,
+    md_table,
+    outcome_items,
+    respondent_favourable,
+)
 
 WAVE2 = DATA / "survey_responses_wave2.csv"
 ACTIONS = DATA / "team_actions.csv"

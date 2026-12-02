@@ -59,7 +59,7 @@ class ToolVectors(unittest.TestCase):
                     close(a[k], b[k], f"{path}.{k}")
             elif isinstance(b, list):
                 self.assertEqual(len(a), len(b), path)
-                for i, (x, y) in enumerate(zip(a, b)):
+                for i, (x, y) in enumerate(zip(a, b, strict=True)):
                     close(x, y, f"{path}[{i}]")
             elif isinstance(b, float):
                 self.assertAlmostEqual(a, b, delta=1e-9 * max(1.0, abs(b)), msg=path)
