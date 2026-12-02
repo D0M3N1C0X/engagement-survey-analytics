@@ -346,6 +346,12 @@ reported alongside, so the reader can see all three agree on the top of the list
 means and intervals, but do not claim statistical significance and are not adjusted for
 multiple comparisons. The company mean includes the teams being compared.
 
+**Manager briefings.** The one-page-per-team pack is the exception: it does tell a manager where the team differs
+from the company, so its intervals are adjusted. Each is a t interval on the team's respondents, Bonferroni-corrected
+over the nine lines of a page, so a page calls a difference by chance about one time in ten. Shuffling respondents
+across teams at random, which leaves only chance differences, the pack flags about one page in seven: five to twelve
+answers are lumpy, and the correction is close rather than exact. No item-level results or comments appear.
+
 **Free text.** Themes are assigned by a keyword lexicon and sentiment by a word list with
 negation handling - both in `src/textlib.py`, both readable and arguable. Neither is a language model, and the report
 states the measured precision, recall and error rates before drawing on the results. Comments are analysed only in

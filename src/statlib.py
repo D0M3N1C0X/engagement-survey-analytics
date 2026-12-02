@@ -74,6 +74,50 @@ def bootstrap_mean_interval(xs: list[float], confidence: float = 0.95,
     return quantile(draws, tail), quantile(draws, 1 - tail)
 
 
+def _betacf(a: float, b: float, x: float) -> float:
+    """Continued fraction for the regularised incomplete beta function (Lentz's method)."""
+    tiny, qab, qap, qam = 1e-300, a + b, a + 1, a - 1
+    c, d = 1.0, 1 - qab * x / qap
+    d = 1 / (d if abs(d) > tiny else tiny)
+    h = d
+    for m in range(1, 300):
+        m2 = 2 * m
+        for aa in (m * (b - m) * x / ((qam + m2) * (a + m2)), -(a + m) * (qab + m) * x / ((a + m2) * (qap + m2))):
+            d = 1 + aa * d
+            d = 1 / (d if abs(d) > tiny else tiny)
+            c = 1 + aa / c
+            c = c if abs(c) > tiny else tiny
+            h *= d * c
+        if abs(d * c - 1) < 1e-14:
+            break
+    return h
+
+
+def t_cdf(t: float, df: float) -> float:
+    """Student's t distribution function, from the regularised incomplete beta function."""
+    if t == 0:
+        return 0.5
+    x = df / (df + t * t)
+    a, b = df / 2, 0.5
+    front = math.exp(math.lgamma(a + b) - math.lgamma(a) - math.lgamma(b) + a * math.log(x) + b * math.log(1 - x))
+    ib = front * _betacf(a, b, x) / a if x < (a + 1) / (a + b + 2) else 1 - front * _betacf(b, a, 1 - x) / b
+    return 1 - ib / 2 if t > 0 else ib / 2
+
+
+def t_quantile(p: float, df: float) -> float:
+    """The t value with probability p below it, by bisection on t_cdf."""
+    if not 0 < p < 1:
+        raise ValueError("p must be between 0 and 1")
+    lo, hi = -1e3, 1e3
+    for _ in range(200):
+        mid = (lo + hi) / 2
+        if t_cdf(mid, df) < p:
+            lo = mid
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
 def zscores(xs: list[float]) -> list[float]:
     m, s = mean(xs), sd(xs)
     return [0.0] * len(xs) if not s else [(x - m) / s for x in xs]
