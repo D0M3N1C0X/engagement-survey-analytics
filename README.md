@@ -10,6 +10,8 @@
   <a href="deliverables/engagement_survey.xlsx">The workbook</a>
 </p>
 
+<p align="center"><sub>Part of a portfolio on HR questions: <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">read it as one story</a>. This survey runs on a synthetic organisation of its own.</sub></p>
+
 <p align="center">
   <a href="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml/badge.svg"></a>
   <img alt="Python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-0071e3">
