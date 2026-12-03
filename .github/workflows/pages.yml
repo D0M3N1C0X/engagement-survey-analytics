@@ -47,6 +47,7 @@ jobs:
           mkdir -p site
           cp dashboard.html site/index.html
           cp -r reports site/reports
+          cp deliverables/brief.pdf deliverables/brief.html site/
           mkdir -p site/tool
           cp -R web/* site/tool/
           cp data/survey_responses.csv site/tool/sample_survey_responses.csv

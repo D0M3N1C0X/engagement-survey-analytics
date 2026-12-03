@@ -103,6 +103,29 @@ Across 86 teams with at least 15 respondents, respondent-level engagement ranges
 | T078 | Customer Service | 17 | 29% | 14%-45% |
 
 
+### Is it the workforce, or only the people who answered?
+
+The engagement index describes the 2,753 people who answered. Three checks on how far it can be read as the workforce's:
+
+**1. Weighted to the invite list.** Reweighting respondents so that department, country, level, tenure, work model and shift work match everyone invited moves the index from **53.6%** to **52.7%**. The weights cost little precision (effective sample 2,674 of 2,753; largest weight 1.5 times the average).
+
+**2. Silence and disengagement travel together.** Across 129 teams with at least 10 respondents, the third with the lowest response rates score **47%** among those who did answer, the third with the highest **60%** (correlation 0.33). Inside a team everyone has the same manager and the same survey, so the likeliest reading is that the least engaged answer least - and weighting on HRIS fields cannot see that.
+
+**3. What the non-respondents would need to say.** The workforce index if the 1,047 people who did not answer were less favourable than respondents like them by:
+
+| Non-respondents less favourable by | Workforce engagement index |
+| :--- | ---: |
+| nothing (weighting is enough) | 52.7% |
+| 5 points | 51.3% |
+| 10 points | 49.9% |
+| 15 points | 48.5% |
+| 20 points | 47.2% |
+
+**Against the truth (synthetic data only).** The generator knows what every invitee would have answered: **50.7%** for the whole invite list, 54.2% for respondents and 41.6% for non-respondents, 13 points apart. Weighting moved the estimate 1.0 points of the 2.9 needed: the part of the bias the HRIS can see. The rest is the people who did not answer because they are disengaged. In the table's terms the truth is non-respondents about 7 points less favourable than respondents like them: inside the range below.
+
+**How to quote it.** Not "engagement is 54%" but "54% of the people who answered are engaged; across the workforce it is probably lower, between 50% and 53%". Raising the response rate among shift workers and in Operations, where it is lowest, is worth more to the next survey's accuracy than any weighting.
+
+
 ## 2. What actually drives engagement
 
 Eight dimensions explain **38%** of the variation in the engagement index across 2,753 respondents. Below, *impact* is each dimension's share of that explained variance, and *performance* is its favourable score.

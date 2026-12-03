@@ -19,10 +19,12 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import analysis_drivers
+import analysis_nonresponse
 import analysis_scores
 import analysis_text
 import analysis_turnover
 import analysis_waves
+import build_brief
 import build_briefings
 import build_dashboard
 import generate_survey
@@ -132,6 +134,7 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
     print("\n2/4  running analyses")
     sections = []
     for name, module in (("participation & scores", analysis_scores),
+                         ("non-response", analysis_nonresponse),
                          ("key drivers", analysis_drivers),
                          ("free text", analysis_text),
                          ("survey and turnover", analysis_turnover),
@@ -148,6 +151,8 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
     if generate_synthetic:            # one page per team names teams: the synthetic demo only, never local mode
         pack = build_briefings.build()
         print(f"     deliverables/manager_briefings.html  ({pack['shown']} of {pack['teams']} teams)")
+        build_brief.build()
+        print("     deliverables/brief.html  (render the PDF with python tools/render_brief.py)")
     print(f"     reports/figures/          ({len(figures)} charts)")
 
     if write_dashboard:

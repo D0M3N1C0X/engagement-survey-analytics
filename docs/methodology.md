@@ -1,0 +1,97 @@
+# Methodology
+
+Every number in [the read-out](../reports/survey_report.md) is produced by `src/`. The report's "Method, assumptions
+and limits" section states the formulas; this note gives the reasoning a people analytics colleague would ask for:
+each choice, the alternative rejected, and where the result stops being trustworthy.
+
+## 1. Why the data is built this way
+
+The survey, answers and comments are synthetic, from a generator with a fixed seed. Four effects are planted so the
+analysis can be graded against the truth rather than on style: **non-response** that depends on engagement and shift
+work; **drivers** with known weights; **team climate** that drives resignations; an **action plan** with a known
+effect. The generator writes the truth for each to `data/*_truth.csv`; the analysis never reads them except to
+report how close it came.
+
+## 2. Scoring
+
+| Choice | Why | Alternative rejected |
+|---|---|---|
+| **Favourable share** (4-5 on a 5-point scale) per respondent, then averaged | Leaders read "% favourable"; it is robust to how people use the middle of the scale | Item-level favourable pooled across answers: someone who answered more items would count as more evidence |
+| **Intervals resample teams** when several teams contribute | Answers within a team are correlated (same manager, same work); resampling people would understate the uncertainty | Respondent-level bootstrap or a binomial interval: too narrow |
+| **Minimum 5 respondents** for any reported cell | Below that, a result can point at a person | Lower thresholds for "trusted" audiences: thresholds that bend for seniority are not thresholds |
+
+## 3. Who answered ([src/analysis_scores.py](../src/analysis_scores.py), [src/analysis_nonresponse.py](../src/analysis_nonresponse.py))
+
+Response rates by group, and the representation gap (share of respondents minus share invited), come first because
+everything after depends on them. Then three checks on whether the company score describes the workforce:
+
+1. **Raking** respondents to the invite list on department, country, level, tenure, work model and shift work.
+   Iterative proportional fitting matches each margin in turn; it needs only margins, so no cell has to be large.
+   *Alternative:* cell weighting on the full cross-classification, which leaves empty cells at this size. The cost
+   of weighting is reported as the Kish effective sample size.
+2. **Team response rate against team score among respondents.** Within a team everyone has the same manager and
+   survey, so a positive correlation is the visible trace of disengaged people not answering - the part no HRIS
+   weighting can correct.
+3. **A sensitivity table**: the workforce figure if non-respondents were 0-20 points less favourable than
+   respondents like them. Non-response on an unobserved trait cannot be estimated, only bounded; the table is the
+   honest form of that.
+
+On this data, weighting recovers about a third of the gap to the true workforce figure; the truth sits at roughly
+7 points in the sensitivity table. That is the pattern to expect on real surveys too: weighting helps, and it is not
+enough.
+
+## 4. Drivers ([src/analysis_drivers.py](../src/analysis_drivers.py))
+
+**Johnson's relative weights**, with a **team-cluster bootstrap** of the ranking. Survey dimensions are correlated
+(0.08 to 0.30 between respondents' dimension means here); ordinary regression hands their shared variance to
+whichever wins a near-tie, and the ranking can flip between samples. Relative weights split the explained variance, and the bootstrap's rank ranges show which places in the
+ranking are real (Manager Support first in every resample) and which are noise (second to fourth trade places).
+Correlations and standardised betas are shown alongside.
+
+*Alternatives rejected:* stated importance ("what matters most to you?"), which measures what people say rather
+than what moves engagement; Shapley (dominance) analysis, which relative weights approximate closely at a fraction of the computation; machine-learning importance, opaque
+to the audience that has to act.
+
+**Limit.** Cross-sectional associations. The driver ranking says where engagement and a dimension move together,
+not what changing the dimension would do. Section 5 is how to find that out.
+
+## 5. Free text ([src/analysis_text.py](../src/analysis_text.py), [src/textlib.py](../src/textlib.py))
+
+A keyword lexicon for themes and a word list with negation for sentiment, both readable. **Measured before used:**
+precision, recall and F1 per theme against hand labels, and sentiment accuracy by tone, are reported before any
+theme count. *Alternative:* a language model, which would tag better on real text but cannot be read, argued with,
+or run inside the HR team's own machine without sending comments elsewhere. The demo comments come from a template
+bank, so the measured scores flatter a keyword approach; the report says so.
+
+Comment participation differs by eNPS group (detractors write twice as often), so theme frequencies describe the
+comments, not the workforce.
+
+## 6. Survey to turnover ([src/analysis_turnover.py](../src/analysis_turnover.py))
+
+**Team level only.** The survey is confidential; resignations sit in the HRIS. Joining them person by person would
+break the promise that makes people answer. Team scores at fieldwork against resignations in the next twelve
+months, in a Poisson model with team headcount as exposure and department held constant; dispersion is checked
+(0.95, so no widening needed).
+
+## 7. Did the action plan work? ([src/analysis_waves.py](../src/analysis_waves.py))
+
+**Difference in differences on teams**, with a comparison group of eligible teams that had no plan, drawn at
+random. Teams chosen for a low score bounce back with nothing done (regression to the mean); a before-and-after
+comparison credits the bounce to the plan. Here the naive before-and-after is 1.9 times the true effect, and the
+difference in differences covers the truth with an interval wide enough to say how little 23 teams a side can
+settle.
+
+## 8. Manager briefings ([src/build_briefings.py](../src/build_briefings.py))
+
+The one exception to "group comparisons are descriptive": a page tells a manager where the team differs from the
+company, so its intervals are adjusted (t intervals on the team's respondents, Bonferroni over the nine lines). A
+shuffle of respondents across teams, which leaves only chance, checks how often a page flags something by chance.
+
+## 9. What changes on real data
+
+| Here | In a real survey |
+|---|---|
+| The whole invite list with HRIS attributes | Often only respondents are exported; ask for the invite list, or the non-response check cannot run |
+| Hand labels for every comment | Label a random 200 before trusting a theme count |
+| A planted action effect | No truth: the comparison group is what stands in for it, so plan it before the plans start |
+| Clean team mapping | Re-orgs between waves break team comparisons; freeze a mapping at fieldwork |

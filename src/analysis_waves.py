@@ -68,10 +68,8 @@ def did(action: list[dict], comparison: list[dict], key: str) -> tuple[float, fl
     return estimate, quantile(draws, 0.025), quantile(draws, 0.975)
 
 
-def run() -> str:
-    if not (WAVE2.exists() and ACTIONS.exists()):
-        return ("## 5. Did the action plan work?\n\nSkipped: no second wave (`survey_responses_wave2.csv`) and "
-                "action table (`team_actions.csv`) were provided.\n")
+def evaluate() -> dict:
+    """The two-wave comparison: group means, the naive change, the bounce, the difference in differences, the truth."""
     instrument = load_instrument()
     sets = {DIMENSION: driver_items(instrument)[DIMENSION], "engagement": outcome_items(instrument)}
     w1, w2 = team_scores(DATA / "survey_responses.csv", sets), team_scores(WAVE2, sets)
@@ -91,6 +89,17 @@ def run() -> str:
     est, lo, hi = did(groups["action"], groups["comparison"], DIMENSION)
     e_est, e_lo, e_hi = did(groups["action"], groups["comparison"], "engagement")
     truth = float(read(TRUTH)[0]["true_effect"]) if TRUTH.exists() else None
+    return {"groups": groups, "avg": avg, "naive": naive, "rtm": rtm, "est": est, "lo": lo, "hi": hi,
+            "e_est": e_est, "e_lo": e_lo, "e_hi": e_hi, "truth": truth}
+
+
+def run() -> str:
+    if not (WAVE2.exists() and ACTIONS.exists()):
+        return ("## 5. Did the action plan work?\n\nSkipped: no second wave (`survey_responses_wave2.csv`) and "
+                "action table (`team_actions.csv`) were provided.\n")
+    w = evaluate()
+    groups, avg, naive, rtm = w["groups"], w["avg"], w["naive"], w["rtm"]
+    est, lo, hi, e_est, e_lo, e_hi, truth = (w[k] for k in ("est", "lo", "hi", "e_est", "e_lo", "e_hi", "truth"))
 
     names = {"action": "Action plan", "comparison": "Eligible, no plan", "rest": "All other teams"}
     viz.paired_bars(FIGURES / "09_action_plan_waves.svg", [f"{names[g]} ({len(groups[g])})" for g in groups],
