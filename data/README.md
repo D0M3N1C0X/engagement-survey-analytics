@@ -94,6 +94,18 @@ One row: the expected rise in Manager Support favourable for wave-2 respondents 
 from the generator's own probabilities. Like `comment_themes_truth.csv`, it exists so the estimate can be
 checked; no real project has it.
 
+## `response_truth.csv` - what everyone invited would have answered, for evaluation only
+
+Three rows (invited, respondents, non-respondents): the expected favourable share on the three engagement items,
+from the generator's own probabilities, for each group. Non-response was planted on the latent engagement and on
+shift work, so this is the yardstick the non-response analysis is checked against; no real survey has it.
+
+| Column | Type | Description |
+|---|---|---|
+| `population` | text | invited, respondents or non-respondents |
+| `people` | integer | people in the group |
+| `true_favourable` | float | expected engagement favourable share, 0-1 |
+
 ## `comment_themes_truth.csv` - labels, for evaluation only
 
 | Column | Type | Description |

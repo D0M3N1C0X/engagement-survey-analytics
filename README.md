@@ -7,7 +7,8 @@
   <a href="https://d0m3n1c0x.github.io/engagement-survey-analytics/"><b>Open the live dashboard</b></a> ·
   <a href="https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/"><b>Try it on your own survey</b></a> ·
   <a href="reports/survey_report.md">Read the read-out</a> ·
-  <a href="deliverables/engagement_survey.xlsx">The workbook</a>
+  <a href="deliverables/engagement_survey.xlsx">The workbook</a> ·
+  <a href="deliverables/brief.pdf">One-page brief</a>
 </p>
 
 <p align="center"><sub>Part of a portfolio on HR questions: <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">read it as one story</a>. This survey runs on a synthetic organisation of its own.</sub></p>
@@ -31,6 +32,16 @@ hosted or validated production HR service.
 > this. What is meant to be judged is the method.
 
 ---
+
+## For the people who will use it
+
+| If you are | Start with |
+|---|---|
+| An HR director with five minutes | [The one-page brief](deliverables/brief.pdf): four decisions - how to quote engagement, where to invest, where retention effort goes, how to prove action plans work - and what the survey cannot say. Rebuilt from the same functions as the read-out; printable on A4 |
+| Anyone about to quote "our engagement" | [Is it the workforce, or only the people who answered?](reports/survey_report.md#is-it-the-workforce-or-only-the-people-who-answered): raking to the invite list, the team-level trace of disengaged people not answering, and a sensitivity range. 54% of respondents are engaged; across the workforce probably 50-53%, and the generator's truth (50.7%) sits inside |
+| The person who runs the survey cycle | [The playbook](docs/playbook.md): the cycle week by week, how to read each result, the questions leaders ask, eight pitfalls |
+| A people analytics colleague | [The methodology](docs/methodology.md): every choice, the alternative rejected, the limits |
+| Putting it into practice | [Templates in English and Italian](templates/): a confidentiality standard, a facilitator guide for the team session, a one-page team action plan, and an evaluation design that staggers plans so their effect can be measured |
 
 ## The interactive part
 

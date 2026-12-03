@@ -682,6 +682,20 @@ def simulate_wave2(teams: list[dict], responses: list[dict]) -> tuple[list[dict]
     return rows, table, truth
 
 
+def expected_engagement(row: dict) -> float:
+    """Expected favourable share on the three engagement items, for anyone invited, answered or not."""
+    offsets = (0.15, -0.10, -0.25)                 # as in make_responses
+    return sum(phi((row["_engagement"] + o - CUTS[2]) / 0.5) for o in offsets) / len(offsets)
+
+
+def response_truth(responses: list[dict]) -> list[dict]:
+    """True engagement favourable for everyone invited, for respondents and for non-respondents."""
+    groups = {"invited": responses, "respondents": [r for r in responses if r["responded"]],
+              "non-respondents": [r for r in responses if not r["responded"]]}
+    return [{"population": k, "people": len(v), "true_favourable": round(sum(map(expected_engagement, v)) / len(v), 6)}
+            for k, v in groups.items()]
+
+
 def main() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
 
@@ -713,6 +727,11 @@ def main() -> None:
     write_csv(DATA / "action_truth.csv", [{"dimension": "Manager Support", "true_effect": round(truth, 6)}])
     print(f"survey_responses_wave2 : {len(wave2):>6,} invited, {sum(r['responded'] for r in wave2):,} responded; "
           f"{sum(a['action'] for a in actions)} teams had the action plan (true effect +{truth:.1%})")
+
+    # What the whole invite list would have answered, from the generator's own probabilities: the yardstick for the
+    # non-response analysis. Derived from rows already drawn, so it uses no random numbers.
+    truth_rows = response_truth(responses)
+    write_csv(DATA / "response_truth.csv", truth_rows)
 
     answered = sum(r["responded"] for r in responses)
     print(f"team_followup.csv      : {sum(f['voluntary_exits_12m'] for f in followup):>6,} resignations in the "

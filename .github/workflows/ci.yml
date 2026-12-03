@@ -43,7 +43,7 @@ jobs:
 
       - name: Check the outputs are reproducible from the seed
         run: |
-          git diff --exit-code --stat -- data reports dashboard.html \
+          git diff --exit-code --stat -- data reports dashboard.html deliverables/brief.html \
             || (echo "::error::Regenerating changed a committed output - the pipeline is not deterministic" && exit 1)
 
       - name: Publish the read-out and dashboard as a build artifact
