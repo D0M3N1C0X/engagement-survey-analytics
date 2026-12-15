@@ -106,6 +106,23 @@ shift work, so this is the yardstick the non-response analysis is checked agains
 | `people` | integer | people in the group |
 | `true_favourable` | float | expected engagement favourable share, 0-1 |
 
+## `measurement_truth.csv` - what each scale really measures, for evaluation only
+
+What the measurement checks (report section 6) are graded against, derived from the latent values the answers were
+drawn from; it uses no random numbers, so every other file is unchanged by it. No real survey has it.
+
+| Column | Type | Description |
+|---|---|---|
+| `scale` | text | A driver dimension, or `Engagement (outcome)` |
+| `other` | text | The second dimension, for a correlation; empty for a reliability |
+| `measure` | text | `reliability`: the squared correlation between a respondent's scale mean and the latent value behind it (five-point coarsening included); `latent_correlation`: the correlation between two latent dimensions among respondents |
+| `value` | float | |
+
+Each item is its dimension's latent value, plus a fixed offset per item, plus noise of the same size for every item
+and every group, cut into five points. So the items of a scale measure it equally well, no item measures another
+dimension, and no item means something different by country or for shift workers: the checks should find reliable,
+distinct scales and no differential item functioning.
+
 ## `comment_themes_truth.csv` - labels, for evaluation only
 
 | Column | Type | Description |

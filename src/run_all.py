@@ -19,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import analysis_drivers
+import analysis_measurement
 import analysis_nonresponse
 import analysis_scores
 import analysis_text
@@ -138,7 +139,8 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
                          ("key drivers", analysis_drivers),
                          ("free text", analysis_text),
                          ("survey and turnover", analysis_turnover),
-                         ("two waves", analysis_waves)):
+                         ("two waves", analysis_waves),
+                         ("measurement", analysis_measurement)):
         sections.append(module.run())
         print(f"     - {name}")
 

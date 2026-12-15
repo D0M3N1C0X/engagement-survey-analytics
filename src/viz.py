@@ -131,8 +131,9 @@ def dot_plot_ci(path, labels, values, lows, highs, title, subtitle="",
 
 
 def heatmap(path, row_labels, col_labels, matrix, title, subtitle="",
-            fmt=lambda v: f"{v:.0%}", note="") -> Path:
-    """Sequential heatmap with a value in every cell - never colour alone."""
+            fmt=lambda v: f"{v:.0%}", note="", domain=None) -> Path:
+    """Sequential heatmap with a value in every cell - never colour alone. `domain` fixes the colour scale's ends
+    (otherwise the data's own minimum and maximum), so small values can be shown as small."""
     left = 250
     top = M["top"]
     right, bottom = W - 40, H - 96
@@ -143,7 +144,7 @@ def heatmap(path, row_labels, col_labels, matrix, title, subtitle="",
         return save(Path(path), body)
 
     flat = [v for row in matrix for v in row if v == v]
-    lo, hi = (min(flat), max(flat)) if flat else (0, 1)
+    lo, hi = domain if domain else ((min(flat), max(flat)) if flat else (0, 1))
 
     cell_w = (right - left) / len(col_labels)
     cell_h = (bottom - top) / len(row_labels)

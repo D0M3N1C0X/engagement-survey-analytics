@@ -87,7 +87,23 @@ The one exception to "group comparisons are descriptive": a page tells a manager
 company, so its intervals are adjusted (t intervals on the team's respondents, Bonferroni over the nine lines). A
 shuffle of respondents across teams, which leaves only chance, checks how often a page flags something by chance.
 
-## 9. What changes on real data
+## 9. Does the questionnaire measure what it claims? ([src/analysis_measurement.py](../src/analysis_measurement.py))
+
+| Check | Method | Why this one | Alternative considered |
+|---|---|---|---|
+| Reliability | Cronbach's alpha per scale, 200 team-bootstrap resamples, item-rest correlations | The figure every survey vendor quotes, so the one a reader can compare | McDonald's omega: better when items load unequally, but on two- and three-item scales the one-factor model behind it is barely identified |
+| Items sit with their scale | Scaling success: corrected item-own-scale correlation above every item-other-scale correlation by two standard errors | Item by item, readable without a factor model | A confirmatory factor analysis: the standard in journals, but it needs a fitting routine this repository would have to write from scratch, and with eight correlated factors its fit indices would add little the three checks here do not already show |
+| Scales are distinct | HTMT (Henseler, Ringle & Sarstedt 2015) with a 0.85 limit; correlations disattenuated by the two alphas | HTMT detects overlapping scales far more reliably than the Fornell-Larcker criterion | Fornell-Larcker: still common, but shown by Henseler and others to miss most overlaps |
+| Number of factors | Parallel analysis (Horn 1965), 95th percentile of 20 random datasets | Eigenvalue above one keeps too many factors with 22 items | Scree plot: a judgement call |
+| Same meaning by group | Item on the rest of its scale, then add group and group x rest (uniform and non-uniform DIF), F test, Holm over 44 tests, flag only with a change in R² of 0.035 or more (Jodoin & Gierl 2001) | With 2,000+ answers, a p-value alone flags trivial differences | Ordinal logistic DIF: the textbook model for five-point items; the linear version is a close approximation on five points and needs no new solver. Multi-group CFA (configural, metric, scalar invariance): the journal standard, out of scope for the same reason as CFA |
+| Team scores | ICC(1) and ICC(2) from a one-way ANOVA (Bliese 2000); respondents needed for ICC(2) = 0.70 by Spearman-Brown | It answers the manager's question: is my team's number about my team? | Reporting team scores with intervals only: done in the briefings, but it does not tell the HR team how large a team must be before ranking makes sense |
+| Pulse | Best item per dimension by item-rest correlation, two for the two heaviest drivers, two engagement items; chosen on half the teams, judged on the other half | Choosing and judging on the same answers flatters the short form | Choosing by factor loadings: equivalent here; by wording: worth doing on a real survey, with the people who will answer it |
+
+**Where alpha misleads.** Alpha assumes the items of a scale measure it equally well and that their errors are
+unrelated. On a five-point scale the second assumption fails a little: questions that measure the same thing round in
+the same direction, and alpha reads that shared rounding as signal. The truth file shows the size of it here.
+
+## 10. What changes on real data
 
 | Here | In a real survey |
 |---|---|
@@ -95,3 +111,5 @@ shuffle of respondents across teams, which leaves only chance, checks how often 
 | Hand labels for every comment | Label a random 200 before trusting a theme count |
 | A planted action effect | No truth: the comparison group is what stands in for it, so plan it before the plans start |
 | Clean team mapping | Re-orgs between waves break team comparisons; freeze a mapping at fieldwork |
+| A truth file for the scales | None: the measurement checks are the evidence, and a scale that fails them is reworded before its score is reported |
+| The same wording in every country | Translations drift; run the DIF screen on the first wave of any new translation, and back-translate any item it flags |
