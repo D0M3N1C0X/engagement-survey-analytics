@@ -213,6 +213,28 @@ teams, and the second survey becomes evidence.
 
 ![Manager Support a year apart](reports/figures/09_action_plan_waves.svg)
 
+## Does the questionnaire measure what it claims?
+
+Every number above assumes that each of the eight dimensions measures one thing, reliably, the same way in four
+translations, and precisely enough to rank a team. Most survey read-outs never check; this one does, and grades each
+check against what the generator knows each scale really measures
+([`data/measurement_truth.csv`](data/measurement_truth.csv)):
+
+- **Reliability.** Cronbach's alpha runs from 0.72 to 0.87, within 0.06 of the true reliability on every scale. Where
+  it runs high, the five-point rounding of similar questions errs the same way and alpha counts it as signal: on a
+  coarse scale alpha is an upper bound.
+- **Eight scales, eight things.** Every item sits with its own scale (154 of 154 comparisons); the scales are distinct
+  (HTMT at most 0.39, against a 0.85 warning line); parallel analysis keeps 8 factors from 22 items. Corrected for
+  unreliability, the correlations between scales land within 0.02 of the true ones, against 0.06 uncorrected.
+- **Same meaning in every country.** A differential item functioning screen, 44 tests by country and by shift work:
+  no item flagged. Nothing was planted, so the screen raises no false alarm.
+- **Can a team be ranked?** Team means are most reliable for Manager Support (ICC(2) 0.93) and least for Leadership &
+  Direction (0.68); a team needs 9 respondents for its engagement index to be ranked with reliability 0.70.
+- **A 12-question pulse**, chosen on half the teams and tested on the other half: driver ranking 0.98 against the
+  full survey's, team engagement means 0.99.
+
+![Scale distinctness](reports/figures/10_scale_distinctness.svg)
+
 ## The part most survey projects skip: scoring the text pipeline
 
 Themes come from a keyword lexicon and sentiment from a word list with negation handling —
@@ -277,6 +299,7 @@ correlation matrix.
 │   ├── analysis_scores.py        module 1 - participation and scores
 │   ├── analysis_drivers.py       module 2 - key driver analysis
 │   ├── analysis_text.py          module 3 - free text, scored before it is believed
+│   ├── analysis_measurement.py   module 6 - reliability, structure, invariance, team reliability, a pulse
 │   ├── build_dashboard.py        payload + HTML + JS for the dashboard
 │   ├── build_briefings.py        one printable page per team: deliverables/manager_briefings.html
 │   ├── run_all.py                synthetic demo pipeline
@@ -284,7 +307,7 @@ correlation matrix.
 ├── data/                         generated CSVs + data dictionary
 └── reports/
     ├── survey_report.md          the written read-out
-    └── figures/                  6 SVG charts
+    └── figures/                  10 SVG charts
 ```
 
 Four tables: the invite list with every answer, the free-text verbatims, the team roster and
@@ -297,7 +320,7 @@ deliberately planted in the generator — are in [`data/README.md`](data/README.
 python3 src/run_all.py
 ```
 
-Regenerates the data, runs the three analyses, writes six charts, assembles the read-out and
+Regenerates the data, runs the six analyses, writes ten charts, assembles the read-out and
 builds the dashboard. It took about 17 seconds in the tested environment. **No packages to
 install** — Python 3.10 or newer and nothing else.
 

@@ -696,6 +696,38 @@ def response_truth(responses: list[dict]) -> list[dict]:
             for k, v in groups.items()]
 
 
+def _corr(xs: list[float], ys: list[float]) -> float:
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    num = math.fsum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=True))
+    return num / math.sqrt(math.fsum((x - mx) ** 2 for x in xs) * math.fsum((y - my) ** 2 for y in ys))
+
+
+def measurement_truth(responses: list[dict]) -> list[dict]:
+    """What each scale really measures, for the measurement analysis to be graded against.
+
+    For every dimension and the engagement index: the true reliability of the respondent's scale mean, defined as the
+    squared correlation between it and the latent value it is built from (classical test theory's reliability, five
+    whole points of coarsening included); and the true correlation between every two latent dimensions among
+    respondents. Derived from rows already drawn, so it uses no random numbers and changes no other file."""
+    answered = [r for r in responses if r["responded"]]
+    dims = list(DIMENSIONS)
+    by_dim = {d: [i for i, (dim, _t, _b) in ITEMS.items() if dim == d] for d in dims}
+    rows = []
+    for d in dims:
+        obs = [sum(r[i] for i in by_dim[d]) / len(by_dim[d]) for r in answered]
+        lat = [r["_latent"][d] for r in answered]
+        rows.append({"scale": d, "other": "", "measure": "reliability", "value": round(_corr(obs, lat) ** 2, 6)})
+    obs = [sum(r[i] for i in OUTCOME_ITEMS) / len(OUTCOME_ITEMS) for r in answered]
+    rows.append({"scale": "Engagement (outcome)", "other": "", "measure": "reliability",
+                 "value": round(_corr(obs, [r["_engagement"] for r in answered]) ** 2, 6)})
+    for a, d1 in enumerate(dims):
+        for d2 in dims[a + 1:]:
+            rows.append({"scale": d1, "other": d2, "measure": "latent_correlation",
+                         "value": round(_corr([r["_latent"][d1] for r in answered],
+                                              [r["_latent"][d2] for r in answered]), 6)})
+    return rows
+
+
 def main() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
 
@@ -732,6 +764,8 @@ def main() -> None:
     # non-response analysis. Derived from rows already drawn, so it uses no random numbers.
     truth_rows = response_truth(responses)
     write_csv(DATA / "response_truth.csv", truth_rows)
+    # What the scales really measure: the yardstick for the measurement analysis. No random numbers either.
+    write_csv(DATA / "measurement_truth.csv", measurement_truth(responses))
 
     answered = sum(r["responded"] for r in responses)
     print(f"team_followup.csv      : {sum(f['voluntary_exits_12m'] for f in followup):>6,} resignations in the "

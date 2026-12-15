@@ -340,6 +340,78 @@ A year after the first survey, half of the teams in the bottom third on Manager 
 
 **What makes this possible is the comparison group.** Had every weak team received the plan, nothing in the data could separate the plan from the bounce. Piloting it on part of the eligible teams, chosen at random or in a fixed order, costs a year's wait for the rest and is what turns a survey into evidence.
 
+
+## 6. Does the questionnaire measure what it claims?
+
+Every section above treats the eight dimension scores as if each measured one thing, reliably, the same way in every country, and precisely enough to rank a team. None of that is given, and none of it is checked by most survey read-outs. This section checks it before anyone builds an action plan on a score. The generator knows what each scale really measures, so every check is graded against the truth (`data/measurement_truth.csv`).
+
+### Is each score reliable?
+
+| Scale | Items | Alpha | 95% interval | Weakest item vs rest | True reliability |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Manager Support | 4 | 0.87 | 0.85-0.88 | 0.70 | 0.81 |
+| Career Growth | 3 | 0.81 | 0.80-0.83 | 0.66 | 0.81 |
+| Recognition | 2 | 0.74 | 0.71-0.76 | 0.58 | 0.73 |
+| Workload &amp; Wellbeing | 3 | 0.83 | 0.82-0.84 | 0.68 | 0.82 |
+| Leadership &amp; Direction | 3 | 0.79 | 0.77-0.80 | 0.63 | 0.79 |
+| Pay &amp; Benefits | 2 | 0.72 | 0.69-0.74 | 0.56 | 0.73 |
+| Inclusion &amp; Belonging | 3 | 0.77 | 0.75-0.78 | 0.60 | 0.72 |
+| Tools &amp; Process | 2 | 0.75 | 0.72-0.77 | 0.60 | 0.74 |
+| Engagement (outcome) | 3 | 0.78 | 0.76-0.79 | 0.60 | 0.77 |
+
+Cronbach's alpha runs from 0.72 to 0.87 (Manager Support); intervals resample teams. Every scale clears the usual 0.70 for group reporting. Three of the eight dimensions rest on two questions (Recognition, Pay & Benefits, Tools & Process); for them alpha is only the Spearman-Brown step-up of one correlation, and one badly worded question is half the scale. Against the generator's truth, alpha is within 0.06 of the true reliability on every scale. Where it runs high, as for Manager Support (0.87 against 0.81), the five-point rounding of questions that measure the same thing errs in the same direction, and alpha counts that shared rounding as signal: on a coarse scale alpha is an upper bound, not a measurement.
+
+### Are the eight dimensions eight things?
+
+![Scale distinctness](figures/10_scale_distinctness.svg)
+
+**Each item sits with its own scale.** In 154 of 154 comparisons (100%) an item correlates with the rest of its own scale more than with any other scale, by more than two standard errors (scaling success). There are no exceptions.
+
+**The scales are distinct.** The heterotrait-monotrait ratio, the correlation between two scales' items relative to the correlations within each, peaks at 0.39 (Workload & Wellbeing and Tools & Process), below the 0.85 at which two scales stop being clearly different things. Corrected for each scale's unreliability, the correlations between scales land within 0.02 of the true correlations between the dimensions on average, against 0.06 uncorrected: the raw correlations understate how much the dimensions overlap, the correction recovers it.
+
+**How many factors?** Parallel analysis keeps factors whose eigenvalue beats the 95th percentile of 20 random datasets of the same size: it keeps **8 factors** from 22 items (the 8th eigenvalue 1.23 against 1.05 from noise; the next 0.50 against 1.04). The questionnaire was written for 8 dimensions, and the data support 8.
+
+### Does every country read the questions the same way?
+
+The four countries answered four translations, and shift workers answer about a working life desk staff do not see. An item functions differently (DIF) when people with the same standing on the rest of the scale answer it differently by group: a translation that shifted the meaning, or a question that does not apply. Each of the 44 item-by-grouping tests compares the item against the rest of its scale, with and without the group (uniform and non-uniform together), Holm-adjusted; an item is flagged only if the effect is also large enough to matter (change in R² of at least 0.035).
+
+**No item is flagged.** The largest effect is tls_02 by shift work, R² +0.011, under 40% of what would matter. 5 tests are beyond chance with an effect too small to change a score: with 2,000-plus answers, significance alone flags trivia. Nothing was planted, so nothing should be found: the screen does not raise false alarms here, and a country comparison in section 1 can be read as a difference in experience, not in translation.
+
+### Can a team's score be trusted?
+
+A team's score mixes the team with who happened to answer. ICC(1) is the share of differences between people that lies between teams; ICC(2) is how reliable a team mean is at the average team size; the last column is the smallest team whose mean reaches 0.70, enough to rank teams against each other.
+
+| Scale | ICC(1) | ICC(2), 19 respondents | Respondents for 0.70 |
+| :--- | ---: | ---: | ---: |
+| Manager Support | 0.41 | 0.93 | 4 |
+| Career Growth | 0.19 | 0.81 | 11 |
+| Recognition | 0.17 | 0.79 | 12 |
+| Workload &amp; Wellbeing | 0.20 | 0.83 | 10 |
+| Leadership &amp; Direction | 0.10 | 0.68 | 21 |
+| Pay &amp; Benefits | 0.12 | 0.73 | 17 |
+| Inclusion &amp; Belonging | 0.11 | 0.70 | 19 |
+| Tools &amp; Process | 0.20 | 0.82 | 10 |
+| Engagement (outcome) | 0.21 | 0.84 | 9 |
+
+Team means are most reliable for Manager Support (0.93), where the manager moves the whole team, and least for Leadership & Direction (0.68), where differences are mostly between people, not teams. A team needs 9 respondents for its engagement index to be ranked with reliability 0.70. That is why the manager briefings show intervals and flag a difference only when it clears them, and why a league table of teams would mostly rank noise for scales like Leadership & Direction.
+
+### A 12-question pulse
+
+Between annual surveys most organisations run a short pulse. The rule: the best item of each dimension (highest correlation with the rest of its scale), a second item for the two dimensions that carry most of engagement (Manager Support and Career Growth), and the two best engagement items: **12 questions** instead of the 25 rated questions. The items are chosen on half the teams and judged on the other half (72 teams, 1,277 respondents), so the pulse is not graded on the answers that picked it.
+
+| Check, on the held-out teams | Full survey | Pulse |
+| :--- | ---: | ---: |
+| Driver ranking, rank correlation with the full survey | 1.00 | 0.98 |
+| Same top three drivers | - | no |
+| Engagement explained by the drivers (R²) | 0.33 | 0.28 |
+| Engagement index alpha | 0.77 | 0.71 |
+| Team engagement mean, ICC(2) | 0.81 | 0.80 |
+| Team engagement mean, correlation with the full survey's | 1.00 | 0.99 |
+
+Pulse items: Manager Support: mgr_01 ('My manager gives me feedback that helps me improve'), mgr_04 ('My manager acts on the concerns I raise'); Career Growth: grw_03 ('Promotion decisions in my area are made fairly'), grw_02 ('I have opportunities to learn and develop'); Recognition: rec_01 ('Good work is recognised in my team'); Workload & Wellbeing: wlb_02 ('I can switch off outside working hours'); Leadership & Direction: ldr_01 ('I understand where the company is going'); Pay & Benefits: pay_01 ('I am paid fairly for the work I do'); Inclusion & Belonging: inc_02 ('My opinion counts in my team'); Tools & Process: tls_01 ('I have the tools I need to do my job well'); engagement: eng_02 ('I would go beyond what is expected to help this company succeed'), eng_03 ('I see myself still working here in two years').
+
+The pulse keeps the story: the driver ranking correlates 0.98 with the full survey's; only third place changes, Recognition for Workload & Wellbeing, two dimensions the full survey separates by 1.2 points of explained variance, a near tie. What it gives up is precision on single dimensions measured by one question, which is why it is for tracking between annual surveys, not for replacing them, and why a team's pulse score needs more respondents than its annual score to mean the same.
+
 ---
 
 ## Method, assumptions and limits

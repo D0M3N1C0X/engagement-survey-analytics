@@ -1,0 +1,38 @@
+scale,other,measure,value
+Manager Support,,reliability,0.811271
+Career Growth,,reliability,0.807248
+Recognition,,reliability,0.730097
+Workload & Wellbeing,,reliability,0.815409
+Leadership & Direction,,reliability,0.786943
+Pay & Benefits,,reliability,0.729952
+Inclusion & Belonging,,reliability,0.717545
+Tools & Process,,reliability,0.744993
+Engagement (outcome),,reliability,0.7668
+Manager Support,Career Growth,latent_correlation,0.363367
+Manager Support,Recognition,latent_correlation,0.358476
+Manager Support,Workload & Wellbeing,latent_correlation,0.184681
+Manager Support,Leadership & Direction,latent_correlation,0.136832
+Manager Support,Pay & Benefits,latent_correlation,0.184153
+Manager Support,Inclusion & Belonging,latent_correlation,0.1883
+Manager Support,Tools & Process,latent_correlation,0.149391
+Career Growth,Recognition,latent_correlation,0.325319
+Career Growth,Workload & Wellbeing,latent_correlation,0.268606
+Career Growth,Leadership & Direction,latent_correlation,0.207608
+Career Growth,Pay & Benefits,latent_correlation,0.246152
+Career Growth,Inclusion & Belonging,latent_correlation,0.208027
+Career Growth,Tools & Process,latent_correlation,0.259939
+Recognition,Workload & Wellbeing,latent_correlation,0.21899
+Recognition,Leadership & Direction,latent_correlation,0.185975
+Recognition,Pay & Benefits,latent_correlation,0.205989
+Recognition,Inclusion & Belonging,latent_correlation,0.221165
+Recognition,Tools & Process,latent_correlation,0.206914
+Workload & Wellbeing,Leadership & Direction,latent_correlation,0.20659
+Workload & Wellbeing,Pay & Benefits,latent_correlation,0.265464
+Workload & Wellbeing,Inclusion & Belonging,latent_correlation,0.264847
+Workload & Wellbeing,Tools & Process,latent_correlation,0.369128
+Leadership & Direction,Pay & Benefits,latent_correlation,0.242991
+Leadership & Direction,Inclusion & Belonging,latent_correlation,0.219139
+Leadership & Direction,Tools & Process,latent_correlation,0.210324
+Pay & Benefits,Inclusion & Belonging,latent_correlation,0.223734
+Pay & Benefits,Tools & Process,latent_correlation,0.255099
+Inclusion & Belonging,Tools & Process,latent_correlation,0.226487
