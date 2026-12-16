@@ -115,7 +115,7 @@ a {{ color: var(--accent); text-decoration: none; }}
 <div class="kpis">
   <div class="kpi"><b>{nr["rate"]:.1%}</b><span>response rate</span></div>
   <div class="kpi"><b>{nr["observed"]:.0%}</b><span>of respondents engaged</span></div>
-  <div class="kpi"><b>{sens[2][1]:.0%}-{sens[0][1]:.0%}</b><span>likely across the workforce</span></div>
+  <div class="kpi"><b>{sens[-1][1]:.0%}-{sens[0][1]:.0%}</b><span>likely across the workforce</span></div>
   <div class="kpi"><b>{net["enps"]:+.0f}</b><span>eNPS</span></div>
   <div class="kpi"><b>{q[0]["rate"]:.1%}</b><span>resigned in the weakest-climate teams; {q[-1]["rate"]:.1%} in the strongest</span></div>
 </div>
@@ -124,7 +124,7 @@ a {{ color: var(--accent); text-decoration: none; }}
 <p>{nr["observed"]:.0%} of the people who answered are engaged. Weighted to everyone invited it is {nr["weighted"]:.1%}, and
 teams with the lowest response rates score {nr["low_rate_score"]:.0%} among those who did answer, against
 {nr["high_rate_score"]:.0%} where most answered: the least engaged answer least. Across the workforce engagement is probably
-between {sens[2][1]:.0%} and {sens[0][1]:.0%}.</p>
+between {sens[-1][1]:.0%} and {sens[0][1]:.0%}.</p>
 <p class="do"><b>Decide:</b> report the range, not the respondent figure; before the next survey, give shift workers and
 Operations the time and access to answer. That improves accuracy more than any weighting.</p>
 
@@ -174,7 +174,7 @@ how to find out.</li>
 <li>Which individuals will leave: team climate predicts team resignations, not people.</li>
 </ul></div>
 
-<footer>Synthetic survey, generated with a fixed seed. Full read-out, method and templates:
+<footer>Synthetic survey of Velatura, the portfolio's fictional company, generated with a fixed seed. Full read-out, method and templates:
 <a href="{SITE}">{SITE.removeprefix("https://")}</a> · github.com/D0M3N1C0X/engagement-survey-analytics. Not legal advice.</footer>
 </main>
 </body>

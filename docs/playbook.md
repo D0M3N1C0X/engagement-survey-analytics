@@ -22,19 +22,19 @@ the forms are in [templates/](../templates/).
 
 | Result | What it means | Do |
 |---|---|---|
-| Company engagement 54% favourable | 54% of **respondents**; the workforce is probably 50-53% | Quote it as a range. The weighted figure and the sensitivity table are in section 1 |
+| Company engagement 57% favourable | 57% of **respondents**; the workforce is probably 52-56% | Quote it as a range. The weighted figure and the sensitivity table are in section 1 |
 | Response rate lowest among shift workers and Operations | Their experience is under-weighted, and likely worse | Fix access (time, devices, language) before the next wave; it is worth more than weighting |
 | Manager Support the top driver in every resample | Where engagement and the dimension move together, robustly | Make it a company priority; manager development, not a campaign |
 | Pay & Benefits low score, low impact | A real grievance that does not separate engaged from disengaged here | Address it through the pay process; do not expect it to move engagement |
 | A team with a low score and an interval below the company | A team to support, not a manager to blame: the report is descriptive | HRBP conversation first; the briefing page is for the manager, not for their boss |
-| Lowest-quarter teams lose 16.8% a year, highest 7.3% | Team climate and resignations travel together | Put retention resources where team climate is weakest; never use the survey to guess individuals |
+| Lowest-quarter teams lose 15.2% a year, highest 6.8% | Team climate and resignations travel together | Put retention resources where team climate is weakest; never use the survey to guess individuals |
 | Action teams +15 points, comparison teams +1 | The plan's effect is the difference, +14, with a wide interval | Report the difference and the interval, never the before-and-after alone |
 
 ## Questions leaders will ask
 
 | Question | The answer the analysis supports |
 |---|---|
-| "What is our engagement?" | 54% of the people who answered; across the workforce probably between 50% and 53%, because the least engaged answer least. |
+| "What is our engagement?" | 57% of the people who answered; across the workforce probably between 52% and 56%, because the least engaged answer least. |
 | "Should we raise pay to fix engagement?" | Pay is a real complaint and a weak driver. A pay review buys goodwill; Manager Support, Career Growth and Recognition are what move engagement and retention here. |
 | "Which managers are the problem?" | The survey says which teams need support and on what. Scores are not adjusted for the team's work, size or history, and using them to rank managers is the fastest way to lose honest answers. |
 | "Did last year's action plans work?" | Only where some eligible teams waited. Here, +14 points on Manager Support where the plan ran, against teams that waited; a before-and-after alone would have claimed +15. |

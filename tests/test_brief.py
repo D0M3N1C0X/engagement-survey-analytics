@@ -21,7 +21,7 @@ class Brief(unittest.TestCase):
 
     def test_figures_match_the_read_out(self):
         page = (DELIV / "brief.html").read_text(encoding="utf-8")
-        for figure in ("72.4%", "16.8%", "7.3%", "+14.0 points", "52.7%"):
+        for figure in ("77.1%", "15.2%", "6.8%", "+6.8 points", "56.3%"):
             self.assertIn(figure, page)
             self.assertIn(figure.replace(" points", ""), REPORT)
 

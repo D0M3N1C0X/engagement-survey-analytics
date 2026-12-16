@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="site-assets/cover-dark.png">
-  <img alt="What the survey says, and whether acting on it worked: 16.8% resigned in the lowest-scoring quarter of teams against 7.3% in the highest; the action plan worth +14.0 points against its comparison group, truth +8.2; 223 figures reconciled with Excel." src="site-assets/cover-light.png">
+  <img alt="What the survey says, and whether acting on it worked: 15.2% resigned in the lowest-scoring quarter of Velatura's teams against 6.8% in the highest; the action plan worth +6.8 points against its comparison group, truth +8.3; 286 figures reconciled with Excel." src="site-assets/cover-light.png">
 </picture>
 
 <p align="center">
@@ -11,7 +11,7 @@
   <a href="deliverables/brief.pdf">One-page brief</a>
 </p>
 
-<p align="center"><sub>Part of a portfolio on HR questions: <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">read it as one story</a>. This survey runs on a synthetic organisation of its own.</sub></p>
+<p align="center"><sub>Part of a portfolio on HR questions: <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">read it as one story</a>. The invitees are the people of Velatura, the synthetic company every HR project in it shares.</sub></p>
 
 <p align="center">
   <a href="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml/badge.svg"></a>
@@ -30,6 +30,13 @@ hosted or validated production HR service.
 > **Synthetic data.** The survey, the answers and the comments are generated with a fixed
 > seed by [`src/generate_survey.py`](src/generate_survey.py). No real employee wrote any of
 > this. What is meant to be judged is the method.
+>
+> **One company.** The 3,483 people invited are Velatura's, the fictional group the portfolio shares: everyone in
+> post on 4 May 2026 in the frozen employee file and org chart of
+> [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics/tree/main/data#org---the-organisation-the-portfolio-shares)
+> (copied into [`data/source/`](data/source/), checksums in its manifest), in its 207 teams. Each person's
+> engagement leans on their score in that file, and the exits in May and June 2026 are the file's own; only the
+> answers and the ten months after June are drawn here.
 
 ---
 
@@ -38,7 +45,7 @@ hosted or validated production HR service.
 | If you are | Start with |
 |---|---|
 | An HR director with five minutes | [The one-page brief](deliverables/brief.pdf): four decisions - how to quote engagement, where to invest, where retention effort goes, how to prove action plans work - and what the survey cannot say. Rebuilt from the same functions as the read-out; printable on A4 |
-| Anyone about to quote "our engagement" | [Is it the workforce, or only the people who answered?](reports/survey_report.md#is-it-the-workforce-or-only-the-people-who-answered): raking to the invite list, the team-level trace of disengaged people not answering, and a sensitivity range. 54% of respondents are engaged; across the workforce probably 50-53%, and the generator's truth (50.7%) sits inside |
+| Anyone about to quote "our engagement" | [Is it the workforce, or only the people who answered?](reports/survey_report.md#is-it-the-workforce-or-only-the-people-who-answered): raking to the invite list, the team-level trace of disengaged people not answering, and a sensitivity range. 57% of respondents are engaged; across the workforce probably 52-56%, and the generator's truth (52.9%) sits inside |
 | The person who runs the survey cycle | [The playbook](docs/playbook.md): the cycle week by week, how to read each result, the questions leaders ask, eight pitfalls |
 | A people analytics colleague | [The methodology](docs/methodology.md): every choice, the alternative rejected, the limits |
 | Putting it into practice | [Templates in English and Italian](templates/): a confidentiality standard, a facilitator guide for the team session, a one-page team action plan, and an evaluation design that staggers plans so their effect can be measured |
@@ -67,17 +74,17 @@ complete respondents in five or more teams) and results by team, with every team
 hidden, not even its count shown. Results export to Excel; the file never leaves the computer.
 
 Its engine, [`web/engine.js`](web/engine.js), is checked on every change against
-[`src/tool_reference.py`](src/tool_reference.py) on this repository's data and 25 random surveys: 3,111 values
+[`src/tool_reference.py`](src/tool_reference.py) on this repository's data and 25 random surveys: 3,852 values
 agree. Building that check found a real bug in the read-out's loader: an eNPS of 0, the strongest detractor,
-was read as no answer. It is fixed; the headline eNPS stays −12.
+was read as no answer. It is fixed.
 
 ## The workbook
 
 [`deliverables/engagement_survey.xlsx`](deliverables/engagement_survey.xlsx) holds the read-out's core
-figures as live formulas over the 3,800 invitee rows: each respondent's favourable share per dimension is a
+figures as live formulas over the 3,483 invitee rows: each respondent's favourable share per dimension is a
 formula, and the other sheets average them into the dimension scores by department, the response rates, the
 eNPS and the team table that sets engagement against resignations by quartile. Its Reconciliation sheet sets
-223 figures against the Python values; CI recalculates the file with LibreOffice and fails if one disagrees,
+286 figures against the Python values; CI recalculates the file with LibreOffice and fails if one disagrees,
 through [excel-twin](https://github.com/D0M3N1C0X/excel-twin). The pipeline stays standard-library only:
 
 ```bash
@@ -95,11 +102,11 @@ the company, what to keep, and what to work on first, with two questions to open
 - **Only differences the data can carry.** A line says *above* or *below* the company only when the team's interval
   leaves the company figure out; the intervals are sized for the whole page, so chance alone calls a difference on
   about one page in ten. Shuffling respondents across teams checks it: about one in seven, which the page's limits
-  say. 114 of the 144 teams with results differ from the company somewhere; the rest are told so plainly.
+  say. 146 of the 207 teams differ from the company somewhere; the rest are told so plainly.
 - **Priorities that matter.** What to work on weighs each gap by how much that dimension drives engagement across
   the company (the relative weights of section 2).
-- **Confidentiality.** No item-level results and no comments; the 5 teams with fewer than five answers get a page
-  that shows nothing and says why.
+- **Confidentiality.** No item-level results and no comments; a team with fewer than five answers gets a page
+  that shows nothing and says why (none in this survey: Velatura's teams have 14 to 19 people).
 
 ## Analyse a survey locally
 
@@ -140,40 +147,39 @@ privacy specialist before using employee data.
 
 ## What the analysis found
 
-**Participation is the first finding, not a footnote.** 72.4% responded — but 61% in
-Operations against 83% in Finance & Legal, and 57% among shift workers against 79% at a desk.
+**Participation is the first finding, not a footnote.** 77.1% responded — but 67% in
+Operations against 85% in Finance, and 59% among shift workers against 83% everywhere else.
 Those gaps show who is represented; they do not tell us what non-respondents would have said.
 
-**The headline is an engagement index of 54% favourable and an eNPS of −12.** Career Growth
-scores lowest at 32% favourable, Inclusion & Belonging highest at 79%.
+**The headline is an engagement index of 57% favourable and an eNPS of −6.** Career Growth
+scores lowest at 33% favourable, Inclusion & Belonging highest at 80%.
 
 ![Dimension scores](reports/figures/01_dimension_scores.svg)
 
 **But what scores badly and what matters are different questions.** A relative weight
 analysis (Johnson's method — the drivers are far too correlated for raw regression
-coefficients) splits the 38% of explained variance across the eight dimensions:
+coefficients) splits the 33% of explained variance across the eight dimensions:
 
 ![Impact against performance](reports/figures/04_impact_vs_performance.svg)
 
-- **Manager Support carries 40% of the explained variance** — nearly three times the
-  bottom four dimensions combined (14%) — and came first in *every one* of 120 bootstrap
-  resamples.
-- **Career Growth (19% impact, 32% favourable) and Recognition (14%, 40%)** sit in the
+- **Manager Support carries 33% of the explained variance** — about twice the bottom four
+  dimensions combined (17%) — and came first in *every one* of 120 bootstrap resamples.
+- **Recognition (22% impact, 42% favourable) and Career Growth (18%, 33%)** sit in the
   fix-first quadrant: high impact, low score.
-- **Pay & Benefits scores 41% favourable and carries 4% impact.** Pay is the loudest theme
+- **Pay & Benefits scores 42% favourable and carries 3% impact.** Pay is the loudest theme
   in the free text and near the bottom of the scores, and it still is not what separates an
   engaged employee from a disengaged one here. That is an uncomfortable finding to present,
   which is exactly why it ships with a bootstrap behind it.
 
-**The company average hides the teams.** Across 86 teams with at least 15 respondents, the
-respondent-level engagement index runs from 18% to 94%; its bottom decile is 29% against 80%
-at the top. Nineteen teams have a 95% bootstrap interval below the observed company mean. This is an
+**The company average hides the teams.** Across 56 teams with at least 15 respondents, the
+respondent-level engagement index runs from 24% to 93%; its bottom decile is 35% against 83%
+at the top. Eight teams have a 95% bootstrap interval below the observed company mean. This is an
 exploratory screen, without multiplicity adjustment, and the company mean includes those
-teams. Teams in the top quartile on Manager Support score 72% against 36% in the bottom
-quartile, a 37-point descriptive gap inside this synthetic company.
+teams. Teams in the top quartile on Manager Support score 72% against 39% in the bottom
+quartile, a 33-point descriptive gap inside this synthetic company.
 
 **The free-text pattern is exploratory.** Across 44 eligible department-and-theme
-combinations, the share of distinct commenters raising a theme correlates **r = −0.55** with
+combinations, the share of distinct commenters raising a theme correlates **r = −0.62** with
 the favourable score on the mapped dimension. This is a descriptive cross-check, not
 independent validation or evidence that commenters represent the workforce.
 
@@ -187,12 +193,13 @@ The survey is confidential, so no answer can be traced to a person, and resignat
 The only honest join is the team: each team's scores at fieldwork against its resignations over the
 next twelve months ([`data/team_followup.csv`](data/team_followup.csv), team totals only). That answers
 the question leadership asks, *do low-scoring teams lose more people?*, and refuses the one it
-sometimes asks, *which of the people who answered badly will leave?*
+sometimes asks, *which of the people who answered badly will leave?* The first two months of that year are
+Velatura's recorded exits, from the employee file; the ten after the June snapshot are simulated.
 
-**The lowest-scoring quarter of teams lost 16.8% of its people in a year; the highest, 7.3%.** Every
-10 points of team engagement go with 0.85 times the resignation rate (0.80-0.90, Poisson with headcount
-as exposure, departments held constant). Recognition, Career Growth and Manager Support lead and cannot
-be told apart; Pay & Benefits, the loudest theme in the comments, has the weakest link to who stays.
+**The lowest-scoring quarter of teams lost 15.2% of its people in a year; the highest, 6.8%.** Every
+10 points of team engagement go with 0.87 times the resignation rate (0.82-0.92, Poisson with headcount
+as exposure, departments held constant). Career Growth, Manager Support, Recognition and Workload & Wellbeing
+lead and cannot be told apart.
 
 ![Team engagement against resignations](reports/figures/07_team_engagement_vs_exits.svg)
 
@@ -202,12 +209,12 @@ gains this section; without it, it says so and skips it.
 ## Did the action plan work? Two waves, and the trap between them
 
 A year after the first survey, half of the teams in the bottom third on Manager Support had a
-manager-support action plan, that half drawn at random. The action teams rose **+15.2 points**; the
-eligible teams with no plan moved +1.2 with nothing done, and the strongest teams fell 3.8: teams
+manager-support action plan, that half drawn at random. The action teams rose **+9.0 points**; the
+eligible teams with no plan moved +2.3 with nothing done, and the strongest teams fell 1.1: teams
 picked for a low score were partly unlucky, and a before-and-after comparison credits the bounce to
-the plan. Against the comparison group the plan is worth **+14.0 points** (95% interval +7.8 to
-+20.4, resampling teams). The generator knows the truth, **+8.2**: the interval covers it, and the
-estimate lands above it by chance, which with 23 teams a side is what an honest estimate looks like.
+the plan. Against the comparison group the plan is worth **+6.8 points** (95% interval +0.4 to
++13.1, resampling teams). The generator knows the truth, **+8.3**: the interval covers it, and with
+34 teams on the plan and 35 waiting the interval is wide, which is what an honest estimate looks like.
 The lesson for a real organisation is the design, not the number: pilot a plan on part of the eligible
 teams, and the second survey becomes evidence.
 
@@ -220,18 +227,18 @@ translations, and precisely enough to rank a team. Most survey read-outs never c
 check against what the generator knows each scale really measures
 ([`data/measurement_truth.csv`](data/measurement_truth.csv)):
 
-- **Reliability.** Cronbach's alpha runs from 0.72 to 0.87, within 0.06 of the true reliability on every scale. Where
+- **Reliability.** Cronbach's alpha runs from 0.73 to 0.89, within 0.06 of the true reliability on every scale. Where
   it runs high, the five-point rounding of similar questions errs the same way and alpha counts it as signal: on a
   coarse scale alpha is an upper bound.
 - **Eight scales, eight things.** Every item sits with its own scale (154 of 154 comparisons); the scales are distinct
-  (HTMT at most 0.39, against a 0.85 warning line); parallel analysis keeps 8 factors from 22 items. Corrected for
-  unreliability, the correlations between scales land within 0.02 of the true ones, against 0.06 uncorrected.
+  (HTMT at most 0.43, against a 0.85 warning line); parallel analysis keeps 8 factors from 22 items. Corrected for
+  unreliability, the correlations between scales land within 0.01 of the true ones, against 0.06 uncorrected.
 - **Same meaning in every country.** A differential item functioning screen, 44 tests by country and by shift work:
   no item flagged. Nothing was planted, so the screen raises no false alarm.
 - **Can a team be ranked?** Team means are most reliable for Manager Support (ICC(2) 0.93) and least for Leadership &
-  Direction (0.68); a team needs 9 respondents for its engagement index to be ranked with reliability 0.70.
-- **A 12-question pulse**, chosen on half the teams and tested on the other half: driver ranking 0.98 against the
-  full survey's, team engagement means 0.99.
+  Direction (0.57); a team needs 12 respondents for its engagement index to be ranked with reliability 0.70.
+- **A 12-question pulse**, chosen on half the teams and tested on the other half: driver ranking 0.93 against the
+  full survey's with the same top three, team engagement means 0.98.
 
 ![Scale distinctness](reports/figures/10_scale_distinctness.svg)
 
@@ -246,11 +253,11 @@ was built from, and the analysis scores itself against those labels before quoti
 
 | Measure | Result |
 |---|---|
-| Comments tagged with at least one theme | 97% of 1,234 verbatims |
-| Macro F1 across ten themes | **0.93** |
+| Comments tagged with at least one theme | 98% of 1,154 verbatims |
+| Macro F1 across ten themes | **0.94** |
 | Weakest theme (Manager relationship) | comments that mention a manager in passing get pulled in |
-| Sentiment vs the labelled tone | 67% of negative, 71% of positive comments correct |
-| Respondent's average comment sentiment vs their own eNPS (descriptive) | **r = 0.28** |
+| Sentiment vs the labelled tone | 68% of negative, 74% of positive comments correct |
+| Respondent's average comment sentiment vs their own eNPS (descriptive) | **r = 0.34** |
 
 That correlation is descriptive and not an external validation. The text pipeline does not
 judge an individual employee or comment.
@@ -258,7 +265,7 @@ judge an individual employee or comment.
 And the F1 has a ceiling of its own worth stating: the verbatims are assembled from a
 template bank, so a keyword lexicon has an easier job here than it would on real free text.
 The evaluation proves the pipeline is *measured* and that its weak spot is known — not that
-0.93 would survive contact with a real corpus.
+0.94 would survive contact with a real corpus.
 
 ---
 
@@ -304,7 +311,7 @@ correlation matrix.
 │   ├── build_briefings.py        one printable page per team: deliverables/manager_briefings.html
 │   ├── run_all.py                synthetic demo pipeline
 │   └── local_run.py              validated local CSV workflow
-├── data/                         generated CSVs + data dictionary
+├── data/                         generated CSVs + data dictionary; source/ = Velatura, copied from hr-people-analytics
 └── reports/
     ├── survey_report.md          the written read-out
     └── figures/                  10 SVG charts

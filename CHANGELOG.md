@@ -3,6 +3,28 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
+## Unreleased: the survey moves to Velatura, the portfolio's shared company
+
+**Every published figure moves**, because the invite list does. The survey no longer runs on an organisation of its
+own (3,800 invented people in 149 teams): it runs on Velatura's people, the 3,483 in post on 4 May 2026 in the frozen
+employee file and org chart of hr-people-analytics, copied into `data/source/` and checked against that
+repository's manifest (`tests/test_source.py`). Departments take Velatura's names (Sales, Tech, Finance, HR),
+teams are the org chart's 207, each person's engagement leans on their score in the employee file, and the exits
+of May and June 2026 in the follow-up are the file's own; the ten months after June are still simulated.
+
+The method is unchanged and so are the planted effects: the driver weights, the manager effect, non-response,
+the comment mix, the action plan and the eight-factor instrument. Every test that grades the analysis against
+the truth still passes. Headlines, old to new: response 72.4% to 77.1%; engagement 54% to 57%, eNPS -12 to -6;
+lowest against highest quarter of teams 16.8% to 15.2% and 7.3% to 6.8% resigned in a year; the action plan's
+effect +14.0 (truth +8.2) to +6.8 (truth +8.3), with 34 teams on the plan.
+
+Fixed on the way:
+- **The workforce range now covers the whole sensitivity table** (0 to 20 points less favourable) and says whether
+  the truth falls inside it, instead of always saying so. On the old data the 0 to 10 point range held the truth;
+  on Velatura's, where non-response follows engagement more strongly, it did not.
+- **The workbook cut quartiles differently from Python when the number of teams is not a multiple of four** (144
+  was, 207 is not), and broke ties on unrounded averages. Both now follow the read-out: 286 of 286 figures agree.
+
 ## 2026-12-15: does the questionnaire measure what it claims?
 
 Added, without changing any earlier number (the truth file is derived from answers already drawn and uses no random
