@@ -150,13 +150,15 @@ def run() -> str:
             f"{100 * abs(e['observed'] - t['invited']):.1f} needed: the part of the bias the HRIS can see. The rest "
             "is the people who did not answer because they are disengaged. In the table's terms the truth is "
             f"non-respondents about {100 * (e['weighted'] - t['invited']) / (1 - e['rate']):.0f} points less "
-            "favourable than respondents like them: inside the range below.",
+            "favourable than respondents like them: "
+            + ("inside the range above." if e["sensitivity"][-1][1] <= t["invited"] <= e["sensitivity"][0][1]
+               else "outside the range above, which is why it has to be wide."),
             "",
         ]
     md += [
         f"**How to quote it.** Not \"engagement is {pct(e['observed'])}\" but \"{pct(e['observed'])} of the people "
         f"who answered are engaged; across the workforce it is probably lower, between "
-        f"{pct(e['sensitivity'][2][1])} and {pct(e['sensitivity'][0][1])}\". Raising the response rate among shift "
+        f"{pct(e['sensitivity'][-1][1])} and {pct(e['sensitivity'][0][1])}\". Raising the response rate among shift "
         "workers and in Operations, where it is lowest, is worth more to the next survey's accuracy than any "
         "weighting.",
     ]

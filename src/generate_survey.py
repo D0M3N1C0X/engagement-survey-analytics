@@ -1,8 +1,9 @@
 """
 Synthetic engagement-survey generator.
 
-Builds a complete annual survey for a fictional European services group
-(~3,800 invited employees across 4 countries and 148 teams):
+Builds a complete annual survey for Velatura, the fictional European services group the portfolio shares.
+The invite list is Velatura's own people: everyone in post on the first day of fieldwork, read from the frozen
+employee file and the org chart of hr-people-analytics (copied, checksum-pinned, into data/source/):
 
     data/teams.csv             one row per team, with its manager
     data/survey_responses.csv  one row per *invited* employee - answers only
@@ -30,10 +31,11 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 
 SEED = 7
-N_EMPLOYEES = 3800
+SOURCE = DATA / "source"
 SURVEY_NAME = "Voice 2026"
 FIELD_START = "2026-05-04"
 FIELD_END = "2026-05-22"
+SNAPSHOT = "2026-06-30"                # the employee file's last day; later exits are simulated
 
 rng = random.Random(SEED)
 
@@ -98,37 +100,34 @@ RESPONSE_LABELS = {1: "Strongly disagree", 2: "Disagree", 3: "Neither",
 # Organisation
 # --------------------------------------------------------------------------
 
-COUNTRIES = {"IT": 0.29, "PL": 0.33, "DE": 0.22, "ES": 0.16}
-
-# department -> (share of headcount, share of shift-based roles)
+# department -> share of shift-based roles among people working on site (fewer among hybrid and remote staff). The departments, countries, levels,
+# tenure and work model of every invitee come from Velatura's employee file; only shifts are drawn here.
 DEPARTMENTS = {
-    "Operations": (0.31, 0.75),
-    "Customer Service": (0.24, 0.55),
-    "Commercial": (0.14, 0.05),
-    "Technology": (0.13, 0.02),
-    "Finance & Legal": (0.09, 0.0),
-    "People & Workplace": (0.09, 0.05),
+    "Operations": 0.75,
+    "Customer Service": 0.55,
+    "Sales": 0.05,
+    "Tech": 0.02,
+    "Finance": 0.0,
+    "HR": 0.05,
 }
 
-LEVELS = {"Individual contributor": 0.72, "Team lead": 0.18,
-          "Manager": 0.08, "Senior leader": 0.02}
-TENURES = {"< 1 year": 0.19, "1-2 years": 0.24, "3-5 years": 0.27,
-           "6-10 years": 0.19, "10 years +": 0.11}
-WORK_MODELS = {"Onsite": 0.46, "Hybrid": 0.40, "Remote": 0.14}
+# How strongly each person's engagement leans on their engagement score in the employee file (standardised). It
+# is what makes the survey and hr-people-analytics describe the same people: those who score low there are less
+# engaged here, answer less often and leave more. It enters the engagement outcome only, not the eight driver
+# dimensions, so the drivers' weights and the instrument's eight-factor structure are planted exactly as before.
+FILE_ANCHOR = 0.35
 
-# Country and department pull each dimension around a little, so the heatmap
-# has real structure instead of noise.
 COUNTRY_EFFECT = {"IT": -0.05, "PL": 0.08, "DE": -0.10, "ES": 0.06}
 DEPARTMENT_EFFECT = {
     "Operations": {"Workload & Wellbeing": -0.45, "Career Growth": -0.30,
                    "Tools & Process": -0.25, "Pay & Benefits": -0.20},
     "Customer Service": {"Workload & Wellbeing": -0.30, "Recognition": -0.25,
                          "Career Growth": -0.20},
-    "Technology": {"Pay & Benefits": 0.25, "Tools & Process": 0.20,
-                   "Leadership & Direction": -0.20},
-    "Commercial": {"Recognition": 0.15, "Workload & Wellbeing": -0.15},
-    "Finance & Legal": {"Career Growth": -0.15},
-    "People & Workplace": {"Inclusion & Belonging": 0.20, "Pay & Benefits": -0.15},
+    "Tech": {"Pay & Benefits": 0.25, "Tools & Process": 0.20,
+             "Leadership & Direction": -0.20},
+    "Sales": {"Recognition": 0.15, "Workload & Wellbeing": -0.15},
+    "Finance": {"Career Growth": -0.15},
+    "HR": {"Inclusion & Belonging": 0.20, "Pay & Benefits": -0.15},
 }
 LEVEL_EFFECT = {"Individual contributor": -0.10, "Team lead": 0.05,
                 "Manager": 0.25, "Senior leader": 0.55}
@@ -190,34 +189,90 @@ WEIGHTS = {dim: w for dim, (_t, w) in DIMENSIONS.items()}
 # Teams
 # --------------------------------------------------------------------------
 
-def make_teams() -> list[dict]:
-    teams = []
-    team_no = 0
-    for dept, (share, _shift) in DEPARTMENTS.items():
-        headcount = int(N_EMPLOYEES * share)
-        assigned = 0
-        while assigned < headcount:
-            size = min(headcount - assigned, max(4, int(rng.triangular(4, 60, 18))))
-            if headcount - assigned - size < 4:
-                size = headcount - assigned
-            team_no += 1
-            country = pick(COUNTRIES)
+def _read(name: str) -> list[dict]:
+    with (SOURCE / name).open(newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
 
-            # Manager quality is the single biggest source of team-to-team
-            # variation in any real survey, so it gets its own latent value.
-            manager_quality = rng.gauss(0, 0.52)
-            teams.append({
-                "team_id": f"T{team_no:03d}",
-                "team_name": f"{dept.split(' ')[0]} {country} {team_no:03d}",
-                "department": dept,
-                "country": country,
-                "manager_id": f"M{team_no:03d}",
-                "manager_tenure_months": int(clamp(rng.expovariate(1 / 30) + 2, 2, 140)),
-                "team_size": size,
-                "_manager_quality": manager_quality,
-                "_team_effect": rng.gauss(0, 0.22),
-            })
-            assigned += size
+
+def _months(start: str, end: str) -> int:
+    y1, m1, d1 = map(int, start.split("-"))
+    y2, m2, d2 = map(int, end.split("-"))
+    return (y2 - y1) * 12 + (m2 - m1) - (d2 < d1)
+
+
+def tenure_band(months: int) -> str:
+    years = months / 12
+    if years < 1:
+        return "< 1 year"
+    if years < 3:
+        return "1-2 years"
+    if years < 6:
+        return "3-5 years"
+    if years < 11:
+        return "6-10 years"
+    return "10 years +"
+
+
+def survey_level(person: dict, role: str) -> str:
+    """The survey's four reporting levels, from the employee file's L1-L6 and the org chart's roles."""
+    if role in ("unit head", "country head", "chief executive") or person["job_level"] == "L6":
+        return "Senior leader"
+    if role == "team lead":
+        return "Team lead"
+    if person["job_level"] in ("L4", "L5"):
+        return "Manager"
+    return "Individual contributor"
+
+
+def invitees() -> list[dict]:
+    """Everyone in post on the first day of fieldwork, with their team in the org chart.
+
+    A unit's head has no team of their own in the chart; for the survey they are counted in their unit's first
+    team, so no group of one is ever reported."""
+    people = {p["employee_id"]: p for p in _read("employees.csv")}
+    placed = {a["employee_id"]: a for a in _read("assignments.csv")}
+    scores = [int(p["engagement_score"]) for p in people.values()]
+    mean = sum(scores) / len(scores)
+    sd = math.sqrt(sum((x - mean) ** 2 for x in scores) / len(scores))
+    rows = []
+    for pid in sorted(people):
+        p = people[pid]
+        if p["hire_date"] > FIELD_START or (p["exit_date"] and p["exit_date"] <= FIELD_START):
+            continue
+        a = placed[pid]
+        team = a["team_id"]
+        if team.endswith("-00"):
+            team = team[:-3] + "-01"
+        rows.append({**p, "team_id": team, "role": a["role"],
+                     "_file_z": (int(p["engagement_score"]) - mean) / sd})
+    return rows
+
+
+def make_teams(people: list[dict]) -> list[dict]:
+    """Velatura's teams as they stood on the first day of fieldwork, each with a drawn manager quality."""
+    size: dict[str, int] = {}
+    for p in people:
+        size[p["team_id"]] = size.get(p["team_id"], 0) + 1
+    staff = {p["employee_id"]: p for p in _read("employees.csv")}
+    teams = []
+    for t in _read("teams.csv"):
+        if t["team_id"] not in size:
+            continue
+        lead = staff[t["lead_id"]]
+        # Manager quality is the single biggest source of team-to-team
+        # variation in any real survey, so it gets its own latent value.
+        manager_quality = rng.gauss(0, 0.52)
+        teams.append({
+            "team_id": t["team_id"],
+            "team_name": t["team_name"],
+            "department": t["department"],
+            "country": t["country"],
+            "manager_id": t["lead_id"],
+            "manager_tenure_months": max(0, _months(lead["hire_date"], FIELD_START)),
+            "team_size": size[t["team_id"]],
+            "_manager_quality": manager_quality,
+            "_team_effect": rng.gauss(0, 0.22),
+        })
     return teams
 
 
@@ -225,20 +280,25 @@ def make_teams() -> list[dict]:
 # Respondents
 # --------------------------------------------------------------------------
 
-def make_responses(teams: list[dict]) -> list[dict]:
+def make_responses(teams: list[dict], people: list[dict]) -> list[dict]:
     rows = []
     person_no = 0
+    members: dict[str, list[dict]] = {}
+    for p in people:
+        members.setdefault(p["team_id"], []).append(p)
 
     for team in teams:
         dept = team["department"]
-        shift_share = DEPARTMENTS[dept][1]
+        shift_share = DEPARTMENTS[dept]
 
-        for _ in range(team["team_size"]):
+        for person in members[team["team_id"]]:
             person_no += 1
-            level = pick(LEVELS)
-            tenure = pick(TENURES)
-            work_model = "Onsite" if rng.random() < shift_share else pick(WORK_MODELS)
-            shift_worker = int(work_model == "Onsite" and rng.random() < shift_share)
+            level = survey_level(person, person["role"])
+            tenure = tenure_band(_months(person["hire_date"], FIELD_START))
+            work_model = person["work_model"]
+            # Shifts run on site and, in the contact centres, from home on a rota too.
+            on_rota = {"Onsite": 1.0, "Hybrid": 0.6, "Remote": 0.3}[work_model]
+            shift_worker = int(rng.random() < shift_share * on_rota)
 
             # ---- latent satisfaction per dimension ----------------------
             latent = {}
@@ -259,7 +319,8 @@ def make_responses(teams: list[dict]) -> list[dict]:
                 latent[dim] = value
 
             engagement_latent = (sum(WEIGHTS[d] * latent[d] for d in DIMENSIONS)
-                                 / sum(WEIGHTS.values()) + rng.gauss(0, 0.42))
+                                 / sum(WEIGHTS.values()) + FILE_ANCHOR * person["_file_z"]
+                                 + rng.gauss(0, 0.42))
 
             # ---- who actually responds ---------------------------------
             # Disengaged people and shift workers answer less often: the
@@ -302,6 +363,7 @@ def make_responses(teams: list[dict]) -> list[dict]:
 
             row["_latent"] = latent
             row["_engagement"] = engagement_latent
+            row["_person"] = person
             rows.append(row)
 
     return rows
@@ -609,15 +671,25 @@ def simulate_followup(teams: list[dict], responses: list[dict]) -> list[dict]:
     non-respondents alike: the survey cannot see the people who did not answer, but they still leave.
     Only team totals are written, as an HR team would hold them: the survey is confidential, so exits can be
     set against answers team by team, never person by person.
+
+    The first two months, May and June 2026, are not simulated: they are in Velatura's employee file, and the
+    exits counted there are the file's own, with their recorded type. Only the ten months after the snapshot are
+    drawn.
     """
     follow = random.Random(SEED + 1)
     exits = {t["team_id"]: [0, 0] for t in teams}
+    snapshot_months = _months(FIELD_START, SNAPSHOT) + 1      # May and June 2026 are in the employee file
     for r in responses:
+        person = r["_person"]
+        if person["exit_date"]:
+            # Left before the snapshot: the employee file already says how. These exits are Velatura's own.
+            exits[r["team_id"]][0 if person["exit_type"] == "Voluntary" else 1] += 1
+            continue
         logit = (-4.50 - 0.55 * r["_engagement"] - 0.30 * r["_latent"]["Manager Support"]
                  + 0.35 * int(r["shift_worker"]) + 0.45 * (r["tenure_band"] == "< 1 year")
                  - 0.25 * (r["job_level"] in ("Manager", "Senior leader")))
         p_month = 1 / (1 + math.exp(-logit))
-        for _ in range(12):
+        for _ in range(12 - snapshot_months):
             u = follow.random()
             if u < p_month:
                 exits[r["team_id"]][0] += 1
@@ -662,7 +734,7 @@ def simulate_wave2(teams: list[dict], responses: list[dict]) -> tuple[list[dict]
     rng = random.Random(SEED + 2)
     wave2_teams = [dict(t, _manager_quality=t["_manager_quality"] + (ACTION_EFFECT if t["team_id"] in action else 0.0))
                    for t in teams]
-    rows = make_responses(wave2_teams)
+    rows = make_responses(wave2_teams, [r["_person"] for r in responses])
     for r in rows:
         r["response_id"] = "W2-" + r["response_id"][1:]
         if r["submitted_date"]:
@@ -731,8 +803,9 @@ def measurement_truth(responses: list[dict]) -> list[dict]:
 def main() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
 
-    teams = make_teams()
-    responses = make_responses(teams)
+    people = invitees()
+    teams = make_teams(people)
+    responses = make_responses(teams, people)
     comments = make_comments(responses)
 
     write_csv(DATA / "teams.csv", teams)

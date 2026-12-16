@@ -167,7 +167,7 @@ class Builder:
         frame, _ = turn.team_frame()
         frame = sorted(frame, key=lambda t: t["team_id"])
         n = len(frame)
-        head(ws, 4, ["Team", "Respondents", "Engagement", "Headcount", "Resigned", "Rank", "Quartile"])
+        head(ws, 4, ["Team", "Respondents", "Engagement", "Headcount", "Resigned", "Rank", "Quartile", "Engagement, rounded"])
         first, last = 5, 4 + n
         for k, t in enumerate(frame):
             r = first + k
@@ -176,8 +176,10 @@ class Builder:
             put(ws, f"C{r}", f'=AVERAGEIFS({self.rng("Engagement")},{self.rng("team_id")},A{r})', fmt="0.0%")
             put(ws, f"D{r}", t["headcount"], color=BLUE)
             put(ws, f"E{r}", t["exits"], color=BLUE)
-            put(ws, f"F{r}", f'=COUNTIF($C${first}:$C${last},"<"&C{r})+COUNTIFS($C${first}:$C${last},C{r},$A${first}:$A${last},"<"&A{r})+1')
-            put(ws, f"G{r}", f"=INT((F{r}-1)*4/{n})+1")
+            put(ws, f"H{r}", f"=ROUND(C{r},9)", fmt="0.0%")
+            put(ws, f"F{r}", f'=COUNTIF($H${first}:$H${last},"<"&H{r})+COUNTIFS($H${first}:$H${last},H{r},$A${first}:$A${last},"<"&A{r})+1')
+            # Quartile boundaries as the read-out cuts them (Python's q * n // 4), right when n is not a multiple of 4
+            put(ws, f"G{r}", f"=1+(F{r}-1>=INT({n}/4))+(F{r}-1>=INT({2 * n}/4))+(F{r}-1>=INT({3 * n}/4))")
             self.check("Teams", f"{t['team_id']}: engagement", t["engagement"], f"'Teams and exits'!C{r}")
         q = turn.quartiles(frame)
         r0 = last + 3

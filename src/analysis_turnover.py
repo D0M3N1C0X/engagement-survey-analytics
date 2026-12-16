@@ -101,7 +101,9 @@ def top_driver() -> str:
 
 
 def quartiles(frame: list[dict]) -> list[dict]:
-    ranked = sorted(frame, key=lambda t: (t["engagement"], t["team_id"]))
+    # Rounded before ranking, so teams that tie (common with 14-19 people) tie in a spreadsheet too, whatever the
+    # order its averages were summed in; ties are broken by team id.
+    ranked = sorted(frame, key=lambda t: (round(t["engagement"], 9), t["team_id"]))
     out = []
     for q in range(4):
         part = ranked[q * len(ranked) // 4:(q + 1) * len(ranked) // 4]

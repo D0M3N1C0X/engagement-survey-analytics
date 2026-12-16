@@ -1,150 +1,208 @@
 team_id,team_name,department,country,manager_id,manager_tenure_months,team_size
-T001,Operations IT 001,Operations,IT,M001,25,20
-T002,Operations IT 002,Operations,IT,M002,19,21
-T003,Operations IT 003,Operations,IT,M003,5,11
-T004,Operations DE 004,Operations,DE,M004,17,17
-T005,Operations IT 005,Operations,IT,M005,6,52
-T006,Operations PL 006,Operations,PL,M006,28,13
-T007,Operations PL 007,Operations,PL,M007,3,30
-T008,Operations DE 008,Operations,DE,M008,28,16
-T009,Operations PL 009,Operations,PL,M009,10,24
-T010,Operations PL 010,Operations,PL,M010,12,28
-T011,Operations IT 011,Operations,IT,M011,6,53
-T012,Operations IT 012,Operations,IT,M012,27,25
-T013,Operations PL 013,Operations,PL,M013,28,42
-T014,Operations DE 014,Operations,DE,M014,34,24
-T015,Operations DE 015,Operations,DE,M015,53,10
-T016,Operations PL 016,Operations,PL,M016,20,18
-T017,Operations IT 017,Operations,IT,M017,6,15
-T018,Operations PL 018,Operations,PL,M018,19,17
-T019,Operations ES 019,Operations,ES,M019,11,27
-T020,Operations PL 020,Operations,PL,M020,6,22
-T021,Operations IT 021,Operations,IT,M021,28,15
-T022,Operations IT 022,Operations,IT,M022,27,18
-T023,Operations DE 023,Operations,DE,M023,35,49
-T024,Operations ES 024,Operations,ES,M024,49,10
-T025,Operations PL 025,Operations,PL,M025,3,22
-T026,Operations IT 026,Operations,IT,M026,3,11
-T027,Operations IT 027,Operations,IT,M027,2,4
-T028,Operations PL 028,Operations,PL,M028,14,42
-T029,Operations IT 029,Operations,IT,M029,20,21
-T030,Operations IT 030,Operations,IT,M030,11,25
-T031,Operations IT 031,Operations,IT,M031,24,39
-T032,Operations PL 032,Operations,PL,M032,117,14
-T033,Operations DE 033,Operations,DE,M033,7,42
-T034,Operations PL 034,Operations,PL,M034,9,36
-T035,Operations ES 035,Operations,ES,M035,53,38
-T036,Operations IT 036,Operations,IT,M036,2,35
-T037,Operations IT 037,Operations,IT,M037,96,8
-T038,Operations ES 038,Operations,ES,M038,15,23
-T039,Operations IT 039,Operations,IT,M039,31,17
-T040,Operations ES 040,Operations,ES,M040,50,44
-T041,Operations DE 041,Operations,DE,M041,43,12
-T042,Operations IT 042,Operations,IT,M042,50,24
-T043,Operations PL 043,Operations,PL,M043,40,51
-T044,Operations IT 044,Operations,IT,M044,51,15
-T045,Operations DE 045,Operations,DE,M045,14,14
-T046,Operations IT 046,Operations,IT,M046,33,27
-T047,Operations ES 047,Operations,ES,M047,54,26
-T048,Operations IT 048,Operations,IT,M048,28,11
-T049,Customer PL 049,Customer Service,PL,M049,15,18
-T050,Customer PL 050,Customer Service,PL,M050,76,24
-T051,Customer PL 051,Customer Service,PL,M051,19,25
-T052,Customer IT 052,Customer Service,IT,M052,21,15
-T053,Customer PL 053,Customer Service,PL,M053,26,34
-T054,Customer IT 054,Customer Service,IT,M054,11,37
-T055,Customer PL 055,Customer Service,PL,M055,75,36
-T056,Customer PL 056,Customer Service,PL,M056,37,23
-T057,Customer PL 057,Customer Service,PL,M057,38,24
-T058,Customer ES 058,Customer Service,ES,M058,88,42
-T059,Customer IT 059,Customer Service,IT,M059,4,40
-T060,Customer IT 060,Customer Service,IT,M060,70,17
-T061,Customer DE 061,Customer Service,DE,M061,66,15
-T062,Customer IT 062,Customer Service,IT,M062,22,51
-T063,Customer DE 063,Customer Service,DE,M063,23,55
-T064,Customer IT 064,Customer Service,IT,M064,2,20
-T065,Customer PL 065,Customer Service,PL,M065,31,27
-T066,Customer IT 066,Customer Service,IT,M066,108,26
-T067,Customer IT 067,Customer Service,IT,M067,11,13
-T068,Customer PL 068,Customer Service,PL,M068,10,14
-T069,Customer ES 069,Customer Service,ES,M069,4,14
-T070,Customer DE 070,Customer Service,DE,M070,85,10
-T071,Customer DE 071,Customer Service,DE,M071,4,30
-T072,Customer PL 072,Customer Service,PL,M072,80,42
-T073,Customer IT 073,Customer Service,IT,M073,5,18
-T074,Customer IT 074,Customer Service,IT,M074,12,15
-T075,Customer IT 075,Customer Service,IT,M075,14,36
-T076,Customer IT 076,Customer Service,IT,M076,26,7
-T077,Customer PL 077,Customer Service,PL,M077,53,16
-T078,Customer PL 078,Customer Service,PL,M078,23,23
-T079,Customer ES 079,Customer Service,ES,M079,38,32
-T080,Customer PL 080,Customer Service,PL,M080,6,30
-T081,Customer DE 081,Customer Service,DE,M081,4,11
-T082,Customer ES 082,Customer Service,ES,M082,10,40
-T083,Customer PL 083,Customer Service,PL,M083,11,19
-T084,Customer ES 084,Customer Service,ES,M084,103,13
-T085,Commercial PL 085,Commercial,PL,M085,21,19
-T086,Commercial IT 086,Commercial,IT,M086,11,25
-T087,Commercial PL 087,Commercial,PL,M087,12,12
-T088,Commercial PL 088,Commercial,PL,M088,34,17
-T089,Commercial ES 089,Commercial,ES,M089,127,34
-T090,Commercial DE 090,Commercial,DE,M090,56,14
-T091,Commercial DE 091,Commercial,DE,M091,6,44
-T092,Commercial PL 092,Commercial,PL,M092,54,26
-T093,Commercial ES 093,Commercial,ES,M093,9,28
-T094,Commercial IT 094,Commercial,IT,M094,56,8
-T095,Commercial DE 095,Commercial,DE,M095,22,27
-T096,Commercial DE 096,Commercial,DE,M096,24,5
-T097,Commercial IT 097,Commercial,IT,M097,4,31
-T098,Commercial DE 098,Commercial,DE,M098,113,18
-T099,Commercial PL 099,Commercial,PL,M099,45,25
-T100,Commercial DE 100,Commercial,DE,M100,10,29
-T101,Commercial PL 101,Commercial,PL,M101,3,35
-T102,Commercial DE 102,Commercial,DE,M102,12,18
-T103,Commercial PL 103,Commercial,PL,M103,69,26
-T104,Commercial ES 104,Commercial,ES,M104,20,16
-T105,Commercial ES 105,Commercial,ES,M105,9,39
-T106,Commercial IT 106,Commercial,IT,M106,24,36
-T107,Technology IT 107,Technology,IT,M107,67,49
-T108,Technology IT 108,Technology,IT,M108,2,33
-T109,Technology PL 109,Technology,PL,M109,6,5
-T110,Technology PL 110,Technology,PL,M110,43,20
-T111,Technology IT 111,Technology,IT,M111,71,40
-T112,Technology PL 112,Technology,PL,M112,28,19
-T113,Technology PL 113,Technology,PL,M113,5,21
-T114,Technology IT 114,Technology,IT,M114,11,40
-T115,Technology IT 115,Technology,IT,M115,66,26
-T116,Technology DE 116,Technology,DE,M116,25,38
-T117,Technology IT 117,Technology,IT,M117,43,34
-T118,Technology IT 118,Technology,IT,M118,6,31
-T119,Technology PL 119,Technology,PL,M119,114,24
-T120,Technology DE 120,Technology,DE,M120,17,18
-T121,Technology IT 121,Technology,IT,M121,22,15
-T122,Technology ES 122,Technology,ES,M122,6,17
-T123,Technology IT 123,Technology,IT,M123,10,16
-T124,Technology PL 124,Technology,PL,M124,17,18
-T125,Technology PL 125,Technology,PL,M125,3,22
-T126,Technology ES 126,Technology,ES,M126,31,8
-T127,Finance IT 127,Finance & Legal,IT,M127,17,42
-T128,Finance ES 128,Finance & Legal,ES,M128,2,23
-T129,Finance DE 129,Finance & Legal,DE,M129,28,9
-T130,Finance PL 130,Finance & Legal,PL,M130,60,4
-T131,Finance IT 131,Finance & Legal,IT,M131,24,51
-T132,Finance ES 132,Finance & Legal,ES,M132,45,32
-T133,Finance PL 133,Finance & Legal,PL,M133,9,24
-T134,Finance DE 134,Finance & Legal,DE,M134,10,46
-T135,Finance DE 135,Finance & Legal,DE,M135,24,30
-T136,Finance PL 136,Finance & Legal,PL,M136,2,28
-T137,Finance PL 137,Finance & Legal,PL,M137,66,19
-T138,Finance IT 138,Finance & Legal,IT,M138,38,24
-T139,Finance IT 139,Finance & Legal,IT,M139,18,10
-T140,People DE 140,People & Workplace,DE,M140,3,18
-T141,People PL 141,People & Workplace,PL,M141,49,20
-T142,People PL 142,People & Workplace,PL,M142,13,35
-T143,People IT 143,People & Workplace,IT,M143,12,39
-T144,People PL 144,People & Workplace,PL,M144,18,49
-T145,People ES 145,People & Workplace,ES,M145,9,31
-T146,People IT 146,People & Workplace,IT,M146,16,52
-T147,People ES 147,People & Workplace,ES,M147,82,44
-T148,People IT 148,People & Workplace,IT,M148,2,20
-T149,People PL 149,People & Workplace,PL,M149,7,34
+DE-CUST-01,Customer Service Munich 1,Customer Service,DE,E01269,165,19
+DE-CUST-02,Customer Service Munich 2,Customer Service,DE,E03803,138,18
+DE-CUST-03,Customer Service Munich 3,Customer Service,DE,E02230,101,16
+DE-CUST-04,Customer Service Munich 4,Customer Service,DE,E00532,96,18
+DE-CUST-05,Customer Service Munich 5,Customer Service,DE,E03162,93,17
+DE-CUST-06,Customer Service Munich 6,Customer Service,DE,E00984,91,17
+DE-CUST-07,Customer Service Munich 7,Customer Service,DE,E02533,88,17
+DE-CUST-08,Customer Service Munich 8,Customer Service,DE,E02704,83,18
+DE-CUST-09,Customer Service Munich 9,Customer Service,DE,E03458,74,18
+DE-CUST-10,Customer Service Munich 10,Customer Service,DE,E02815,73,19
+DE-CUST-11,Customer Service Munich 11,Customer Service,DE,E01608,70,17
+DE-CUST-12,Customer Service Munich 12,Customer Service,DE,E00705,67,17
+DE-FINA-01,Finance Munich 1,Finance,DE,E02666,139,17
+DE-FINA-02,Finance Munich 2,Finance,DE,E03349,126,14
+DE-FINA-03,Finance Munich 3,Finance,DE,E01918,102,17
+DE-FINA-04,Finance Munich 4,Finance,DE,E02285,97,15
+DE-FINA-05,Finance Munich 5,Finance,DE,E01428,88,15
+DE-HR-01,HR Munich 1,HR,DE,E02403,154,16
+DE-HR-02,HR Munich 2,HR,DE,E01140,130,15
+DE-HR-03,HR Munich 3,HR,DE,E03611,101,14
+DE-HR-04,HR Munich 4,HR,DE,E03966,65,14
+DE-HR-05,HR Munich 5,HR,DE,E02196,51,13
+DE-OPER-01,Operations Munich 1,Operations,DE,E00079,126,18
+DE-OPER-02,Operations Munich 2,Operations,DE,E00867,124,18
+DE-OPER-03,Operations Munich 3,Operations,DE,E01671,117,18
+DE-OPER-04,Operations Munich 4,Operations,DE,E00392,106,16
+DE-OPER-05,Operations Munich 5,Operations,DE,E01451,91,17
+DE-OPER-06,Operations Munich 6,Operations,DE,E03873,88,17
+DE-OPER-07,Operations Munich 7,Operations,DE,E01504,70,17
+DE-OPER-08,Operations Munich 8,Operations,DE,E01462,61,17
+DE-OPER-09,Operations Munich 9,Operations,DE,E03423,60,17
+DE-OPER-10,Operations Munich 10,Operations,DE,E02865,57,16
+DE-OPER-11,Operations Munich 11,Operations,DE,E01907,48,16
+DE-SALE-01,Sales Munich 1,Sales,DE,E02304,165,17
+DE-SALE-02,Sales Munich 2,Sales,DE,E03650,165,14
+DE-SALE-03,Sales Munich 3,Sales,DE,E03685,165,15
+DE-SALE-04,Sales Munich 4,Sales,DE,E02661,153,15
+DE-SALE-05,Sales Munich 5,Sales,DE,E02194,137,15
+DE-SALE-06,Sales Munich 6,Sales,DE,E03515,115,15
+DE-TECH-01,Tech Munich 1,Tech,DE,E01227,160,17
+DE-TECH-02,Tech Munich 2,Tech,DE,E03032,145,17
+DE-TECH-03,Tech Munich 3,Tech,DE,E02131,112,16
+DE-TECH-04,Tech Munich 4,Tech,DE,E02372,106,17
+DE-TECH-05,Tech Munich 5,Tech,DE,E01922,70,18
+DE-TECH-06,Tech Munich 6,Tech,DE,E01220,55,17
+ES-CUST-01,Customer Service Barcelona 1,Customer Service,ES,E01762,165,19
+ES-CUST-02,Customer Service Barcelona 2,Customer Service,ES,E02378,165,17
+ES-CUST-03,Customer Service Barcelona 3,Customer Service,ES,E02725,146,17
+ES-CUST-04,Customer Service Barcelona 4,Customer Service,ES,E01113,145,16
+ES-CUST-05,Customer Service Barcelona 5,Customer Service,ES,E03424,143,16
+ES-CUST-06,Customer Service Barcelona 6,Customer Service,ES,E00107,108,15
+ES-CUST-07,Customer Service Barcelona 7,Customer Service,ES,E00243,101,16
+ES-CUST-08,Customer Service Barcelona 8,Customer Service,ES,E01609,100,16
+ES-CUST-09,Customer Service Barcelona 9,Customer Service,ES,E03328,98,17
+ES-FINA-01,Finance Barcelona 1,Finance,ES,E02229,40,15
+ES-FINA-02,Finance Barcelona 2,Finance,ES,E03201,36,14
+ES-FINA-03,Finance Barcelona 3,Finance,ES,E00223,26,15
+ES-HR-01,HR Barcelona 1,HR,ES,E03288,154,15
+ES-HR-02,HR Barcelona 2,HR,ES,E00468,46,15
+ES-HR-03,HR Barcelona 3,HR,ES,E01130,33,14
+ES-OPER-01,Operations Barcelona 1,Operations,ES,E00114,104,17
+ES-OPER-02,Operations Barcelona 2,Operations,ES,E00031,55,15
+ES-OPER-03,Operations Barcelona 3,Operations,ES,E00990,36,16
+ES-OPER-04,Operations Barcelona 4,Operations,ES,E01015,33,16
+ES-OPER-05,Operations Barcelona 5,Operations,ES,E00955,30,17
+ES-OPER-06,Operations Barcelona 6,Operations,ES,E03756,27,18
+ES-OPER-07,Operations Barcelona 7,Operations,ES,E00952,25,15
+ES-SALE-01,Sales Barcelona 1,Sales,ES,E02442,72,16
+ES-SALE-02,Sales Barcelona 2,Sales,ES,E00241,70,14
+ES-SALE-03,Sales Barcelona 3,Sales,ES,E00688,70,14
+ES-SALE-04,Sales Barcelona 4,Sales,ES,E03711,65,14
+ES-SALE-05,Sales Barcelona 5,Sales,ES,E02568,60,15
+ES-TECH-01,Tech Barcelona 1,Tech,ES,E03703,166,20
+ES-TECH-02,Tech Barcelona 2,Tech,ES,E01072,70,17
+ES-TECH-03,Tech Barcelona 3,Tech,ES,E03062,62,19
+ES-TECH-04,Tech Barcelona 4,Tech,ES,E01445,53,18
+IT-CUST-01,Customer Service Milan 1,Customer Service,IT,E03372,150,19
+IT-CUST-02,Customer Service Milan 2,Customer Service,IT,E02082,126,18
+IT-CUST-03,Customer Service Milan 3,Customer Service,IT,E00456,123,16
+IT-CUST-04,Customer Service Milan 4,Customer Service,IT,E03897,120,20
+IT-CUST-05,Customer Service Milan 5,Customer Service,IT,E01431,114,17
+IT-CUST-06,Customer Service Milan 6,Customer Service,IT,E03228,112,17
+IT-CUST-07,Customer Service Milan 7,Customer Service,IT,E02927,94,18
+IT-CUST-08,Customer Service Milan 8,Customer Service,IT,E01889,80,17
+IT-CUST-09,Customer Service Milan 9,Customer Service,IT,E02958,76,18
+IT-CUST-10,Customer Service Milan 10,Customer Service,IT,E03747,68,17
+IT-CUST-11,Customer Service Milan 11,Customer Service,IT,E03126,65,17
+IT-CUST-12,Customer Service Milan 12,Customer Service,IT,E01513,63,19
+IT-CUST-13,Customer Service Milan 13,Customer Service,IT,E03368,61,18
+IT-CUST-14,Customer Service Milan 14,Customer Service,IT,E00944,60,17
+IT-CUST-15,Customer Service Milan 15,Customer Service,IT,E01099,57,17
+IT-CUST-16,Customer Service Milan 16,Customer Service,IT,E03433,56,17
+IT-CUST-17,Customer Service Milan 17,Customer Service,IT,E03447,52,18
+IT-CUST-18,Customer Service Milan 18,Customer Service,IT,E02733,51,19
+IT-FINA-01,Finance Milan 1,Finance,IT,E02015,165,16
+IT-FINA-02,Finance Milan 2,Finance,IT,E01233,165,16
+IT-FINA-03,Finance Milan 3,Finance,IT,E03529,151,16
+IT-FINA-04,Finance Milan 4,Finance,IT,E03422,133,14
+IT-FINA-05,Finance Milan 5,Finance,IT,E02273,129,16
+IT-FINA-06,Finance Milan 6,Finance,IT,E03287,124,15
+IT-FINA-07,Finance Milan 7,Finance,IT,E02253,88,15
+IT-HR-01,HR Milan 1,HR,IT,E01028,165,16
+IT-HR-02,HR Milan 2,HR,IT,E01111,165,15
+IT-HR-03,HR Milan 3,HR,IT,E01370,165,15
+IT-HR-04,HR Milan 4,HR,IT,E03495,87,15
+IT-HR-05,HR Milan 5,HR,IT,E00388,78,16
+IT-OPER-01,Operations Milan 1,Operations,IT,E01677,166,18
+IT-OPER-02,Operations Milan 2,Operations,IT,E01833,147,18
+IT-OPER-03,Operations Milan 3,Operations,IT,E01650,142,18
+IT-OPER-04,Operations Milan 4,Operations,IT,E00218,132,18
+IT-OPER-05,Operations Milan 5,Operations,IT,E00656,118,17
+IT-OPER-06,Operations Milan 6,Operations,IT,E00446,103,18
+IT-OPER-07,Operations Milan 7,Operations,IT,E02808,102,16
+IT-OPER-08,Operations Milan 8,Operations,IT,E02603,94,17
+IT-OPER-09,Operations Milan 9,Operations,IT,E01963,93,16
+IT-OPER-10,Operations Milan 10,Operations,IT,E03793,92,16
+IT-OPER-11,Operations Milan 11,Operations,IT,E02579,79,17
+IT-OPER-12,Operations Milan 12,Operations,IT,E02877,71,18
+IT-OPER-13,Operations Milan 13,Operations,IT,E02527,70,16
+IT-OPER-14,Operations Milan 14,Operations,IT,E00062,66,16
+IT-OPER-15,Operations Milan 15,Operations,IT,E00328,64,19
+IT-SALE-01,Sales Milan 1,Sales,IT,E01761,139,17
+IT-SALE-02,Sales Milan 2,Sales,IT,E00301,109,15
+IT-SALE-03,Sales Milan 3,Sales,IT,E02235,106,16
+IT-SALE-04,Sales Milan 4,Sales,IT,E03555,85,16
+IT-SALE-05,Sales Milan 5,Sales,IT,E01290,77,14
+IT-SALE-06,Sales Milan 6,Sales,IT,E03712,58,15
+IT-SALE-07,Sales Milan 7,Sales,IT,E03384,50,17
+IT-SALE-08,Sales Milan 8,Sales,IT,E01476,33,14
+IT-TECH-01,Tech Milan 1,Tech,IT,E03848,165,19
+IT-TECH-02,Tech Milan 2,Tech,IT,E02490,146,19
+IT-TECH-03,Tech Milan 3,Tech,IT,E02248,143,18
+IT-TECH-04,Tech Milan 4,Tech,IT,E03421,136,17
+IT-TECH-05,Tech Milan 5,Tech,IT,E00213,134,19
+IT-TECH-06,Tech Milan 6,Tech,IT,E00540,98,16
+IT-TECH-07,Tech Milan 7,Tech,IT,E01934,90,18
+IT-TECH-08,Tech Milan 8,Tech,IT,E00740,89,18
+IT-TECH-09,Tech Milan 9,Tech,IT,E01915,86,17
+IT-TECH-10,Tech Milan 10,Tech,IT,E03261,84,18
+PL-CUST-01,Customer Service Krakow 1,Customer Service,PL,E01038,165,17
+PL-CUST-02,Customer Service Krakow 2,Customer Service,PL,E02184,165,19
+PL-CUST-03,Customer Service Krakow 3,Customer Service,PL,E00521,157,19
+PL-CUST-04,Customer Service Krakow 4,Customer Service,PL,E02252,128,19
+PL-CUST-05,Customer Service Krakow 5,Customer Service,PL,E01480,100,17
+PL-CUST-06,Customer Service Krakow 6,Customer Service,PL,E03341,72,19
+PL-CUST-07,Customer Service Krakow 7,Customer Service,PL,E00336,69,16
+PL-CUST-08,Customer Service Krakow 8,Customer Service,PL,E01158,62,17
+PL-CUST-09,Customer Service Krakow 9,Customer Service,PL,E02315,62,17
+PL-CUST-10,Customer Service Krakow 10,Customer Service,PL,E01993,59,16
+PL-CUST-11,Customer Service Krakow 11,Customer Service,PL,E02734,59,17
+PL-CUST-12,Customer Service Krakow 12,Customer Service,PL,E01094,55,18
+PL-CUST-13,Customer Service Krakow 13,Customer Service,PL,E01896,52,18
+PL-CUST-14,Customer Service Krakow 14,Customer Service,PL,E00198,51,17
+PL-CUST-15,Customer Service Krakow 15,Customer Service,PL,E03814,49,21
+PL-CUST-16,Customer Service Krakow 16,Customer Service,PL,E01900,45,18
+PL-CUST-17,Customer Service Krakow 17,Customer Service,PL,E00671,44,17
+PL-CUST-18,Customer Service Krakow 18,Customer Service,PL,E03157,44,17
+PL-CUST-19,Customer Service Krakow 19,Customer Service,PL,E03765,44,19
+PL-FINA-01,Finance Krakow 1,Finance,PL,E03620,129,19
+PL-FINA-02,Finance Krakow 2,Finance,PL,E00626,124,20
+PL-FINA-03,Finance Krakow 3,Finance,PL,E01552,93,19
+PL-FINA-04,Finance Krakow 4,Finance,PL,E03028,84,18
+PL-FINA-05,Finance Krakow 5,Finance,PL,E01098,70,17
+PL-FINA-06,Finance Krakow 6,Finance,PL,E03346,64,18
+PL-HR-01,HR Krakow 1,HR,PL,E01100,122,19
+PL-HR-02,HR Krakow 2,HR,PL,E02162,119,17
+PL-HR-03,HR Krakow 3,HR,PL,E00864,90,18
+PL-HR-04,HR Krakow 4,HR,PL,E00346,54,17
+PL-HR-05,HR Krakow 5,HR,PL,E01302,53,18
+PL-OPER-01,Operations Krakow 1,Operations,PL,E03994,165,20
+PL-OPER-02,Operations Krakow 2,Operations,PL,E03214,136,20
+PL-OPER-03,Operations Krakow 3,Operations,PL,E03795,117,18
+PL-OPER-04,Operations Krakow 4,Operations,PL,E03128,117,17
+PL-OPER-05,Operations Krakow 5,Operations,PL,E02605,103,17
+PL-OPER-06,Operations Krakow 6,Operations,PL,E01906,90,18
+PL-OPER-07,Operations Krakow 7,Operations,PL,E01391,85,17
+PL-OPER-08,Operations Krakow 8,Operations,PL,E02140,82,17
+PL-OPER-09,Operations Krakow 9,Operations,PL,E01245,78,17
+PL-OPER-10,Operations Krakow 10,Operations,PL,E02871,77,17
+PL-OPER-11,Operations Krakow 11,Operations,PL,E01824,75,17
+PL-OPER-12,Operations Krakow 12,Operations,PL,E00270,69,17
+PL-OPER-13,Operations Krakow 13,Operations,PL,E01191,58,17
+PL-OPER-14,Operations Krakow 14,Operations,PL,E03455,54,18
+PL-OPER-15,Operations Krakow 15,Operations,PL,E01055,48,18
+PL-OPER-16,Operations Krakow 16,Operations,PL,E02036,44,18
+PL-OPER-17,Operations Krakow 17,Operations,PL,E01046,42,17
+PL-SALE-01,Sales Krakow 1,Sales,PL,E00092,151,16
+PL-SALE-02,Sales Krakow 2,Sales,PL,E02843,105,15
+PL-SALE-03,Sales Krakow 3,Sales,PL,E02740,73,15
+PL-SALE-04,Sales Krakow 4,Sales,PL,E03477,72,16
+PL-SALE-05,Sales Krakow 5,Sales,PL,E01235,49,15
+PL-SALE-06,Sales Krakow 6,Sales,PL,E03905,47,14
+PL-SALE-07,Sales Krakow 7,Sales,PL,E01615,39,14
+PL-SALE-08,Sales Krakow 8,Sales,PL,E03597,39,14
+PL-SALE-09,Sales Krakow 9,Sales,PL,E00970,37,15
+PL-SALE-10,Sales Krakow 10,Sales,PL,E01851,35,14
+PL-TECH-01,Tech Krakow 1,Tech,PL,E01662,165,18
+PL-TECH-02,Tech Krakow 2,Tech,PL,E00306,120,16
+PL-TECH-03,Tech Krakow 3,Tech,PL,E02348,103,19
+PL-TECH-04,Tech Krakow 4,Tech,PL,E03298,101,19
+PL-TECH-05,Tech Krakow 5,Tech,PL,E02797,93,18
+PL-TECH-06,Tech Krakow 6,Tech,PL,E03658,81,19
+PL-TECH-07,Tech Krakow 7,Tech,PL,E03822,81,17
+PL-TECH-08,Tech Krakow 8,Tech,PL,E01516,61,17
+PL-TECH-09,Tech Krakow 9,Tech,PL,E03373,57,17
+PL-TECH-10,Tech Krakow 10,Tech,PL,E02912,53,16
+PL-TECH-11,Tech Krakow 11,Tech,PL,E03441,51,17

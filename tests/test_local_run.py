@@ -39,8 +39,8 @@ class LocalInputContract(unittest.TestCase):
 
     def test_documented_synthetic_schema_validates(self):
         summary = validate_dataset(self.data)
-        self.assertEqual(summary["invitees"], 3800)
-        self.assertEqual(summary["respondents"], 2753)
+        self.assertEqual(summary["invitees"], 3483)
+        self.assertEqual(summary["respondents"], 2687)
         self.assertGreater(summary["comments"], 0)
 
     def test_team_followup_is_optional_and_checked_when_present(self):
