@@ -11,7 +11,7 @@
   <a href="deliverables/brief.pdf">One-page brief</a>
 </p>
 
-<p align="center"><sub>Part of a portfolio on HR questions: <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">read it as one story</a>. The invitees are the people of Velatura, the synthetic company every HR project in it shares.</sub></p>
+<p align="center"><sub>Runs on <b>Velatura</b>, the fictional company this portfolio's HR projects share: 4,000 people in Milan, Kraków, Munich and Barcelona, one employee file, one org chart (<a href="https://github.com/D0M3N1C0X/hr-people-analytics/tree/main/data#org---the-organisation-the-portfolio-shares">the register</a>). <a href="https://d0m3n1c0x.github.io/cases/one-organisation.html">Read them as one story</a>.</sub></p>
 
 <p align="center">
   <a href="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/D0M3N1C0X/engagement-survey-analytics/actions/workflows/ci.yml/badge.svg"></a>
@@ -348,15 +348,15 @@ push to `main`.
 
 <a href="https://d0m3n1c0x.github.io/map/#map-engagement-survey-analytics"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://d0m3n1c0x.github.io/map/img/engagement-survey-analytics-dark.svg">
-  <img alt="Map of the portfolio with engagement-survey-analytics highlighted: takes from excel-twin; gives to nothing, it is where the chain ends." src="https://d0m3n1c0x.github.io/map/img/engagement-survey-analytics-light.svg" width="100%">
+  <img alt="Map of the portfolio with engagement-survey-analytics highlighted: takes from hr-people-analytics, excel-twin; gives to nothing, it is where the chain ends." src="https://d0m3n1c0x.github.io/map/img/engagement-survey-analytics-light.svg" width="100%">
 </picture></a>
 
 **On its own:** A survey analysed end to end: non-response bias, key drivers with bootstrap stability, a text pipeline scored against labelled data, and a dashboard that hides groups under five respondents.
-**In the system:** It shares the engine and the look; within the shared organisation, the link it points to holds: low engagement goes with 1.77 times the odds of resigning.
+**In the system:** It surveys Velatura's own people, team by team in the org chart of hr-people-analytics, and the link it finds there holds in the employee file too: low engagement goes with 1.77 times the odds of resigning.
 
 | | |
 |---|---|
-| **Takes from** | [excel-twin](https://github.com/D0M3N1C0X/excel-twin) (the check that every Excel figure matches Python) |
+| **Takes from** | [hr-people-analytics](https://github.com/D0M3N1C0X/hr-people-analytics) (employee file and org chart) · [excel-twin](https://github.com/D0M3N1C0X/excel-twin) (the check that every Excel figure matches Python) |
 | **Gives to** | the reader: it is where the chain ends |
 
 [See the whole map →](https://d0m3n1c0x.github.io/map/) · every arrow checked against the code
