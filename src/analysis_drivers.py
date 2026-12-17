@@ -237,8 +237,8 @@ def planted_note(table: list[dict]) -> str:
     """Set the estimated ranking against the weights the generator planted."""
     planted = sorted(PLANTED, key=PLANTED.get, reverse=True)
     found = [t["dimension"] for t in table]
-    same = sum(PLANTED[a] == PLANTED[b] for a, b in zip(found, planted))   # a tie in the plant is no error
-    swaps = [f"{a} and {b}" for i, (a, b) in enumerate(zip(found, planted))
+    same = sum(PLANTED[a] == PLANTED[b] for a, b in zip(found, planted, strict=True))   # a tie in the plant is no error
+    swaps = [f"{a} and {b}" for i, (a, b) in enumerate(zip(found, planted, strict=True))
              if PLANTED[a] != PLANTED[b] and found.index(b) == i + 1]
     note = (f"*Planted: each dimension's share of the weights the generator gives it on engagement "
             f"(`src/generate_survey.py`). They are weights on the underlying attitudes, not shares of explained "
@@ -246,7 +246,7 @@ def planted_note(table: list[dict]) -> str:
     if not swaps:
         return note + ".*"
     rank = {r["dimension"]: r["rank"] for r in table}
-    pairs = [(a, b) for i, (a, b) in enumerate(zip(found, planted))
+    pairs = [(a, b) for i, (a, b) in enumerate(zip(found, planted, strict=True))
              if PLANTED[a] != PLANTED[b] and found.index(b) == i + 1]
     unsure = all(rank[a][1] >= rank[b][0] for a, b in pairs)
     return note + f"; it swaps {', '.join(swaps)}" + (
