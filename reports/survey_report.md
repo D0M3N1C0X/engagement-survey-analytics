@@ -130,16 +130,18 @@ Eight dimensions explain **33%** of the variation in the engagement index across
 
 ![Impact against performance](figures/04_impact_vs_performance.svg)
 
-| Dimension | Impact | 90% bootstrap range | Rank range | Favourable | Correlation | Std. beta |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Manager Support | **33%** | 29%-36% | 1 | 71% | 0.44 | +0.27 |
-| Recognition | **22%** | 18%-25% | 2-3 | 42% | 0.40 | +0.18 |
-| Career Growth | **18%** | 15%-22% | 2-3 | 33% | 0.37 | +0.16 |
-| Workload &amp; Wellbeing | **10%** | 8%-13% | 4-5 | 48% | 0.28 | +0.13 |
-| Leadership &amp; Direction | **7%** | 5%-10% | 4-7 | 58% | 0.24 | +0.09 |
-| Inclusion &amp; Belonging | **4%** | 3%-6% | 5-8 | 80% | 0.22 | +0.04 |
-| Pay &amp; Benefits | **3%** | 2%-5% | 5-8 | 42% | 0.20 | +0.04 |
-| Tools &amp; Process | **3%** | 2%-4% | 6-8 | 54% | 0.19 | +0.02 |
+| Dimension | Impact | 90% bootstrap range | Rank range | Favourable | Correlation | Std. beta | Planted |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Manager Support | **33%** | 29%-36% | 1 | 71% | 0.44 | +0.27 | 26% |
+| Recognition | **22%** | 18%-25% | 2-3 | 42% | 0.40 | +0.18 | 15% |
+| Career Growth | **18%** | 15%-22% | 2-3 | 33% | 0.37 | +0.16 | 22% |
+| Workload &amp; Wellbeing | **10%** | 8%-13% | 4-5 | 48% | 0.28 | +0.13 | 12% |
+| Leadership &amp; Direction | **7%** | 5%-10% | 4-7 | 58% | 0.24 | +0.09 | 10% |
+| Inclusion &amp; Belonging | **4%** | 3%-6% | 5-8 | 80% | 0.22 | +0.04 | 6% |
+| Pay &amp; Benefits | **3%** | 2%-5% | 5-8 | 42% | 0.20 | +0.04 | 6% |
+| Tools &amp; Process | **3%** | 2%-4% | 6-8 | 54% | 0.19 | +0.02 | 3% |
+
+*Planted: each dimension's share of the weights the generator gives it on engagement (`src/generate_survey.py`). They are weights on the underlying attitudes, not shares of explained variance, so only the order compares: the analysis puts 6 of 8 dimensions in the planted place; it swaps Recognition and Career Growth, which the bootstrap already could not order.*
 
 **Manager Support** carries **33%** of the explained variance, more than the bottom four dimensions combined (17%). **Tools & Process** carries **3%** - it is not unimportant to people, it is simply not what separates an engaged employee from a disengaged one here.
 
@@ -153,7 +155,7 @@ The weights were recomputed on **120 valid team-cluster bootstrap resamples**. T
 
 High impact and a low score is the only quadrant that earns investment: **Recognition** (22% impact, 42% favourable), **Career Growth** (18% impact, 33% favourable).
 
-Compare that with **Pay & Benefits** at 42% favourable but only 3% impact. Pay is the loudest complaint in the free text and one of the lowest scores in the survey, and it still is not what moves engagement in this company. A pay review would buy goodwill; it would not buy engagement. That is an uncomfortable finding to present, which is exactly why it needs the bootstrap behind it.
+Compare that with **Pay & Benefits** at 42% favourable but only 3% impact. Pay is the loudest complaint in the free text and one of the lowest scores in the survey, and it still is not what moves engagement in this company. Here that is by construction: the generator gives pay 6% of the weight, and the analysis finds it. On a real survey it would be an uncomfortable finding to present, which is why it needs the bootstrap behind it.
 
 ### What the gap is worth
 

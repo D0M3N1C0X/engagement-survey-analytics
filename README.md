@@ -22,10 +22,13 @@
 
 ## Why this matters
 
-This repository now has two clear paths: a reproducible synthetic demo and a separate local-only
-CSV analysis workflow. The read-out covers participation, respondent-level scores, exploratory
-key-driver analysis and measured free-text methods. It remains an analysis prototype, not a
-hosted or validated production HR service.
+An engagement survey is the one time a year a whole workforce answers the same questions, and most
+read-outs stop at a table of scores. This one answers what an HR director needs from it: whether the
+people who answered speak for those who did not, which dimensions move engagement and how sure the order
+is, whether low-scoring teams lose more people, whether last year's action plan worked against a
+comparison group, and whether the questionnaire measures what it claims. Each answer is checked against
+what the generator planted, so the method is judged and not only shown. A separate local-only workflow
+runs the same read-out on a real export; it is an analysis tool, not a hosted HR service.
 
 > **Synthetic data.** The survey, the answers and the comments are generated with a fixed
 > seed by [`src/generate_survey.py`](src/generate_survey.py). No real employee wrote any of
@@ -44,7 +47,7 @@ hosted or validated production HR service.
 
 | If you are | Start with |
 |---|---|
-| An HR director with five minutes | [The one-page brief](deliverables/brief.pdf): four decisions - how to quote engagement, where to invest, where retention effort goes, how to prove action plans work - and what the survey cannot say. Rebuilt from the same functions as the read-out; printable on A4 |
+| An HR director with five minutes | [The one-page brief](deliverables/brief.pdf): four decisions - how to quote engagement, where to invest, where retention effort goes, how to test whether action plans work - and what the survey cannot say. Rebuilt from the same functions as the read-out; printable on A4 |
 | Anyone about to quote "our engagement" | [Is it the workforce, or only the people who answered?](reports/survey_report.md#is-it-the-workforce-or-only-the-people-who-answered): raking to the invite list, the team-level trace of disengaged people not answering, and a sensitivity range. 57% of respondents are engaged; across the workforce probably 52-56%, and the generator's truth (52.9%) sits inside |
 | The person who runs the survey cycle | [The playbook](docs/playbook.md): the cycle week by week, how to read each result, the questions leaders ask, eight pitfalls |
 | A people analytics colleague | [The methodology](docs/methodology.md): every choice, the alternative rejected, the limits |
@@ -168,8 +171,11 @@ coefficients) splits the 33% of explained variance across the eight dimensions:
   fix-first quadrant: high impact, low score.
 - **Pay & Benefits scores 42% favourable and carries 3% impact.** Pay is the loudest theme
   in the free text and near the bottom of the scores, and it still is not what separates an
-  engaged employee from a disengaged one here. That is an uncomfortable finding to present,
-  which is exactly why it ships with a bootstrap behind it.
+  engaged employee from a disengaged one here. Here that is by construction, the generator gives pay
+  6% of the weight, and the analysis finds it; on a real survey it would be an uncomfortable finding,
+  which is why it ships with a bootstrap behind it. Set against the planted weights, the ranking puts 6
+  of 8 dimensions in place and swaps only Recognition and Career Growth, which the bootstrap already could
+  not order.
 
 **The company average hides the teams.** Across 56 teams with at least 15 respondents, the
 respondent-level engagement index runs from 24% to 93%; its bottom decile is 35% against 83%

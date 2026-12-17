@@ -19,6 +19,7 @@ from __future__ import annotations
 import random
 
 import viz
+from generate_survey import WEIGHTS as PLANTED
 from statlib import mean, ols_standardised, pearson, quantile, relative_weights
 from surveylib import (
     DIMENSION_ORDER,
@@ -184,13 +185,16 @@ def run() -> str:
         "![Impact against performance](figures/04_impact_vs_performance.svg)",
         "",
         md_table(["Dimension", "Impact", "90% bootstrap range", "Rank range",
-                  "Favourable", "Correlation", "Std. beta"],
+                  "Favourable", "Correlation", "Std. beta", "Planted"],
                  [[t["dimension"], f"**{t['weight']:.0%}**",
                    f"{t['ci'][0]:.0%}-{t['ci'][1]:.0%}",
                    f"{t['rank'][0]}-{t['rank'][1]}" if t["rank"][0] != t["rank"][1]
                    else f"{t['rank'][0]}",
-                   pct(t["favourable"]), f"{t['r']:.2f}", f"{t['beta']:+.2f}"]
-                  for t in table], align="lrrrrrr"),
+                   pct(t["favourable"]), f"{t['r']:.2f}", f"{t['beta']:+.2f}",
+                   f"{PLANTED[t['dimension']] / sum(PLANTED.values()):.0%}"]
+                  for t in table], align="lrrrrrrr"),
+        "",
+        planted_note(table),
         "",
         f"**{table[0]['dimension']}** carries **{table[0]['weight']:.0%}** of the explained "
         f"variance, more than the bottom four dimensions combined "
@@ -216,9 +220,10 @@ def run() -> str:
         f"Compare that with **Pay & Benefits** at {pct(scores['Pay & Benefits'])} favourable "
         f"but only {[t['weight'] for t in table if t['dimension'] == 'Pay & Benefits'][0]:.0%} "
         "impact. Pay is the loudest complaint in the free text and one of the lowest scores "
-        "in the survey, and it still is not what moves engagement in this company. A pay "
-        "review would buy goodwill; it would not buy engagement. That is an uncomfortable "
-        "finding to present, which is exactly why it needs the bootstrap behind it.",
+        "in the survey, and it still is not what moves engagement in this company. Here that is "
+        f"by construction: the generator gives pay {PLANTED['Pay & Benefits'] / sum(PLANTED.values()):.0%} "
+        "of the weight, and the analysis finds it. On a real survey it would be an uncomfortable "
+        "finding to present, which is why it needs the bootstrap behind it.",
         "",
         "### What the gap is worth",
         "",
@@ -226,6 +231,26 @@ def run() -> str:
         "",
     ]
     return "\n".join(md)
+
+
+def planted_note(table: list[dict]) -> str:
+    """Set the estimated ranking against the weights the generator planted."""
+    planted = sorted(PLANTED, key=PLANTED.get, reverse=True)
+    found = [t["dimension"] for t in table]
+    same = sum(PLANTED[a] == PLANTED[b] for a, b in zip(found, planted, strict=True))   # a tie in the plant is no error
+    swaps = [f"{a} and {b}" for i, (a, b) in enumerate(zip(found, planted, strict=True))
+             if PLANTED[a] != PLANTED[b] and found.index(b) == i + 1]
+    note = (f"*Planted: each dimension's share of the weights the generator gives it on engagement "
+            f"(`src/generate_survey.py`). They are weights on the underlying attitudes, not shares of explained "
+            f"variance, so only the order compares: the analysis puts {same} of 8 dimensions in the planted place")
+    if not swaps:
+        return note + ".*"
+    rank = {r["dimension"]: r["rank"] for r in table}
+    pairs = [(a, b) for i, (a, b) in enumerate(zip(found, planted, strict=True))
+             if PLANTED[a] != PLANTED[b] and found.index(b) == i + 1]
+    unsure = all(rank[a][1] >= rank[b][0] for a, b in pairs)
+    return note + f"; it swaps {', '.join(swaps)}" + (
+        ", which the bootstrap already could not order.*" if unsure else ", and the bootstrap missed it.*")
 
 
 def stability_note(table: list[dict]) -> str:
