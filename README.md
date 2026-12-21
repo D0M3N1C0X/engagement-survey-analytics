@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="site-assets/cover-dark.png">
-  <img alt="What the survey says, and whether acting on it worked: 15.2% resigned in the lowest-scoring quarter of Velatura's teams against 6.8% in the highest; the action plan worth +6.8 points against its comparison group, truth +8.3; 286 figures reconciled with Excel." src="site-assets/cover-light.png">
-</picture>
+<a href="https://d0m3n1c0x.github.io/engagement-survey-analytics/"><img src="site-assets/cover.svg" alt="Do unhappy teams lose more people? 15 of 100 people quit the lowest-scoring teams in a year, 7 of 100 the highest." width="100%"></a>
 
 <p align="center">
   <a href="https://d0m3n1c0x.github.io/engagement-survey-analytics/"><b>Open the live dashboard</b></a> ·
