@@ -1,0 +1,16 @@
+name: Suggestion
+description: A method you would use instead, a missing case, an idea.
+title: "Suggestion: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you are trying to do
+      description: The question or task, and who has it.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help

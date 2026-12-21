@@ -3,7 +3,7 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
-## Unreleased: the survey moves to Velatura, the portfolio's shared company
+## [2.0.0] - 2026-12-21: the survey moves to Velatura, the portfolio's shared company
 
 **Every published figure moves**, because the invite list does. The survey no longer runs on an organisation of its
 own (3,800 invented people in 149 teams): it runs on Velatura's people, the 3,483 in post on 4 May 2026 in the frozen
@@ -24,6 +24,9 @@ Fixed on the way:
   on Velatura's, where non-response follows engagement more strongly, it did not.
 - **The workbook cut quartiles differently from Python when the number of teams is not a multiple of four** (144
   was, 207 is not), and broke ties on unrounded averages. Both now follow the read-out: 286 of 286 figures agree.
+
+- **For contributors and first-time readers**: a status line in the README that says how far the project has been
+  tested, [CONTRIBUTING.md](CONTRIBUTING.md), issue forms and a pull request template.
 
 ## 2026-12-15: does the questionnaire measure what it claims?
 
