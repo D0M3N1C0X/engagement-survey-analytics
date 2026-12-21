@@ -17,6 +17,10 @@
   <img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-6e6e73">
 </p>
 
+<!-- portfolio-status:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
+> **Status: synthetic demo.** The pipeline rebuilds from its seed and 286 workbook figures match Python. The answers are generated, so the effects it finds are not evidence about real teams. Last checked: 21 December 2026.
+<!-- portfolio-status:end -->
+
 ## Why this matters
 
 An engagement survey is the one time a year a whole workforce answers the same questions, and most
