@@ -3,6 +3,18 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
+## Unreleased: four findings put to a real survey
+
+Added, without changing any earlier number:
+
+- **Section 7 of the read-out** ([src/analysis_public.py](src/analysis_public.py)): sixteen years of the UK Civil
+  Service People Survey, 172 organisations. The link between silence and disengagement holds in every year, pay is
+  the last driver there too, and the lowest scorers rebound in 15 years of 15. The manager as first driver does not
+  hold between organisations. Leaving follows the change in engagement far more than its level. Two figures, 11 and 12.
+- **`data/public/csps/`**: the snapshot, built by [src/fetch_csps.py](src/fetch_csps.py), with every row checked
+  against the government's own file for its year and the checksum pinned.
+- **Methodology section 10** (the old 10 is now 11) and `tests/test_public.py`.
+
 ## [2.0.0] - 2026-12-21: the survey moves to Velatura, the portfolio's shared company
 
 **Every published figure moves**, because the invite list does. The survey no longer runs on an organisation of its

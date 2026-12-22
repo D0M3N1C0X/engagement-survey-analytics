@@ -103,7 +103,35 @@ shuffle of respondents across teams, which leaves only chance, checks how often 
 unrelated. On a five-point scale the second assumption fails a little: questions that measure the same thing round in
 the same direction, and alpha reads that shared rounding as signal. The truth file shows the size of it here.
 
-## 10. What changes on real data
+## 10. Four findings on a real survey ([src/analysis_public.py](../src/analysis_public.py))
+
+**Why this survey.** What was wanted is a real engagement survey, repeated, with a response rate and a question on
+leaving, that anyone can download. The European Working Conditions Survey has individual answers but its licence is
+personal; the US federal survey (FEVS) has them too, but its site refuses automated downloads. The UK Civil Service
+People Survey publishes organisation results only, under an open licence, for sixteen years. The panel is worth more
+here than individual answers would be: three of the four checks need the same unit seen twice or many units at once.
+
+**Within the year.** Every figure is taken against that year's average organisation, so a result cannot be the whole
+service moving (it did: the index rose about 7 points from 2009 to 2024). Intervals resample organisations with all
+their years, because an organisation's results in two years are not two independent facts.
+
+**Drivers.** Section 2's method, unchanged, on nine themes. With organisations as the unit this is a between-organisation
+ranking; reading it as "what matters to people" is the ecological fallacy, and the report's paragraph on the manager is
+about exactly that.
+
+**Leaving.** Levels first, then first differences: each organisation against itself a year earlier. Differencing removes
+whatever is fixed about an organisation; it does not remove what changes at the same time (a reorganisation can lower
+engagement and make people want to go), and both answers come from the same people on the same day. The slope is also
+given without moves of 10 points or more, since a few small organisations make the largest ones.
+
+**Regression to the mean.** Thirds are cut within each year on one score, and followed for one year. The highest third
+is the control the argument needs: a programme could explain why the lowest rose, not why the highest fell. The test
+suite checks the function on pure noise (the rebound is the whole distance) and on fixed scores (there is none).
+
+**Rejected.** Weighting by size: the file has no headcounts. Comparing Velatura's scores with the Civil Service's: the
+index is built differently and the questions are not the same; only the patterns are set side by side.
+
+## 11. What changes on real data
 
 | Here | In a real survey |
 |---|---|

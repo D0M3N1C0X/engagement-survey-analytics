@@ -398,3 +398,29 @@ def paired_bars(path, groups, before, after, title, subtitle="", labels=("wave 1
         body.append(f'<rect x="{x}" y="{M["top"] - 34}" width="12" height="12" rx="2" fill="{colour}"/>')
         body.append(text(x + 18, M["top"] - 24, lab, size=12, color=MUTED))
     return save(Path(path), body)
+
+
+def change_scatter(path, xs, ys, slope, title, subtitle="", xlabel="", ylabel="", step=10) -> Path:
+    """Change against change around two zero lines, with the fitted line through the origin."""
+    left, right, top, bottom = 96, W - 56, M["top"] - 8, H - M["bottom"]
+    x_hi = math.ceil(max(abs(v) for v in xs) / step) * step
+    y_hi = math.ceil(max(abs(v) for v in ys) / step) * step
+    sx = lambda v: left + (v + x_hi) / (2 * x_hi) * (right - left)
+    sy = lambda v: bottom - (v + y_hi) / (2 * y_hi) * (bottom - top)
+    label = lambda v: "0" if v == 0 else f"{'+' if v > 0 else '−'}{abs(v)}"
+    body = frame(title, subtitle)
+    for v in range(-y_hi, y_hi + 1, step):
+        body.append(f'<line x1="{left}" y1="{sy(v):.1f}" x2="{right}" y2="{sy(v):.1f}" stroke="{NEUTRAL if v == 0 else GRID}" stroke-width="1"/>')
+        body.append(text(left - 10, sy(v) + 4, label(v), size=12, color=MUTED, anchor="end"))
+    body.append(f'<line x1="{sx(0):.1f}" y1="{top}" x2="{sx(0):.1f}" y2="{bottom}" stroke="{NEUTRAL}" stroke-width="1"/>')
+    for v in range(-x_hi, x_hi + 1, step):
+        body.append(text(sx(v), bottom + 24, label(v), size=12, color=MUTED, anchor="middle"))
+    for x, y in zip(xs, ys, strict=True):
+        body.append(f'<circle cx="{sx(x):.1f}" cy="{sy(y):.1f}" r="3.5" fill="{BLUE}" fill-opacity="0.35" stroke="{BLUE}" stroke-width="0.8"/>')
+    end = min(x_hi, y_hi / abs(slope)) if slope else x_hi
+    body.append(f'<line x1="{sx(-end):.1f}" y1="{sy(-end * slope):.1f}" x2="{sx(end):.1f}" y2="{sy(end * slope):.1f}" '
+                f'stroke="{ORANGE}" stroke-width="3" stroke-linecap="round"/>')
+    body.append(text((left + right) / 2, H - 30, xlabel, size=12, color=MUTED, anchor="middle"))
+    body.append(f'<text x="26" y="{(top + bottom) / 2:.1f}" font-family="{FONT}" font-size="12" fill="{MUTED}" '
+                f'text-anchor="middle" transform="rotate(-90 26 {(top + bottom) / 2:.1f})">{esc(ylabel)}</text>')
+    return save(Path(path), body)

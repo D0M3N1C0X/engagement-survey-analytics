@@ -1,0 +1,1602 @@
+year,org,organisation,engagement,my_work,objectives_purpose,my_manager,my_team,learning_development,inclusion_treatment,resources_workload,pay_benefits,leadership_change,response_rate,leave_asap,leave_12m
+2009,ACAS,Acas,63,71,86,59,69,45,74,70,38,34,,,
+2009,ACTIBK,Accountant in Bankruptcy,68,77,88,69,86,64,82,77,29,63,,,
+2009,ANMHEL,Animal Health,53,67,72,55,76,42,68,67,49,26,,,
+2009,ATTGEN,Attorney General's Office,72,87,81,83,88,57,87,74,51,61,,,
+2009,BUSINV,"Department for Business, Innovation and Skills",53,76,79,66,79,53,76,72,36,43,,,
+2009,BUYSOL,Buying Solutions,59,70,79,65,78,49,71,63,54,33,,,
+2009,CABOFF,Cabinet Office,62,81,71,70,85,54,80,73,44,39,,,
+2009,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",62,81,74,62,75,53,77,70,28,43,,,
+2009,CHLSCH,"Department for Children, Schools and Families",63,80,88,73,84,56,82,75,53,49,,,
+2009,CLDSUP,Child Support Agency,40,55,88,60,73,36,63,63,20,24,,,
+2009,CLMDSP,"Department for Culture, Media and Sport",56,74,63,62,78,42,73,66,32,33,,,
+2009,CMECCE,Commission Executive,60,76,86,62,86,33,75,64,56,51,,,
+2009,CMECCS,Corporate Services,51,65,69,59,74,46,69,70,33,44,,,
+2009,CMPHSE,Companies House,65,72,90,63,80,52,76,79,45,48,,,
+2009,COFINF,Central Office of Information,69,78,80,67,80,58,81,75,62,47,,,
+2009,COMLGV,Department for Communities and Local Government,53,74,70,66,79,52,76,69,46,38,,,
+2009,COPFSV,Crown Office and Procurator Fiscal Service,63,78,90,62,73,57,74,75,35,40,,,
+2009,CRMINJ,Criminal Injuries Compensation Authority,49,58,85,62,76,47,70,69,25,28,,,
+2009,CRMRCD,Criminal Records Bureau,58,66,91,64,75,54,73,76,35,45,,,
+2009,CRNPRS,Crown Prosecution Service,56,68,85,55,66,47,67,66,40,30,,,
+2009,CRTSRV,HM Courts Service,51,66,73,58,73,43,68,72,22,28,,,
+2009,DEFRA,"Department for the Environment, Food and Rural Affairs",55,77,78,63,81,52,76,72,49,35,,,
+2009,DRVLIC,Driver and Vehicle Licensing Agency,51,58,80,61,70,42,68,71,29,31,,,
+2009,DRVSTD,Driving Standards Agency,52,59,74,63,68,45,66,70,22,25,,,
+2009,DSCSCT,Disclosure Scotland,52,52,92,60,66,33,65,72,31,33,,,
+2009,ENGCLM,Department of Energy and Climate Change,63,79,86,65,81,45,78,66,34,47,,,
+2009,EXPFIN,Export Credit Guarantee Department,58,76,83,64,75,48,74,73,37,37,,,
+2009,FAIRTD,Office of Fair Trading,62,73,88,66,77,46,74,72,33,47,,,
+2009,FCDSRV,FCO Services,60,71,73,60,73,55,72,60,29,36,,,
+2009,FDENRS,Food and Environment Research Agency,49,72,48,54,71,34,68,67,30,23,,,
+2009,FDSTDS,Food Standards Agency,53,75,81,66,81,51,71,74,30,22,,,
+2009,FORCOM,Foreign and Commonwealth Office,69,79,83,69,81,61,78,79,35,53,,,
+2009,FRSVCL,Fire Service College,62,70,68,51,74,34,66,63,36,25,,,
+2009,GOVEQU,Government Equalities Office,59,80,81,67,82,40,75,64,49,55,,,
+2009,GREGSC,General Register Office for Scotland,63,77,87,67,82,53,80,81,35,53,,,
+2009,GVCARD,Government Car and Despatch Agency,53,61,51,39,45,35,55,57,28,26,,,
+2009,GVOFNT,Government Office Network,53,75,69,69,79,47,76,73,45,40,,,
+2009,HEALTH,Department of Health,60,76,82,69,79,55,78,73,50,43,,,
+2009,HELSFT,Health and Safety Executive,57,77,77,63,75,50,77,70,42,31,,,
+2009,HIGHAG,Highways Agency,56,69,80,60,74,45,70,65,32,30,,,
+2009,HISTSC,Historic Scotland,65,75,85,71,77,54,75,77,42,36,,,
+2009,HMCPSI,HM CPS Inspectorate,51,57,80,56,68,39,63,68,39,39,,,
+2009,HMIEDU,HM Inspectorate of Education,70,81,95,76,88,65,82,79,43,56,,,
+2009,HMRC,HM Revenue & Customs,36,51,62,56,71,32,62,60,24,17,,,
+2009,HMTRES,HM Treasury,69,81,84,67,81,57,77,70,31,53,,,
+2009,HOMEOF,Home Office,60,76,84,67,79,59,78,71,45,43,,,
+2009,HYDROG,UK Hydrographic Office,62,75,86,64,79,48,73,73,49,31,,,
+2009,IDPASS,Identity and Passport Service,55,63,83,62,74,50,70,75,28,36,,,
+2009,INSOLV,Insolvency Service,59,73,87,68,72,56,76,77,37,44,,,
+2009,INTDEV,Department for International Development,72,81,93,72,81,63,81,76,42,52,,,
+2009,INTPRP,Intellectual Property Office,54,68,75,61,69,51,68,71,36,27,,,
+2009,LNDREG,Land Registry,44,57,69,47,68,31,57,68,35,19,,,
+2009,MEATHY,Meat Hygiene Service,36,51,62,36,52,24,45,54,25,20,,,
+2009,MEDPRD,Medicines and Healthcare Products Regulatory Agency,64,77,91,63,74,58,77,77,41,53,,,
+2009,MINDEF,Ministry of Defence,59,75,78,61,75,58,75,71,40,26,,,
+2009,MINJST,Ministry of Justice,55,75,75,66,79,48,76,72,39,36,,,
+2009,MRTCST,Maritime and Coastguard Agency,55,72,68,65,76,48,68,68,20,21,,,
+2009,MRTFSH,Maritime and Fisheries Agency,47,75,51,57,70,40,71,67,31,21,,,
+2009,NARCSC,National Archives of Scotland,57,75,72,62,76,38,71,75,41,26,,,
+2009,NATMSR,National Measurement Office,62,75,83,71,72,57,76,77,38,57,,,
+2009,NATSAV,National Savings and Investment,69,75,93,67,82,54,82,75,44,65,,,
+2009,NTOFSV,National Offender Management Service,52,67,60,57,69,44,64,65,28,25,,,
+2009,NTSCGV,National School of Government,62,81,69,62,81,51,73,71,37,34,,,
+2009,OFGVCM,Office of Government Commerce,63,79,88,70,85,49,81,74,48,53,,,
+2009,OFPBGD,Office of the Public Guardian,50,58,82,63,75,36,74,74,27,33,,,
+2009,OFRLRD,Office of Rail Regulation,51,77,72,67,79,45,69,70,56,34,,,
+2009,OFSCCR,Office of the Scottish Charity Regulator,65,78,96,77,83,55,81,80,54,64,,,
+2009,ORDSRV,Ordnance Survey,62,76,69,62,85,50,74,76,42,35,,,
+2009,PLNISP,The Planning Inspectorate,59,72,84,66,70,54,72,76,42,30,,,
+2009,REGSCT,Registers of Scotland,46,53,80,37,56,37,58,67,39,21,,,
+2009,RURPAY,Rural Payments Agency,44,58,76,60,73,35,66,64,45,19,,,
+2009,RYLPRK,The Royal Parks,72,83,83,66,79,51,83,71,35,47,,,
+2009,SCTGVT,Scottish Government,59,78,80,68,80,60,81,76,42,41,,,
+2009,SCTHUS,Scottish Housing Regulator,58,69,85,66,69,51,83,73,57,51,,,
+2009,SCTOFF,Scotland Office and Office of the Advocate General,63,84,80,68,84,60,83,79,54,53,,,
+2009,SCTPEN,Scottish Public Pensions Agency,56,71,87,65,73,51,72,75,35,45,,,
+2009,SRSFRD,Serious Fraud Office,54,63,70,55,69,35,63,56,21,22,,,
+2009,STAWSC,Student Awards Agency for Scotland,53,66,90,60,72,51,75,74,33,39,,,
+2009,SWISPE,Social Work Inspection Authority,71,87,96,79,95,62,88,83,61,65,,,
+2009,TRBSRV,Tribunal Service,53,61,82,55,69,40,68,71,23,33,,,
+2009,TRNSCT,Transport Scotland,63,79,89,68,83,61,80,77,41,57,,,
+2009,TRNSPT,Department for Transport,57,77,81,66,79,58,78,74,38,43,,,
+2009,TSOL,TSol,64,78,83,70,77,63,80,77,32,42,,,
+2009,UKBRDA,UK Border Agency,48,60,72,58,69,41,65,63,28,25,,,
+2009,UKDMO,UK Debt Management Office,63,70,89,49,62,50,67,61,33,52,,,
+2009,VALOFF,Valuation Office Agency,51,67,79,61,71,47,71,71,22,31,,,
+2009,VEHCRT,Vehicle Certification Agency,67,79,87,68,81,53,82,79,61,61,,,
+2009,VEHOPP,Vehicle Operator Services Agency,47,61,61,51,63,37,58,57,24,14,,,
+2009,VETLAB,Veterinary Laboratories Agency,58,72,84,61,73,51,75,76,26,39,,,
+2009,VETMED,Veterinary Medicines Directorate,68,79,95,71,81,61,80,83,56,70,,,
+2009,WLSOFF,Wales Office,59,76,78,76,86,54,78,80,50,50,,,
+2009,WLTPRK,Wilton Park Executive Agency,72,70,87,56,80,39,64,70,50,50,,,
+2009,WRKPEN,Department for Work and Pensions,51,63,78,62,74,47,73,68,33,29,,,
+2010,ACAS,Acas,64,71,91,64,77,45,75,78,32,41,,,
+2010,ACTIBK,Accountant in Bankruptcy,63,72,85,72,83,61,75,81,28,55,,,
+2010,ANMHEL,Animal Health,51,64,75,56,76,33,66,68,43,24,,,
+2010,ATTGEN,Attorney General's Office,73,80,90,79,91,46,87,84,32,64,,,
+2010,BUSINV,"Department for Business, Innovation and Skills",50,71,73,66,78,43,74,71,29,36,,,
+2010,BUYSOL,Buying Solutions,56,67,78,62,79,33,72,65,51,37,,,
+2010,CABOFF,Cabinet Office,57,74,65,65,81,39,73,69,34,33,,,
+2010,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",61,79,77,63,76,47,76,71,25,42,,,
+2010,CLDSUP,Child Maintenance and Enforcement Commission - Child Support Agency,38,52,87,58,71,28,59,61,16,22,,,
+2010,CLMDSP,"Department for Culture, Media and Sport",54,75,70,66,81,31,73,69,30,40,,,
+2010,CMECCE,Child Maintenance and Enforcement Commission - Commission Executive,48,65,84,58,81,19,66,65,42,33,,,
+2010,CMECCS,Child Maintenance and Enforcement Commission - Corporate Services,55,68,78,64,78,46,72,76,30,55,,,
+2010,CMPHSE,Companies House,61,66,88,66,78,39,74,79,38,39,,,
+2010,COFINF,Central Office of Information,55,61,45,64,74,41,73,67,59,26,,,
+2010,COMLGV,Department for Communities and Local Government,48,69,63,66,79,35,72,71,43,29,,,
+2010,COPFSV,Crown Office and Procurator Fiscal Service,61,74,87,60,72,46,72,75,35,37,,,
+2010,CRMINJ,Criminal Injuries Compensation Authority,44,55,78,62,72,27,66,69,26,27,,,
+2010,CRMRCD,Criminal Records Bureau,56,61,88,65,76,32,72,75,31,41,,,
+2010,CRNPRS,Crown Prosecution Service,53,66,86,53,68,35,63,65,37,27,,,
+2010,CRTCOM,Charity Commission,55,72,85,66,82,38,72,71,41,32,,,
+2010,CRTSRV,HM Courts Service,52,68,75,62,76,40,71,74,23,31,,,
+2010,DEFRA,"Department for Environment, Food and Rural Affairs (excluding agencies)",54,75,75,65,81,42,75,74,41,37,,,
+2010,DEFSUP,Defence Support Group,52,66,72,45,71,33,62,68,38,27,,,
+2010,DRVLIC,Driver and Vehicle Licensing Agency,54,60,81,67,76,38,72,75,31,38,,,
+2010,DRVSTD,Driving Standards Agency,50,59,72,58,70,32,60,68,25,25,,,
+2010,DSCSCT,Disclosure Scotland,53,51,92,70,76,42,76,83,30,43,,,
+2010,DSTL,Dstl,64,80,82,62,78,58,77,72,41,47,,,
+2010,EDUCAT,Department for Education,60,76,74,72,85,43,80,74,48,45,,,
+2010,ENGCLM,Department of Energy and Climate Change,62,77,85,66,80,43,78,68,37,45,,,
+2010,ESTYN,Estyn,66,76,95,65,84,49,77,73,49,52,,,
+2010,EXPFIN,Export Credits Guarantee Department,56,74,82,59,73,48,71,76,36,37,,,
+2010,FAIRTD,Office of Fair Trading,63,72,91,70,81,49,76,74,38,46,,,
+2010,FCDSRV,FCO Services,55,69,72,61,77,49,72,68,26,39,,,
+2010,FDENRS,Food and Environment Research Agency,50,72,56,56,74,34,70,69,28,29,,,
+2010,FDSTDS,Food Standards Agency,48,61,68,54,70,30,61,68,28,24,,,
+2010,FORCOM,Foreign and Commonwealth Office,68,77,81,69,81,57,78,79,33,52,,,
+2010,FRSVCL,Fire Service College,62,73,73,54,77,27,65,67,39,25,,,
+2010,GOVEQU,Government Equalities Office,59,77,83,67,80,51,71,68,54,56,,,
+2010,GREGSC,General Register Office for Scotland,62,74,85,63,79,45,73,77,31,49,,,
+2010,GVACTS,Government Actuary's Department,65,80,91,68,76,60,81,79,48,60,,,
+2010,GVCARD,Government Car and Despatch Agency,47,56,46,31,50,19,48,59,29,15,,,
+2010,GVOFNT,Government Office Network,40,54,53,71,83,41,64,64,41,42,,,
+2010,HEALTH,Department of Health,55,71,72,68,78,43,75,74,48,34,,,
+2010,HELSFT,Health and Safety Executive,58,77,80,67,78,46,77,72,42,35,,,
+2010,HIGHAG,Highways Agency,57,67,81,62,76,34,70,70,35,33,,,
+2010,HISTSC,Historic Scotland,65,75,84,70,77,50,74,77,42,37,,,
+2010,HMCPSI,HM CPS Inspectorate,47,57,69,50,71,31,55,60,39,28,,,
+2010,HMIEDU,HM Inspectorate of Education,69,75,93,69,88,54,80,83,45,56,,,
+2010,HMRC,HM Revenue & Customs,34,49,64,57,74,27,62,62,24,17,,,
+2010,HMTRES,HM Treasury,65,75,80,65,79,49,74,71,24,51,,,
+2010,HOMEOF,Home Office,57,72,80,66,79,52,75,71,41,38,,,
+2010,HYDROG,UK Hydrographic Office,61,76,84,61,82,48,72,73,45,33,,,
+2010,IDPASS,Identity and Passport Service,50,56,74,62,74,38,68,77,27,28,,,
+2010,INSOLV,Insolvency Service,51,68,85,68,72,39,71,77,24,29,,,
+2010,INTDEV,Department for International Development,71,79,92,72,81,57,80,77,40,51,,,
+2010,INTPRP,Intellectual Property Office,52,69,72,59,73,48,66,73,31,30,,,
+2010,JSTARM,MoJ Arms Length Bodies,59,70,89,69,76,44,74,78,31,51,,,
+2010,LNDREG,Land Registry,41,56,63,46,67,27,58,66,38,15,,,
+2010,MEDPRD,Medicines and Healthcare Products Regulatory Agency,61,71,90,60,69,50,71,74,37,47,,,
+2010,METOFF,Met Office,61,77,82,65,79,50,76,72,27,44,,,
+2010,MINDEF,Ministry of Defence,58,74,80,61,74,51,74,72,39,25,,,
+2010,MINJST,Ministry of Justice,56,71,73,67,80,43,75,73,46,36,,,
+2010,MRTCST,Maritime and Coastguard Agency,56,72,71,64,79,44,69,70,18,21,,,
+2010,NARCSC,National Archives of Scotland,57,68,82,64,72,32,75,84,43,42,,,
+2010,NATARC,The National Archives,65,76,83,70,78,51,79,75,39,46,,,
+2010,NATMSR,National Measurement Office,65,78,88,68,68,54,76,78,34,59,,,
+2010,NATSAV,National Savings and Investment,68,77,94,67,86,42,79,79,39,71,,,
+2010,NTOFSV,National Offender Management Service,55,68,75,58,70,43,66,68,31,27,,,
+2010,NTSCGV,National School of Government,54,77,63,63,84,44,70,69,43,29,,,
+2010,OFGVCM,Office of Government Commerce,51,66,43,63,81,35,73,65,39,29,,,
+2010,OFPBGD,Office of the Public Guardian,53,53,83,57,75,36,71,73,29,34,,,
+2010,OFRLRD,Office of Rail Regulation,54,79,78,69,84,46,72,75,65,39,,,
+2010,OFSCCR,Office of the Scottish Charity Regulator,62,74,92,66,84,52,77,84,58,67,,,
+2010,OFSTED,Ofsted,52,66,87,62,72,41,69,71,45,29,,,
+2010,ORDSRV,Ordnance Survey,64,78,75,64,86,44,78,79,40,41,,,
+2010,PLNISP,The Planning Inspectorate,61,73,86,68,78,46,76,78,45,41,,,
+2010,REGSCT,Registers of Scotland,44,54,70,43,63,34,59,69,46,17,,,
+2010,RURPAY,Rural Payments Agency,40,58,77,63,75,28,67,66,39,18,,,
+2010,RYLPRK,The Royal Parks,71,78,82,66,77,40,78,72,31,49,,,
+2010,SCTCTS,Scottish Court Service,57,69,88,57,68,51,68,77,25,33,,,
+2010,SCTGVT,Scottish Government,59,76,82,68,80,53,79,76,42,41,,,
+2010,SCTHUS,Scottish Housing Regulator,54,66,77,73,78,52,79,77,57,49,,,
+2010,SCTPEN,Scottish Public Pensions Agency,57,69,92,65,83,40,75,78,32,42,,,
+2010,SCTPRS,Scottish Prison Service,56,69,81,52,69,46,64,73,32,31,,,
+2010,SCTWLS,"Scotland Office, Office of the Advocate General and Wales Office",63,79,84,74,84,51,86,79,52,54,,,
+2010,SRSFRD,Serious Fraud Office,51,65,70,56,68,32,57,63,24,18,,,
+2010,STAWSC,Student Awards Agency for Scotland,50,59,95,58,69,48,70,76,33,53,,,
+2010,SWISPE,Social Work Inspection Agency,65,69,90,71,85,51,79,78,58,46,,,
+2010,TRBSRV,Tribunals Service,55,65,85,61,76,40,73,78,26,37,,,
+2010,TRNSCT,Transport Scotland,64,79,88,69,80,51,78,78,45,52,,,
+2010,TRNSPT,Department for Transport,50,74,66,66,80,42,75,73,39,37,,,
+2010,TSOL,TSol,62,74,83,69,77,53,77,76,28,45,,,
+2010,UKBRDA,UK Border Agency,44,58,70,58,69,31,63,64,24,23,,,
+2010,UKDMO,UK Debt Management Office,66,69,84,59,73,48,75,68,27,54,,,
+2010,VALOFF,Valuation Office Agency,48,66,75,61,72,40,69,70,20,29,,,
+2010,VEHCRT,Vehicle Certification Agency,69,82,91,73,83,53,82,79,50,66,,,
+2010,VEHOPP,Vehicle Operator Services Agency,49,62,66,55,67,30,62,63,23,18,,,
+2010,VETLAB,Veterinary Laboratories Agency,57,69,81,62,73,46,73,77,23,36,,,
+2010,VETMED,Veterinary Medicines Directorate,66,78,95,69,82,53,80,87,49,64,,,
+2010,WLSGVT,Welsh Assembly Government,57,74,80,69,80,50,76,74,57,31,,,
+2010,WLTPRK,Wilton Park Executive Agency,72,72,89,67,74,35,72,72,52,44,,,
+2010,WRKPEN,Department for Work and Pensions,46,59,74,63,74,36,69,69,24,24,,,
+2011,ACAS,Acas,65,73,91,69,78,51,77,79,38,45,,,
+2011,ACTIBK,Accountant in Bankruptcy,60,67,86,66,80,53,74,79,28,55,,,
+2011,ANHVLA,Animal Health and Veterinary Laboratories Agency,46,63,54,57,73,31,65,67,29,20,,,
+2011,ATTGEN,Attorney General's Office,82,92,97,82,91,69,96,89,50,84,,,
+2011,BUSINV,"Department for Business, Innovation and Skills",49,74,74,65,80,43,74,68,27,33,,,
+2011,CABOFF,Cabinet Office,58,76,70,65,81,38,74,69,29,38,,,
+2011,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",62,81,78,66,78,52,78,72,21,42,,,
+2011,CLMDSP,"Department for Culture, Media and Sport",54,74,71,66,78,30,74,70,28,39,,,
+2011,CMECOM,Child Maintenance and Enforcement Commission,42,58,87,61,75,32,65,67,19,31,,,
+2011,CMPHSE,Companies House,59,67,85,65,78,34,72,81,26,36,,,
+2011,COMLGV,Department for Communities and Local Government,40,65,57,63,76,24,67,65,35,26,,,
+2011,COPFSV,Crown Office and Procurator Fiscal Service,54,69,85,56,69,38,66,69,23,28,,,
+2011,CRMINJ,Criminal Injuries Compensation Authority,53,60,82,60,69,31,69,75,23,47,,,
+2011,CRMRCD,Criminal Records Bureau,56,65,86,69,79,30,75,77,35,45,,,
+2011,CRNPRS,Crown Prosecution Service,49,62,82,50,64,30,60,61,33,24,,,
+2011,CRTCOM,Charity Commission,55,70,76,68,84,37,73,77,42,43,,,
+2011,CRTTRB,HM Courts and Tribunals Service,49,65,71,61,77,35,69,75,21,28,,,
+2011,DEFRA,"Department for Environment, Food and Rural Affairs (excluding agencies)",52,74,74,64,80,35,75,73,31,33,,,
+2011,DEFSUP,Defence Support Group,47,59,60,38,65,24,56,60,28,17,,,
+2011,DRVLIC,Driver and Vehicle Licensing Agency,55,61,82,68,76,37,72,75,32,37,,,
+2011,DRVSTD,Driving Standards Agency,53,61,73,68,72,40,68,77,24,28,,,
+2011,DSCSCT,Disclosure Scotland,51,54,87,64,74,35,70,70,24,35,,,
+2011,DSTL,Dstl,63,80,81,63,77,57,77,70,35,46,,,
+2011,EDUCAT,Department for Education,59,75,83,70,84,45,80,74,41,42,,,
+2011,EDUSCT,Education Scotland,55,77,65,65,82,42,72,72,31,34,,,
+2011,ENGCLM,Department of Energy and Climate Change,60,77,88,66,80,54,77,71,31,42,,,
+2011,ESTYN,Estyn,70,77,91,61,82,51,74,76,47,53,,,
+2011,EXPFIN,Export Credits Guarantee Department,57,77,88,63,77,46,73,74,31,35,,,
+2011,FAIRTD,Office of Fair Trading,61,73,90,67,78,46,74,72,29,42,,,
+2011,FCDSRV,FCO Services,54,69,70,62,74,50,72,68,22,35,,,
+2011,FDENRS,Food and Environment Research Agency,51,74,59,60,76,35,72,71,24,30,,,
+2011,FDSTDS,Food Standards Agency,51,65,77,59,71,32,65,72,25,31,,,
+2011,FORCOM,Foreign and Commonwealth Office,66,77,82,70,81,57,77,79,31,48,,,
+2011,FRSVCL,Fire Service College,62,76,71,69,82,31,76,74,32,35,,,
+2011,GVACTS,Government Actuary's Department,67,81,88,67,79,60,81,79,42,61,,,
+2011,GVCARD,Government Car and Despatch Agency,46,61,49,35,50,19,53,66,34,17,,,
+2011,GVPRCM,Government Procurement Service,56,68,81,60,78,32,73,59,49,50,,,
+2011,HEALTH,Department of Health,53,73,68,68,78,42,76,73,40,34,,,
+2011,HELSFT,Health and Safety Executive,55,75,76,67,76,43,76,71,36,33,,,
+2011,HIGHAG,Highways Agency,53,62,75,60,72,27,65,67,30,32,,,
+2011,HISTSC,Historic Scotland,64,73,82,68,76,42,73,73,35,38,,,
+2011,HMCPSI,HM CPS Inspectorate,52,63,83,60,74,33,64,72,40,41,,,
+2011,HMRC,HM Revenue & Customs,40,54,72,61,77,36,67,68,24,23,,,
+2011,HMTRES,HM Treasury,65,78,82,64,79,44,73,71,18,51,,,
+2011,HOMEOF,Home Office,58,76,82,67,79,50,77,71,39,40,,,
+2011,HYDROG,UK Hydrographic Office,65,78,86,66,84,54,77,74,43,40,,,
+2011,IDPASS,Identity and Passport Service,50,60,77,63,74,34,68,73,19,34,,,
+2011,INSOLV,Insolvency Service,47,67,78,69,75,32,71,74,33,25,,,
+2011,INTDEV,Department for International Development,70,80,92,70,82,57,79,75,38,53,,,
+2011,INTPRP,Intellectual Property Office,52,69,77,62,74,46,67,72,26,34,,,
+2011,JSTARM,MoJ Arms Length Bodies,59,69,93,72,77,43,76,80,30,56,,,
+2011,LEGSRV,Legal Services Commission,53,66,80,64,73,40,73,73,44,39,,,
+2011,LNDREG,Land Registry,45,59,62,50,72,29,62,66,32,19,,,
+2011,MEDPRD,Medicines and Healthcare Products Regulatory Agency,58,71,90,59,70,47,69,73,25,41,,,
+2011,METOFF,Met Office,61,77,82,64,80,49,76,73,22,45,,,
+2011,MINDEF,Ministry of Defence,53,70,76,60,72,45,71,70,32,22,,,
+2011,MINJST,Ministry of Justice,55,71,75,65,79,43,74,72,39,39,,,
+2011,MRTCST,Maritime and Coastguard Agency,55,71,73,65,77,42,68,69,20,29,,,
+2011,NATARC,The National Archives,68,76,87,73,81,54,78,79,34,54,,,
+2011,NATMSR,National Measurement Office,64,76,85,72,78,48,80,84,29,54,,,
+2011,NATSAV,National Savings and Investment,71,82,95,74,83,54,84,80,39,71,,,
+2011,NTOFSV,National Offender Management Service,54,67,74,57,70,42,65,68,29,27,,,
+2011,NTRCSC,National Records of Scotland,54,71,71,59,77,34,70,73,24,33,,,
+2011,OFGEM,Ofgem,63,74,84,67,79,53,77,72,33,47,,,
+2011,OFPBGD,Office of the Public Guardian,58,61,85,61,73,40,74,76,31,43,,,
+2011,OFQUAL,Ofqual,54,67,80,59,68,47,66,72,40,37,,,
+2011,OFRLRD,Office of Rail Regulation,53,77,73,67,81,49,70,72,47,36,,,
+2011,OFSCCR,Office of the Scottish Charity Regulator,70,81,96,77,86,53,82,87,46,68,,,
+2011,OFSTED,Ofsted,54,68,89,64,73,40,68,74,41,35,,,
+2011,ONS,Office for National Statistics,56,69,81,65,77,44,78,78,30,32,,,
+2011,ORDSRV,Ordnance Survey,66,79,80,65,86,50,80,74,36,49,,,
+2011,PLNISP,The Planning Inspectorate,57,72,83,64,74,36,72,76,38,37,,,
+2011,REGSCT,Registers of Scotland,44,57,70,45,65,30,62,71,40,16,,,
+2011,RURPAY,Rural Payments Agency,36,53,73,58,73,20,56,61,29,20,,,
+2011,RYLPRK,The Royal Parks,67,78,76,68,77,40,81,71,24,40,,,
+2011,SCTCTS,Scottish Court Service,56,68,89,56,69,48,69,75,21,37,,,
+2011,SCTGVT,Scottish Government,57,76,81,67,80,51,78,74,32,39,,,
+2011,SCTHUS,Scottish Housing Regulator,64,78,92,81,86,57,86,86,52,64,,,
+2011,SCTPEN,Scottish Public Pensions Agency,56,64,91,63,82,49,72,80,31,49,,,
+2011,SCTPRS,Scottish Prison Service,58,71,82,55,70,51,66,74,24,36,,,
+2011,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office, and Northern Ireland Office",62,75,83,72,82,43,77,76,45,55,,,
+2011,SKLFND,Skils Funding Agency,58,68,84,64,76,41,76,72,59,44,,,
+2011,SRSFRD,Serious Fraud Office,50,62,64,57,68,28,59,64,21,13,,,
+2011,STAWSC,Student Awards Agency for Scotland,45,56,85,54,68,41,70,71,27,39,,,
+2011,TRNSCT,Transport Scotland,59,76,79,64,76,45,75,73,32,47,,,
+2011,TRNSPT,Department for Transport,52,75,76,67,81,43,78,70,32,43,,,
+2011,TSOL,TSol,60,74,82,69,76,51,77,76,19,47,,,
+2011,UKBRDA,UK Border Agency,46,60,73,59,70,32,64,65,24,26,,,
+2011,UKDMO,UK Debt Management Office,67,77,90,66,77,62,82,78,30,63,,,
+2011,UKSTAT,UK Statistics Authority,66,77,88,63,75,53,80,73,36,64,,,
+2011,VALOFF,Valuation Office Agency,44,63,69,60,70,34,64,68,15,22,,,
+2011,VEHCRT,Vehicle Certification Agency,69,81,88,70,82,51,80,78,48,65,,,
+2011,VEHOPP,Vehicle Operator Services Agency,50,64,67,57,68,33,64,63,18,23,,,
+2011,VETMED,Veterinary Medicines Directorate,67,79,96,68,81,52,83,87,41,66,,,
+2011,WLSGVT,Welsh Government,59,75,81,68,81,51,78,74,52,34,,,
+2011,WLTPRK,Wilton Park Executive Agency,76,81,93,80,91,48,82,80,50,59,,,
+2011,WRKPEN,Department for Work and Pensions,44,57,72,60,72,32,65,66,21,22,,,
+2012,ACAS,Acas,65,71,93,64,76,50,75,78,33,45,,,
+2012,ACTIBK,Accountant in Bankruptcy,58,68,89,69,80,55,70,78,32,48,,,
+2012,ANHVLA,Animal Health and Veterinary Laboratories Agency,46,65,60,60,75,35,67,66,28,21,,,
+2012,ATTGEN,Attorney General's Office,81,87,99,84,93,63,94,94,36,86,,,
+2012,BRDFCE,Border Force,36,55,61,52,66,24,55,52,22,17,,,
+2012,BUSINV,"Department for Business, Innovation and Skills",52,74,78,66,79,47,75,69,28,38,,,
+2012,CABOFF,Cabinet Office,60,79,70,67,83,42,77,72,28,38,,,
+2012,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",64,82,81,68,81,56,81,76,18,48,,,
+2012,CLMDSP,"Department for Culture, Media and Sport",45,70,65,63,72,33,60,68,26,28,,,
+2012,CMPHSE,Companies House,63,73,90,67,82,45,76,84,35,48,,,
+2012,COMLGV,Department for Communities and Local Government,43,69,67,67,76,38,70,67,32,32,,,
+2012,COPFSV,Crown Office and Procurator Fiscal Service,52,67,80,54,68,36,61,65,23,21,,,
+2012,CRMINJ,Criminal Injuries Compensation Authority,60,69,90,72,79,51,79,81,27,53,,,
+2012,CRMRCD,Criminal Records Bureau,61,74,93,71,82,39,81,83,35,53,,,
+2012,CRNPRS,Crown Prosecution Service,51,64,81,55,69,33,62,62,34,29,,,
+2012,CRTCOM,Charity Commission,58,77,84,69,84,40,76,77,35,49,,,
+2012,CRTTRB,HM Courts and Tribunals Service,51,66,73,62,78,40,70,75,21,32,,,
+2012,DEFRA,"Department for Environment, Food and Rural Affairs",50,74,73,65,79,36,75,69,28,31,,,
+2012,DEFSUP,Defence Support Group,49,63,66,42,67,27,59,65,26,25,,,
+2012,DRVLIC,Driver and Vehicle Licensing Agency,54,62,78,69,76,43,72,77,35,35,,,
+2012,DRVSTD,Driving Standards Agency,54,60,74,69,73,40,68,79,24,30,,,
+2012,DSCSCT,Disclosure Scotland,50,55,90,59,73,31,66,71,21,32,,,
+2012,DSTL,Dstl,62,80,79,61,76,58,75,68,30,44,,,
+2012,EDUCAT,Department for Education,56,73,80,69,83,42,77,72,40,36,,,
+2012,EDUSCT,Education Scotland,55,73,79,56,81,41,66,70,33,34,,,
+2012,ENGCLM,Department of Energy and Climate Change,58,78,86,65,81,55,76,69,28,42,,,
+2012,ESTYN,Estyn,69,78,97,71,83,55,80,81,41,64,,,
+2012,EXPFIN,UK Export Finance,56,75,85,61,73,40,76,73,25,31,,,
+2012,FAIRTD,Office of Fair Trading,60,75,87,71,78,50,74,75,27,45,,,
+2012,FCDSRV,FCO Services,58,73,75,62,75,50,74,68,23,37,,,
+2012,FDENRS,Food and Environment Research Agency,50,74,57,61,73,38,69,71,23,26,,,
+2012,FDSTDS,Food Standards Agency,51,65,78,59,71,37,66,71,23,31,,,
+2012,FORCOM,Foreign and Commonwealth Office,67,78,82,71,81,57,78,78,31,50,,,
+2012,GVACTS,Government Actuary's Department,63,73,83,62,77,53,76,79,39,55,,,
+2012,GVPRCM,Government Procurement Service,61,74,87,65,79,41,71,66,45,53,,,
+2012,HEALTH,Department of Health,53,73,66,67,78,39,76,72,34,32,,,
+2012,HELSFT,Health and Safety Executive,51,72,73,65,75,39,73,68,28,30,,,
+2012,HIGHAG,Highways Agency,52,62,74,59,70,30,64,64,30,29,,,
+2012,HISTSC,Historic Scotland,64,76,84,69,76,45,75,73,37,36,,,
+2012,HMCPSI,HM CPS Inspectorate,51,60,90,64,84,42,68,78,49,40,,,
+2012,HMRC,HM Revenue & Customs,41,57,74,62,78,41,69,68,24,24,,,
+2012,HMTRES,HM Treasury,66,78,82,67,79,49,76,73,18,55,,,
+2012,HOMEOF,Home Office,57,74,82,66,78,50,75,71,37,36,,,
+2012,HYDROG,UK Hydrographic Office,65,76,84,65,84,52,76,73,32,37,,,
+2012,IDPASS,Identity & Passport Service,55,65,83,66,78,43,72,77,19,42,,,
+2012,INSOLV,Insolvency Service,50,69,81,69,72,35,73,74,31,22,,,
+2012,INTDEV,Department for International Development,71,80,92,71,80,59,79,75,36,56,,,
+2012,INTPRP,Intellectual Property Office,56,75,79,65,78,55,73,75,23,41,,,
+2012,JSTARM,MoJ Arms Length Bodies,59,73,90,69,77,41,76,74,29,54,,,
+2012,LEGSRV,Legal Services Commission,58,70,86,69,79,46,74,76,47,52,,,
+2012,LNDREG,Land Registry,48,62,70,53,75,32,64,67,32,26,,,
+2012,MEDPRD,Medicines and Healthcare Products Regulatory Agency,61,74,90,62,73,48,72,74,26,43,,,
+2012,METOFF,Met Office,66,81,87,68,82,55,80,75,21,54,,,
+2012,MINDEF,Ministry of Defence,52,70,76,59,71,44,70,66,28,22,,,
+2012,MINJST,Ministry of Justice,58,73,77,68,80,47,77,75,38,43,,,
+2012,MRTCST,Maritime and Coastguard Agency,57,72,76,66,76,47,70,70,20,33,,,
+2012,NATARC,The National Archives,66,74,86,68,78,50,78,76,28,50,,,
+2012,NATMSR,National Measurement Office,64,80,86,73,73,52,79,84,30,55,,,
+2012,NATSAV,National Savings and Investment,68,77,93,71,85,52,81,80,35,68,,,
+2012,NTOFSV,National Offender Management Service,51,64,71,53,66,39,60,66,26,25,,,
+2012,NTRCSC,National Records of Scotland,52,70,68,62,76,37,70,72,26,25,,,
+2012,OFGEM,Ofgem,64,76,82,67,81,59,81,72,34,49,,,
+2012,OFPBGD,Office of the Public Guardian,60,63,88,65,79,48,75,80,34,46,,,
+2012,OFQUAL,Ofqual,46,57,72,52,67,34,54,59,39,28,,,
+2012,OFRLRD,Office of Rail Regulation,52,78,71,67,83,47,74,73,40,35,,,
+2012,OFSCCR,Office of the Scottish Charity Regulator,66,75,83,72,86,43,77,78,38,57,,,
+2012,OFSTED,Ofsted,52,68,86,62,75,37,66,71,37,33,,,
+2012,ONS,Office for National Statistics,57,70,80,64,76,45,77,77,31,33,,,
+2012,ORDSRV,Ordnance Survey,67,81,80,65,86,54,78,76,34,46,,,
+2012,PLNISP,The Planning Inspectorate,58,74,83,66,78,43,72,71,36,45,,,
+2012,REGSCT,Registers of Scotland,43,60,72,47,67,31,59,67,35,16,,,
+2012,RURPAY,Rural Payments Agency,38,55,75,59,72,21,58,60,29,28,,,
+2012,RYLPRK,The Royal Parks,71,80,78,74,82,45,83,77,24,42,,,
+2012,SCTCTS,Scottish Court Service,58,71,89,59,71,54,71,78,20,41,,,
+2012,SCTGVT,Scottish Government,58,77,82,70,80,52,79,74,31,42,,,
+2012,SCTHUS,Scottish Housing Regulator,62,77,84,75,86,51,75,81,49,55,,,
+2012,SCTPEN,Scottish Public Pensions Agency,59,69,89,69,78,54,79,81,27,49,,,
+2012,SCTPRS,Scottish Prison Service,60,70,83,56,71,53,67,75,21,38,,,
+2012,SCTTRB,Scottish Tribunals Service,60,73,84,64,74,48,71,79,28,50,,,
+2012,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office",61,77,85,68,78,38,75,76,41,50,,,
+2012,SKLFND,Skills Funding Agency,62,76,87,68,81,50,79,75,59,53,,,
+2012,SRSFRD,Serious Fraud Office,53,64,75,55,67,29,64,64,19,28,,,
+2012,STAWSC,Student Awards Agency for Scotland,50,66,89,68,77,52,76,77,30,54,,,
+2012,TRNSCT,Transport Scotland,60,76,82,69,80,40,77,75,28,52,,,
+2012,TRNSPT,Department for Transport,53,76,78,67,81,49,77,72,35,41,,,
+2012,TSOL,TSol,60,76,83,69,76,54,79,76,22,48,,,
+2012,UKBRDA,UK Border Agency,47,62,74,60,72,34,67,65,23,26,,,
+2012,UKDMO,UK Debt Management Office,67,81,94,68,71,55,79,82,28,55,,,
+2012,UKSTAT,UK Statistics Authority,68,83,92,72,85,66,88,79,46,65,,,
+2012,VALOFF,Valuation Office Agency,46,64,74,61,72,39,66,67,20,25,,,
+2012,VEHCRT,Vehicle Certification Agency,68,82,82,68,81,44,82,77,44,58,,,
+2012,VEHOPP,Vehicle Operator Services Agency,52,66,70,59,66,36,64,65,17,26,,,
+2012,VETMED,Veterinary Medicines Directorate,64,82,94,71,85,53,86,84,34,51,,,
+2012,WLSGVT,Welsh Government,61,77,83,71,82,54,80,76,54,39,,,
+2012,WLTPRK,Wilton Park Executive Agency,72,72,88,71,84,37,77,70,50,52,,,
+2012,WRKPEN,Department for Work and Pensions,48,62,78,64,76,39,70,69,24,29,,,
+2013,ACAS,Acas,68,75,94,68,81,55,79,81,31,51,78,,
+2013,ACTIBK,Accountant in Bankruptcy,54,63,82,66,76,52,70,79,29,43,85,,
+2013,ANHVLA,Animal Health and Veterinary Laboratories Agency,45,65,59,59,74,32,67,64,27,19,64,,
+2013,ATTGEN,Attorney General's Office,71,83,88,73,79,61,84,78,27,67,88,,
+2013,BRDFCE,Border Force,39,58,70,54,65,32,57,55,23,20,32,,
+2013,BUSINV,"Department for Business, Innovation and Skills",54,78,83,67,81,52,77,70,29,43,83,,
+2013,CABOFF,Cabinet Office,61,80,70,68,85,44,78,72,28,39,95,,
+2013,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",62,81,78,65,79,54,77,75,19,46,94,,
+2013,CLMDSP,"Department for Culture, Media and Sport",51,72,69,65,79,28,74,62,24,31,66,,
+2013,CMPHSE,Companies House,64,75,92,68,81,51,77,85,33,54,83,,
+2013,COMLGV,Department for Communities and Local Government,49,76,75,71,82,47,76,72,36,40,78,,
+2013,COPFSV,Crown Office and Procurator Fiscal Service,53,70,80,58,68,36,66,67,21,24,51,,
+2013,CRMINJ,Criminal Injuries Compensation Authority,52,67,85,67,78,52,72,77,25,45,73,,
+2013,CRNPRS,Crown Prosecution Service,54,69,83,60,70,41,67,65,41,36,48,,
+2013,CRTCOM,Charity Commission,58,77,83,71,84,37,78,73,28,48,85,,
+2013,CRTTRB,HM Courts and Tribunals Service,52,70,78,64,81,45,72,76,22,37,71,,
+2013,DEFRA,"Department for Environment, Food and Rural Affairs",52,76,77,68,82,45,76,72,31,35,87,,
+2013,DEFSUP,Defence Support Group,51,65,65,46,70,28,61,66,21,26,54,,
+2013,DRVLIC,Driver and Vehicle Licensing Agency,56,64,81,70,79,46,74,77,31,33,54,,
+2013,DRVSTD,Driving Standards Agency,51,57,71,66,72,38,65,77,17,27,85,,
+2013,DSCSCT,Disclosure Scotland,53,54,90,60,67,39,68,74,30,34,90,,
+2013,DSTL,Dstl,60,79,77,62,76,58,76,67,29,42,79,,
+2013,EDUCAT,Department for Education,51,74,81,68,83,46,73,70,41,32,91,,
+2013,EDUSCT,Education Scotland,58,74,81,61,82,45,71,70,35,37,79,,
+2013,ENGCLM,Department of Energy and Climate Change,58,79,87,68,81,56,78,70,30,44,87,,
+2013,ESTYN,Estyn,69,79,97,74,82,60,81,84,41,64,75,,
+2013,EXPFIN,UK Export Finance,56,71,83,62,76,41,71,71,26,31,83,,
+2013,FAIRTD,Office of Fair Trading,61,76,88,70,78,50,76,77,23,48,67,,
+2013,FCDSRV,FCO Services,57,71,74,58,72,46,71,66,26,35,63,,
+2013,FDENRS,Food and Environment Research Agency,54,76,61,63,76,42,73,71,26,30,81,,
+2013,FDSTDS,Food Standards Agency,50,67,77,57,70,41,62,70,21,32,85,,
+2013,FORCOM,Foreign and Commonwealth Office,68,79,83,70,81,56,78,77,30,51,90,,
+2013,GVACTS,Government Actuary's Department,66,73,74,64,73,52,80,78,43,55,85,,
+2013,GVPRCM,Government Procurement Service,58,72,79,64,80,38,74,64,42,32,74,,
+2013,HEALTH,Department of Health,57,75,76,69,80,47,77,74,35,39,70,,
+2013,HELSFT,Health and Safety Executive,50,73,73,63,76,42,70,66,26,31,53,,
+2013,HIGHAG,Highways Agency,53,66,75,61,71,39,66,65,27,34,77,,
+2013,HISTSC,Historic Scotland,64,73,81,67,77,45,74,74,31,32,58,,
+2013,HMCPSI,HM CPS Inspectorate,49,65,71,60,80,46,79,71,30,41,77,,
+2013,HMRC,HM Revenue & Customs,44,65,79,66,82,45,71,70,25,29,43,,
+2013,HMTRES,HM Treasury,68,82,90,71,84,54,77,77,19,59,89,,
+2013,HOMEOF,Home Office,55,74,82,66,79,53,75,71,32,36,75,,
+2013,HYDROG,UK Hydrographic Office,59,72,81,62,83,48,69,71,30,35,67,,
+2013,IMMENF,Immigration Enforcement,52,68,81,59,74,40,67,64,23,30,43,,
+2013,INSOLV,Insolvency Service,49,70,83,67,74,37,72,74,32,30,76,,
+2013,INTDEV,Department for International Development,71,80,92,71,79,59,79,75,40,55,88,,
+2013,INTPRP,Intellectual Property Office,60,78,85,70,81,60,77,79,27,47,83,,
+2013,JSTARM,MoJ Arms Length Bodies,62,74,93,68,80,45,78,75,28,57,76,,
+2013,LEGAID,Legal Aid Agency,60,71,89,70,84,47,77,78,46,55,89,,
+2013,LNDREG,Land Registry,48,63,65,52,76,33,65,67,32,22,64,,
+2013,MEDPRD,Medicines and Healthcare Products Regulatory Agency,59,75,85,59,75,45,72,71,27,42,71,,
+2013,METOFF,Met Office,67,83,89,70,82,59,79,76,18,56,82,,
+2013,MINDEF,Ministry of Defence,54,73,78,61,74,49,72,67,29,26,50,,
+2013,MINJST,Ministry of Justice,57,74,80,67,80,47,76,74,37,43,83,,
+2013,MRTCST,Maritime and Coastguard Agency,58,75,81,68,78,49,72,72,21,34,80,,
+2013,NATARC,The National Archives,68,77,89,72,81,51,78,76,29,55,74,,
+2013,NATCRM,National Crime Agency,58,66,81,55,74,35,69,64,33,33,43,,
+2013,NATMSR,National Measurement Office,65,82,84,64,68,52,77,80,33,54,84,,
+2013,NATSAV,National Savings and Investments,66,79,93,69,82,55,81,79,25,70,82,,
+2013,NTOFSV,National Offender Management Service,48,63,66,49,65,35,58,60,26,25,41,,
+2013,NTRCSC,National Records of Scotland,52,71,65,61,73,37,70,69,23,25,70,,
+2013,OFGEM,Ofgem,65,78,84,71,84,63,82,74,32,52,90,,
+2013,OFPBGD,Office of the Public Guardian,60,67,87,62,78,50,73,75,32,48,76,,
+2013,OFRLRD,Office of Rail Regulation,56,84,81,70,81,48,77,77,34,44,84,,
+2013,OFSCCR,Office of the Scottish Charity Regulator,60,70,84,58,79,46,77,73,44,43,87,,
+2013,OFSTED,Ofsted,58,74,91,67,80,43,70,71,42,43,81,,
+2013,ONS,Office for National Statistics,58,72,81,65,77,50,78,77,29,35,55,,
+2013,ORDSRV,Ordnance Survey,68,81,78,67,86,53,80,76,32,48,83,,
+2013,PLNISP,Planning Inspectorate,59,78,86,72,79,51,76,73,37,44,87,,
+2013,PSSOFF,HM Passport Office,60,71,89,68,80,54,75,81,26,51,62,,
+2013,PUBHEL,Public Health England,52,74,63,61,76,41,73,70,42,30,61,,
+2013,REGSCT,Registers of Scotland,49,68,79,57,74,36,69,72,38,26,46,,
+2013,RURPAY,Rural Payments Agency,41,60,81,61,75,29,61,63,29,34,63,,
+2013,RYLPRK,The Royal Parks,72,81,88,72,80,55,82,78,23,55,60,,
+2013,SCTCTS,Scottish Court Service,62,74,90,63,73,58,74,81,23,47,61,,
+2013,SCTGVT,Scottish Government,60,79,83,70,80,54,80,74,33,44,79,,
+2013,SCTHUS,Scottish Housing Regulator,60,75,89,74,73,59,74,77,57,56,98,,
+2013,SCTPEN,Scottish Public Pensions Agency,62,73,93,70,77,61,82,80,26,55,84,,
+2013,SCTPRS,Scottish Prison Service,59,70,84,56,70,55,67,75,20,40,62,,
+2013,SCTTRB,Scottish Tribunals Service,56,69,83,67,81,44,72,80,30,39,86,,
+2013,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office",62,77,88,68,80,48,79,77,38,57,85,,
+2013,SKLFND,Skills Funding Agency,61,76,88,71,83,51,79,77,58,41,82,,
+2013,SRSFRD,Serious Fraud Office,59,72,84,63,71,38,70,71,20,52,94,,
+2013,STAWSC,Student Awards Agency for Scotland,56,65,92,63,79,54,78,80,29,57,75,,
+2013,TRNSCT,Transport Scotland,61,80,86,69,80,50,76,76,32,55,67,,
+2013,TRNSPT,Department for Transport,50,77,78,66,81,48,73,70,27,39,78,,
+2013,TSOL,TSol,61,79,81,72,81,60,81,76,22,50,79,,
+2013,UKDMO,UK Debt Management Office,69,80,98,73,73,55,73,81,24,51,32,,
+2013,UKSTAT,UK Statistics Authority,64,72,85,70,88,59,82,74,35,60,81,,
+2013,UKTRDI,UK Trade and Investment,55,70,81,61,71,42,69,59,26,32,65,,
+2013,VALOFF,Valuation Office Agency,41,66,71,62,74,39,63,67,24,25,68,,
+2013,VEHCRT,Vehicle Certification Agency,66,79,83,71,80,45,77,76,41,52,99,,
+2013,VEHOPP,Vehicle Operator Services Agency,51,66,69,61,68,34,66,66,15,26,71,,
+2013,VETMED,Veterinary Medicines Directorate,66,84,96,75,89,56,82,88,37,57,78,,
+2013,VISAIM,UK Visas and Immigration,53,64,78,59,73,38,70,69,26,34,55,,
+2013,WLSGVT,Welsh Government,64,79,87,72,81,59,81,76,61,45,68,,
+2013,WLTPRK,Wilton Park,68,77,90,69,87,36,68,73,47,46,94,,
+2013,WRKPEN,Department for Work and Pensions,54,71,84,71,82,49,76,75,31,39,62,,
+2014,ACAS,Acas,67,71,91,68,78,49,76,76,25,50,61,,
+2014,ACTIBK,Accountant in Bankruptcy,61,78,90,73,82,61,79,85,32,60,82,,
+2014,ANPHEL,Animal and Plant Health Agency,48,70,66,61,75,42,68,68,26,25,65,,
+2014,ATTGEN,Attorney General's Office,79,87,99,78,95,77,87,89,39,79,93,,
+2014,BRDFCE,Home Office: Border Force,44,58,74,53,65,34,58,55,24,25,33,,
+2014,BUSINV,"Department for Business, Innovation & Skills",56,79,83,68,81,55,75,71,26,45,81,,
+2014,CABOFF,Cabinet Office,62,80,69,68,85,49,78,74,27,43,89,,
+2014,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",61,82,77,65,79,55,75,75,19,46,93,,
+2014,CLMDSP,"Department for Culture, Media and Sport",60,78,84,67,80,40,78,69,25,49,91,,
+2014,CMPHSE,Companies House,64,71,88,63,77,50,73,79,33,45,82,,
+2014,CMPMKT,Competition and Markets Authority,58,76,85,66,79,40,76,70,37,44,82,,
+2014,COMLGV,Department for Communities and Local Government,53,78,80,73,82,55,77,75,30,50,77,,
+2014,COPFSV,Crown Office and Procurator Fiscal Service,55,72,84,63,76,39,70,70,26,28,39,,
+2014,CRMINJ,Criminal Injuries Compensation Authority,55,66,89,67,76,51,73,80,19,53,82,,
+2014,CRNCOM,Crown Commercial Service,56,73,73,64,78,42,72,60,38,37,80,,
+2014,CRNPRS,Crown Prosecution Service,53,67,83,59,70,39,65,62,34,33,62,,
+2014,CRTCOM,Charity Commission,53,75,77,67,79,39,72,65,24,35,74,,
+2014,CRTTRB,HM Courts and Tribunals Service,53,72,80,66,83,49,73,77,21,39,68,,
+2014,DEFEQP,Defence Equipment & Support,49,74,72,63,73,56,73,65,24,29,79,,
+2014,DEFRA,"Department for Environment, Food and Rural Affairs",54,77,78,70,82,52,77,74,26,38,87,,
+2014,DEFSUP,Defence Support Group,49,63,61,45,69,28,60,65,18,26,39,,
+2014,DRVHST,Driver and Vehicle Standards Agency,48,63,63,59,70,37,63,69,23,22,58,,
+2014,DRVLIC,Driver and Vehicle Licensing Agency,60,65,82,72,80,49,75,76,38,43,68,,
+2014,DSCSCT,Disclosure Scotland,56,59,92,63,75,48,75,77,33,50,87,,
+2014,DSTL,Dstl,57,77,74,60,75,56,73,66,23,38,77,,
+2014,EDUCAT,Department for Education,58,77,85,71,85,54,77,72,42,42,95,,
+2014,EDUSCT,Education Scotland,60,77,81,67,81,47,75,71,37,41,77,,
+2014,ENGCLM,Department of Energy and Climate Change,59,78,85,67,80,57,78,71,28,44,91,,
+2014,ESTYN,Estyn,71,83,98,77,85,64,83,86,51,69,83,,
+2014,EXPFIN,UK Export Finance,59,78,85,66,80,46,75,74,24,41,82,,
+2014,FCDSRV,FCO Services,58,72,70,61,74,48,72,66,25,36,74,,
+2014,FDENRS,Food and Environment Research Agency,53,72,61,59,78,43,69,69,25,30,73,,
+2014,FDSTDS,Food Standards Agency,53,68,75,59,72,48,66,70,22,36,86,,
+2014,FORCOM,Foreign and Commonwealth Office,67,79,82,70,81,54,78,76,27,49,86,,
+2014,GVACTS,Government Actuary's Department,65,74,81,63,73,51,80,82,34,58,84,,
+2014,HEALTH,Department of Health,58,77,77,71,81,52,78,73,32,40,69,,
+2014,HELSFT,Health and Safety Executive,50,72,74,62,74,39,69,64,23,29,54,,
+2014,HIGHAG,Highways Agency,54,68,72,62,73,44,68,64,34,34,73,,
+2014,HISTSC,Historic Scotland and the Royal Commission on the Ancient and Historic Monuments of Scotland,62,77,76,68,77,42,74,73,36,32,52,,
+2014,HMCPSI,HM CPS Inspectorate,56,68,85,76,81,47,70,76,18,43,86,,
+2014,HMRC,HM Revenue & Customs,43,64,78,64,81,46,69,66,20,28,53,,
+2014,HMTRES,HM Treasury,71,83,88,73,85,55,82,75,20,60,89,,
+2014,HOMEOF,Home Office,55,73,83,65,78,53,72,68,33,35,69,,
+2014,HYDROG,UK Hydrographic Office,58,72,83,63,80,49,69,68,22,36,75,,
+2014,IMMENF,Home Office: Immigration Enforcement,53,69,81,59,74,43,67,64,26,34,41,,
+2014,INSOLV,The Insolvency Service,52,73,86,71,77,46,75,76,30,35,76,,
+2014,INTDEV,Department for International Development,71,79,92,70,79,59,78,75,38,50,81,,
+2014,INTPRP,Intellectual Property Office,62,76,83,69,81,60,76,79,32,49,80,,
+2014,ISPCNS,HM Inspectorate of Constabulary,70,82,91,66,84,51,78,74,51,50,80,,
+2014,JSTARM,MoJ Arms Length Bodies,66,78,93,69,78,43,76,76,31,59,73,,
+2014,LEGAID,Legal Aid Agency,65,76,90,71,86,60,80,79,45,61,89,,
+2014,LNDREG,Land Registry,49,65,66,58,79,38,67,66,39,19,27,,
+2014,MEDPRD,Medicines and Healthcare Products Regulatory Agency,59,74,83,62,75,43,72,71,25,41,65,,
+2014,METOFF,Met Office,69,83,90,71,84,60,81,76,16,59,82,,
+2014,MINDEF,Ministry of Defence,57,73,78,62,76,51,73,68,30,30,51,,
+2014,MINJST,Ministry of Justice,58,77,84,70,81,52,79,73,32,44,82,,
+2014,MRTCST,Maritime and Coastguard Agency,59,74,79,64,75,46,69,68,35,36,74,,
+2014,NATARC,The National Archives,70,79,85,72,82,49,82,75,27,55,49,,
+2014,NATCRM,National Crime Agency,49,61,69,52,70,27,64,55,22,24,58,,
+2014,NATMSR,National Measurement Office,65,85,87,73,83,63,80,75,21,58,78,,
+2014,NATPRB,National Probation Service,52,68,75,59,72,34,67,60,27,21,29,,
+2014,NATSAV,National Savings and Investments,64,75,92,73,85,59,82,79,27,66,83,,
+2014,NOMSHQ,National Offender Management Service (HQ),57,77,85,67,81,49,76,70,40,44,71,,
+2014,NTRCSC,National Records of Scotland,50,71,59,58,73,38,69,68,27,22,66,,
+2014,OFGEM,Ofgem,63,75,83,69,83,58,81,75,31,51,94,,
+2014,OFPBGD,Office of the Public Guardian,63,70,89,66,78,51,77,79,27,48,79,,
+2014,OFRLRD,Office of Rail Regulation,61,87,88,73,86,57,79,79,28,52,83,,
+2014,OFSCCR,Office of the Scottish Charity Regulator,59,73,87,67,75,46,65,75,44,40,96,,
+2014,OFSTED,Ofsted,61,75,91,70,83,49,74,72,48,49,71,,
+2014,ONS,Office for National Statistics,60,74,82,68,79,52,79,78,25,37,61,,
+2014,ORDSRV,Ordnance Survey,68,81,75,69,87,52,80,78,31,47,80,,
+2014,PLNISP,Planning Inspectorate,60,81,88,72,77,54,76,74,33,43,69,,
+2014,PRISON,HM Prison Service,46,61,66,47,64,32,57,58,21,22,44,,
+2014,PSSOFF,HM Passport Office,59,70,86,65,78,53,74,78,24,41,57,,
+2014,PUBHEL,Public Health England,53,74,63,62,76,43,72,70,41,31,62,,
+2014,REGSCT,Registers of Scotland,58,70,86,63,73,48,77,80,46,39,25,,
+2014,RURPAY,Rural Payments Agency,44,64,80,62,75,36,65,65,26,37,63,,
+2014,RYLPRK,The Royal Parks,73,84,79,76,83,49,83,76,14,54,56,,
+2014,SCTCTS,Scottish Court Service,64,75,92,66,77,61,76,82,27,50,59,,
+2014,SCTGVT,Scottish Government,63,78,85,71,81,56,81,77,35,47,78,,
+2014,SCTHUS,Scottish Housing Regulator,65,79,92,77,86,57,81,84,55,56,88,,
+2014,SCTPEN,Scottish Public Pensions Agency,60,71,86,67,78,56,73,78,23,49,86,,
+2014,SCTPRS,Scottish Prison Service,58,68,80,52,70,51,65,72,18,38,47,,
+2014,SCTTRB,Scottish Tribunals Service,57,71,84,76,85,46,75,79,26,43,84,,
+2014,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office",63,78,86,70,77,46,78,78,35,58,89,,
+2014,SKLFND,Skills Funding Agency,59,79,82,72,85,51,82,72,51,45,68,,
+2014,SRSFRD,Serious Fraud Office,65,74,91,68,76,49,76,77,25,59,81,,
+2014,STAWSC,Student Awards Agency for Scotland,57,67,88,68,75,59,78,78,33,48,78,,
+2014,TRNSCT,Transport Scotland,64,80,89,72,83,48,82,81,36,59,69,,
+2014,TRNSPT,Department for Transport,57,79,81,69,82,54,77,72,32,46,80,,
+2014,TSOL,TSol,60,79,79,71,80,62,80,75,21,48,79,,
+2014,UKDMO,UK Debt Management Office,66,80,94,72,80,58,77,84,29,57,63,,
+2014,UKSTAT,UK Statistics Authority,73,85,93,75,93,59,90,74,46,70,91,,
+2014,UKTRDI,UK Trade and Investment,61,76,87,68,77,48,75,69,25,36,58,,
+2014,VALOFF,Valuation Office Agency,43,66,73,64,75,43,66,67,20,26,64,,
+2014,VEHCRT,Vehicle Certification Agency,64,78,79,71,81,44,79,75,39,44,100,,
+2014,VETMED,Veterinary Medicines Directorate,65,81,93,72,86,58,81,86,35,58,78,,
+2014,VISAIM,Home Office: UK Visas and Immigration,56,65,82,61,75,42,70,70,30,39,60,,
+2014,WLSGVT,Welsh Government,63,79,85,73,81,56,81,76,58,45,62,,
+2014,WLTPRK,Wilton Park,70,80,87,70,83,44,72,76,40,49,97,,
+2014,WRKPEN,Department for Work and Pensions,55,71,85,71,83,53,76,73,28,41,60,,
+2015,ACAS,Acas,66,71,92,66,77,50,74,79,33,46,66,,
+2015,ACTIBK,Accountant in Bankruptcy,61,75,88,73,78,60,79,78,37,58,83,,
+2015,ANPHEL,Animal and Plant Health Agency,49,69,71,61,77,42,69,67,28,25,64,,
+2015,ATTGEN,Attorney General's Office,74,82,89,78,91,67,80,76,38,66,97,,
+2015,BRDFCE,Home Office: Border Force,40,56,69,50,63,30,54,52,20,23,32,,
+2015,BUSINV,"Department for Business, Innovation & Skills",56,77,78,68,81,55,76,72,26,45,84,,
+2015,CABOFF,Cabinet Office,63,78,68,68,83,48,78,74,27,38,86,,
+2015,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",63,85,83,70,84,59,78,77,24,49,89,,
+2015,CLMDSP,"Department for Culture, Media and Sport",66,79,83,69,82,54,81,73,30,59,96,,
+2015,CMPHSE,Companies House,60,72,84,60,80,44,70,73,32,34,72,,
+2015,CMPMKT,Competition and Markets Authority,61,74,89,68,79,47,78,73,36,51,82,,
+2015,COMLGV,Department for Communities and Local Government,57,77,84,73,83,58,77,74,38,52,82,,
+2015,COPFSV,Crown Office and Procurator Fiscal Service,53,72,80,60,72,38,67,66,22,23,48,,
+2015,CRMINJ,Criminal Injuries Compensation Authority,54,72,85,66,80,52,72,79,14,52,52,,
+2015,CRNCOM,Crown Commercial Service,53,72,71,66,79,41,70,64,36,27,83,,
+2015,CRNPRS,Crown Prosecution Service,54,68,83,60,71,43,67,64,36,33,61,,
+2015,CRTCOM,Charity Commission,55,74,80,66,80,39,68,62,25,41,85,,
+2015,CRTTRB,HM Courts and Tribunals Service,51,71,79,66,82,48,73,76,19,38,66,,
+2015,DEFELC,Defence Electronics and Components Agency,47,62,63,43,70,20,53,62,14,29,46,,
+2015,DEFEQP,Defence Equipment & Support,49,74,73,64,74,58,73,64,26,31,67,,
+2015,DEFRA,"Department for Environment, Food and Rural Affairs",50,75,73,69,82,47,75,72,27,33,84,,
+2015,DRVHST,Driver and Vehicle Standards Agency,40,57,53,53,68,32,54,61,18,15,68,,
+2015,DRVLIC,Driver and Vehicle Licensing Agency,59,64,82,73,81,52,75,78,34,43,81,,
+2015,DSCSCT,Disclosure Scotland,61,56,90,66,71,46,76,79,48,46,81,,
+2015,DSTL,Dstl,54,75,68,56,73,54,71,65,19,33,73,,
+2015,EDUCAT,Department for Education,60,78,86,73,86,56,79,73,43,48,88,,
+2015,EDUSCT,Education Scotland,57,71,74,67,81,46,68,68,39,34,78,,
+2015,ENGCLM,Department of Energy and Climate Change,59,77,76,68,82,57,78,71,28,44,95,,
+2015,ESTYN,Estyn,73,84,95,75,88,61,81,87,52,76,75,,
+2015,EXPFIN,UK Export Finance,58,80,89,68,81,49,74,74,14,41,79,,
+2015,FCDSRV,FCO Services,57,73,68,63,76,46,73,68,23,36,73,,
+2015,FDSTDS,Food Standards Agency,60,73,82,65,75,56,71,74,30,45,92,,
+2015,FORCOM,Foreign and Commonwealth Office,68,79,81,71,81,56,78,77,26,56,79,,
+2015,GOVLEG,Government Legal Department,60,78,80,71,81,59,80,75,19,47,80,,
+2015,GVACTS,Government Actuary's Department,65,79,81,68,81,47,82,79,41,54,90,,
+2015,HEALTH,Department of Health,57,75,76,70,80,53,77,72,32,38,80,,
+2015,HELSFT,Health and Safety Executive,55,75,78,65,77,42,71,65,26,35,72,,
+2015,HMCPSI,HM CPS Inspectorate,67,72,72,70,87,56,80,83,42,63,100,,
+2015,HMRC,HM Revenue & Customs,45,65,79,65,83,50,70,66,21,30,65,,
+2015,HMTRES,HM Treasury,72,84,89,76,87,60,83,77,22,64,90,,
+2015,HOMEOF,Home Office,56,74,84,66,79,53,74,69,33,36,72,,
+2015,HYDROG,UK Hydrographic Office,56,72,79,65,83,47,69,70,21,29,65,,
+2015,IMMENF,Home Office: Immigration Enforcement,51,66,80,59,74,37,65,63,25,33,46,,
+2015,INSOLV,The Insolvency Service,51,73,83,71,79,45,74,75,25,36,85,,
+2015,INTAUD,Government Internal Audit Agency,55,78,83,68,76,44,76,68,31,46,42,,
+2015,INTDEV,Department for International Development,70,80,90,71,80,52,78,74,36,50,85,,
+2015,INTPRP,Intellectual Property Office,65,79,86,72,83,66,79,82,34,53,85,,
+2015,ISPCNS,HM Inspectorate of Constabulary,63,78,85,70,83,38,71,72,51,38,79,,
+2015,JSTARM,MoJ Arms Length Bodies,67,79,94,71,82,48,79,77,32,62,68,,
+2015,LEGAID,Legal Aid Agency,66,77,90,74,87,61,83,80,42,63,85,,
+2015,LNDREG,Land Registry,53,63,70,56,79,35,66,67,38,27,60,,
+2015,MEDPRD,Medicines and Healthcare Products Regulatory Agency,63,79,86,66,79,49,73,75,29,49,71,,
+2015,METOFF,Met Office,64,82,86,71,83,58,79,74,15,50,73,,
+2015,MINDEF,Ministry of Defence,58,74,78,63,77,52,74,69,31,30,55,,
+2015,MINJST,Ministry of Justice (HQ),59,79,83,70,83,53,79,74,31,44,74,,
+2015,MRTCST,Maritime and Coastguard Agency,59,73,79,61,75,47,68,63,33,33,79,,
+2015,NATARC,The National Archives,70,77,84,71,81,49,80,78,24,54,57,,
+2015,NATCRM,National Crime Agency,52,67,76,59,75,35,69,61,22,28,76,,
+2015,NATMSR,National Measurement and Regulation Office,57,74,78,65,67,54,73,66,20,42,63,,
+2015,NATPRB,National Probation Service,55,71,80,63,75,36,71,65,27,25,48,,
+2015,NATSAV,National Savings and Investments,65,75,91,75,80,63,78,78,30,63,81,,
+2015,NOMSHQ,National Offender Management Service (HQ),59,77,84,70,83,51,78,72,42,46,65,,
+2015,NTRCSC,National Records of Scotland,47,67,63,63,72,36,70,66,26,23,66,,
+2015,OFGEM,Ofgem,58,72,81,67,78,54,77,74,26,43,94,,
+2015,OFPBGD,Office of the Public Guardian,61,67,89,64,77,55,72,74,26,44,77,,
+2015,OFRLRD,Office of Rail and Road,63,86,88,73,87,58,83,77,29,53,88,,
+2015,OFSCCR,Office of the Scottish Charity Regulator,57,76,88,62,78,47,66,71,46,38,89,,
+2015,OFSTED,Ofsted,63,77,93,75,87,49,77,73,52,52,84,,
+2015,PLNISP,Planning Inspectorate,56,75,84,69,73,50,71,69,34,32,76,,
+2015,PRISON,HM Prison Service,50,64,71,53,68,38,62,61,23,26,37,,
+2015,PSSOFF,HM Passport Office,59,68,85,66,81,51,74,78,32,43,51,,
+2015,PUBHEL,Public Health England,52,74,67,64,77,45,74,70,39,30,63,,
+2015,REGSCT,Registers of Scotland,52,66,79,60,75,38,70,69,37,28,55,,
+2015,REVSCT,Revenue Scotland,60,80,86,70,85,54,74,72,44,49,94,,
+2015,RURPAY,Rural Payments Agency,43,61,80,62,75,33,63,61,26,32,72,,
+2015,RYLPRK,The Royal Parks,75,81,80,75,81,49,79,71,10,50,53,,
+2015,SCTCTR,Scottish Courts and Tribunals Service,62,74,88,66,76,60,77,81,26,46,74,,
+2015,SCTGVT,Scottish Government,62,78,83,71,81,54,80,74,37,43,74,,
+2015,SCTHUS,Scottish Housing Regulator,67,86,93,82,90,69,89,87,62,75,92,,
+2015,SCTPEN,Scottish Public Pensions Agency,54,69,82,64,78,43,69,72,22,31,85,,
+2015,SCTPRS,Scottish Prison Service,57,67,77,52,70,52,64,72,17,34,44,,
+2015,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office combined",60,76,83,71,78,49,75,74,35,52,79,,
+2015,SKLFND,Skills Funding Agency,58,76,81,75,85,52,80,76,55,37,84,,
+2015,SRSFRD,Serious Fraud Office,66,77,91,69,77,53,76,77,22,57,80,,
+2015,STAWSC,Student Awards Agency for Scotland,50,58,83,60,71,51,69,68,34,37,69,,
+2015,TRNSCT,Transport Scotland,62,78,86,71,81,49,80,79,31,55,70,,
+2015,TRNSPT,Department for Transport,61,80,83,69,84,58,79,73,35,52,83,,
+2015,UKDMO,UK Debt Management Office,65,74,90,69,82,57,74,78,28,55,54,,
+2015,UKTRDI,UK Trade and Investment,57,73,74,68,78,47,74,70,22,27,65,,
+2015,VALOFF,Valuation Office Agency,48,70,79,67,77,48,71,66,24,33,62,,
+2015,VEHCRT,Vehicle Certification Agency,62,77,75,65,75,47,74,72,37,41,90,,
+2015,VETMED,Veterinary Medicines Directorate,63,79,93,71,86,58,81,85,32,55,85,,
+2015,VISAIM,Home Office: UK Visas and Immigration,53,64,81,60,75,38,68,69,28,38,61,,
+2015,WLTPRK,Wilton Park,72,79,89,74,84,45,77,80,39,56,93,,
+2015,WRKPEN,Department for Work and Pensions,56,72,86,73,85,59,77,74,29,44,73,,
+2016,ACAS,Acas,61,70,84,67,74,45,69,73,28,36,68,,
+2016,ACTIBK,Accountant in Bankruptcy,59,70,85,73,86,57,76,79,38,53,85,,
+2016,ANPHEL,Animal and Plant Health Agency,50,69,71,60,77,41,68,66,29,26,61,,
+2016,ATTGEN,Attorney General's Office,74,86,98,78,95,65,82,76,43,72,95,,
+2016,BRDFCE,Home Office: Border Force,41,57,71,53,63,33,55,52,21,22,35,,
+2016,BUSENG,"Department for Business, Energy & Industrial Strategy",54,77,52,69,81,56,79,72,26,41,86,,
+2016,CABOFF,Cabinet Office,65,79,71,69,85,50,80,73,29,43,87,,
+2016,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",63,80,79,65,80,52,73,74,22,51,92,,
+2016,CLMDSP,"Department for Culture, Media and Sport",69,81,88,73,86,52,83,75,30,62,98,,
+2016,CMPHSE,Companies House,63,73,87,66,80,48,76,77,34,44,72,,
+2016,CMPMKT,Competition and Markets Authority,59,74,87,69,78,48,75,74,30,46,85,,
+2016,COMLGV,Department for Communities and Local Government,59,79,86,75,84,61,79,75,37,55,82,,
+2016,COPFSV,Crown Office and Procurator Fiscal Service,58,74,84,64,74,42,71,73,23,33,49,,
+2016,CRMINJ,Criminal Injuries Compensation Authority,65,79,85,73,81,65,78,73,17,61,67,,
+2016,CRNCOM,Crown Commercial Service,58,76,79,71,84,48,76,70,35,44,92,,
+2016,CRNPRS,Crown Prosecution Service,59,71,86,64,73,46,72,68,35,43,64,,
+2016,CRTCOM,Charity Commission,53,73,80,65,80,33,67,61,19,38,81,,
+2016,CRTTRB,HM Courts and Tribunals Service,51,71,78,66,82,46,72,74,17,38,63,,
+2016,CSRVHR,Civil Service HR,58,79,67,72,86,52,80,73,41,47,83,,
+2016,DEFELC,Defence Electronics and Components Agency,48,65,63,49,72,21,56,63,15,29,83,,
+2016,DEFEQP,Defence Equipment & Support,53,75,76,65,76,59,74,65,28,36,73,,
+2016,DEFRA,"Department for Environment, Food and Rural Affairs",56,77,79,70,82,48,78,71,26,42,89,,
+2016,DRVHST,Driver and Vehicle Standards Agency,43,58,59,52,64,34,58,60,17,17,54,,
+2016,DRVLIC,Driver and Vehicle Licensing Agency,63,69,85,77,84,58,79,83,41,51,79,,
+2016,DSCSCT,Disclosure Scotland,61,58,92,70,69,49,78,83,49,50,86,,
+2016,DSTL,Dstl,55,77,67,60,75,56,74,66,22,33,82,,
+2016,EDUCAT,Department for Education,62,78,82,72,84,56,80,72,45,48,93,,
+2016,EDUSCT,Education Scotland,47,65,64,58,74,35,61,60,36,24,79,,
+2016,ESTYN,Estyn,76,89,97,77,92,63,83,89,50,80,73,,
+2016,EXITEU,Department for Exiting the European Union,64,74,79,67,88,40,81,59,28,60,85,,
+2016,EXPFIN,UK Export Finance,62,77,90,66,81,53,75,71,20,43,84,,
+2016,FCDSRV,FCO Services,57,74,67,62,79,45,74,67,21,36,73,,
+2016,FDSTDS,Food Standards Agency,58,70,79,63,77,53,69,73,28,42,89,,
+2016,FDSTSC,Food Standards Scotland,63,75,91,69,83,49,79,80,45,51,82,,
+2016,FORCOM,Foreign and Commonwealth Office,71,80,83,72,82,60,79,78,28,59,84,,
+2016,GOVLEG,Government Legal Department,62,79,82,71,82,61,79,77,19,49,77,,
+2016,GVACTS,Government Actuary's Department,65,80,81,70,87,51,83,81,39,54,86,,
+2016,HEALTH,Department of Health,45,69,61,65,77,43,66,67,29,27,67,,
+2016,HELSFT,Health and Safety Executive,52,72,77,64,77,40,68,64,27,29,78,,
+2016,HMCPSI,HM CPS Inspectorate,47,65,67,52,67,46,52,66,55,36,85,,
+2016,HMRC,HM Revenue & Customs,47,65,80,67,83,53,71,68,24,34,69,,
+2016,HMTRES,HM Treasury,74,83,89,73,85,63,81,77,24,65,93,,
+2016,HOMEOF,Home Office,58,76,83,66,79,50,75,69,35,38,62,,
+2016,HYDROG,UK Hydrographic Office,58,71,75,64,83,45,70,68,27,30,72,,
+2016,IMMENF,Home Office: Immigration Enforcement,52,66,82,57,73,39,65,63,25,33,50,,
+2016,INSOLV,The Insolvency Service,59,79,89,77,83,52,81,78,37,49,89,,
+2016,INTAUD,Government Internal Audit Agency,48,72,75,65,68,37,67,68,29,35,80,,
+2016,INTDEV,Department for International Development,71,80,86,71,81,60,78,74,37,50,88,,
+2016,INTPRP,Intellectual Property Office,63,77,85,70,79,65,77,81,34,49,93,,
+2016,INTTRD,Department for International Trade,56,73,76,67,78,45,74,65,21,31,83,,
+2016,ISPCNS,HM Inspectorate of Constabulary,62,74,90,62,80,43,70,63,48,38,68,,
+2016,JSTARM,MoJ Arms Length Bodies,63,75,90,69,79,46,77,73,32,54,72,,
+2016,LEGAID,Legal Aid Agency,68,79,92,76,89,62,85,81,44,65,83,,
+2016,LNDREG,Land Registry,56,66,76,62,79,40,72,73,39,33,74,,
+2016,MEDPRD,Medicines and Healthcare Products Regulatory Agency,64,78,88,69,81,51,76,76,31,54,75,,
+2016,METOFF,Met Office,63,79,84,70,82,55,76,72,12,47,76,,
+2016,MINDEF,Ministry of Defence,58,74,78,63,77,50,73,69,30,30,59,,
+2016,MINJST,Ministry of Justice (HQ),61,78,83,70,83,51,80,73,32,44,79,,
+2016,MRTCST,Maritime and Coastguard Agency,64,77,83,66,80,53,74,69,37,39,78,,
+2016,NATARC,The National Archives,68,79,82,69,78,46,81,74,26,52,54,,
+2016,NATCRM,National Crime Agency,56,69,79,62,77,38,71,65,19,30,75,,
+2016,NATPRB,National Probation Service,55,70,82,64,75,38,71,65,24,26,50,,
+2016,NATSAV,National Savings and Investments,69,82,93,75,82,66,83,80,34,65,89,,
+2016,NOMSHQ,National Offender Management Service (HQ),58,78,84,70,84,49,78,73,46,41,49,,
+2016,NTRCSC,National Records of Scotland,53,73,69,66,75,40,72,69,28,28,63,,
+2016,OFGEM,Ofgem,61,74,81,70,85,54,80,74,31,45,88,,
+2016,OFPBGD,Office of the Public Guardian,59,67,86,68,80,50,72,76,20,42,74,,
+2016,OFQUAL,Ofqual,60,75,93,72,81,57,76,81,56,47,89,,
+2016,OFRLRD,Office of Rail and Road,61,83,86,73,84,57,80,78,28,54,78,,
+2016,OFSCCR,Office of the Scottish Charity Regulator,58,75,82,56,76,42,67,71,52,37,87,,
+2016,OFSTED,Ofsted,66,77,93,76,86,53,80,77,51,58,84,,
+2016,ONS,Office for National Statistics,59,74,83,68,79,52,78,76,34,38,71,,
+2016,PLNISP,Planning Inspectorate,57,77,84,70,72,53,75,70,32,40,77,,
+2016,PRISON,HM Prison Service,52,67,71,54,69,39,63,63,23,27,29,,
+2016,PSSOFF,HM Passport Office,56,66,84,64,81,45,69,76,26,40,58,,
+2016,PUBHEL,Public Health England,56,76,73,68,79,48,77,74,40,38,70,,
+2016,REGSCT,Registers of Scotland,61,72,82,65,81,51,78,78,53,44,23,,
+2016,REVSCT,Revenue Scotland,55,73,88,60,80,50,66,65,56,49,100,,
+2016,RURPAY,Rural Payments Agency,42,61,79,66,76,32,66,63,23,30,62,,
+2016,RYLPRK,The Royal Parks,71,77,88,67,78,49,70,68,14,47,44,,
+2016,SCTCTR,Scottish Courts and Tribunals Service,64,76,90,69,78,61,76,82,27,50,73,,
+2016,SCTGVT,Scottish Government,62,77,82,71,81,55,80,75,40,43,73,,
+2016,SCTPEN,Scottish Public Pensions Agency,54,66,80,65,74,47,68,68,34,29,84,,
+2016,SCTPRS,Scottish Prison Service,54,66,77,51,67,46,60,69,15,27,40,,
+2016,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office combined",65,77,89,75,85,51,78,75,34,60,84,,
+2016,SKLFND,Skills Funding Agency,56,78,86,73,85,53,79,74,39,40,89,,
+2016,SRSFRD,Serious Fraud Office,67,75,91,70,79,53,78,78,28,54,86,,
+2016,STAWSC,Student Awards Agency for Scotland,53,60,86,66,76,52,71,75,31,39,86,,
+2016,TRNSCT,Transport Scotland,62,80,84,72,82,46,82,80,35,57,77,,
+2016,TRNSPT,Department for Transport,63,80,84,70,82,60,80,75,35,55,85,,
+2016,UKDMO,UK Debt Management Office,64,77,89,62,76,56,74,78,36,57,65,,
+2016,UKSTAT,UK Statistics Authority,74,88,92,75,94,66,90,84,56,81,92,,
+2016,VALOFF,Valuation Office Agency,50,70,80,70,78,51,73,68,25,36,62,,
+2016,VEHCRT,Vehicle Certification Agency,62,74,76,62,73,44,74,68,32,41,84,,
+2016,VETMED,Veterinary Medicines Directorate,67,82,94,70,88,62,81,84,34,57,92,,
+2016,VISAIM,Home Office: UK Visas and Immigration,55,65,82,61,74,41,69,71,29,40,64,,
+2016,WLTPRK,Wilton Park,74,76,89,74,80,42,81,79,35,61,88,,
+2016,WRKPEN,Department for Work and Pensions,61,74,87,75,86,62,79,75,40,48,68,,
+2017,ACAS,Acas,61,73,81,65,77,46,72,70,24,37,68,,
+2017,ACTIBK,Accountant in Bankruptcy,56,67,83,65,72,55,74,76,35,47,86,,
+2017,ANPHEL,Animal and Plant Health Agency,51,70,73,64,75,45,71,64,24,31,65,,
+2017,ATTGEN,Attorney General's Office,84,91,98,85,96,76,88,84,35,78,100,,
+2017,BRDFCE,Home Office: Border Force,47,61,75,57,67,37,61,53,20,28,40,,
+2017,BUSENG,"Department for Business, Energy & Industrial Strategy",56,79,75,70,82,59,80,71,25,51,90,,
+2017,CABOFF,Cabinet Office,65,79,73,70,85,55,79,72,28,44,89,,
+2017,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",65,81,79,67,81,57,78,72,24,47,95,,
+2017,CMPHSE,Companies House,66,74,86,70,83,56,79,79,36,45,86,,
+2017,CMPMKT,Competition and Markets Authority,59,74,87,66,77,45,72,72,22,46,82,,
+2017,COMLGV,Department for Communities and Local Government,64,81,85,75,87,63,82,72,37,59,90,,
+2017,COPFSV,Crown Office and Procurator Fiscal Service,55,71,80,62,73,39,67,69,20,30,52,,
+2017,CRMINJ,Criminal Injuries Compensation Authority,65,74,88,69,84,61,79,78,18,59,78,,
+2017,CRNCOM,Crown Commercial Service,63,79,88,71,85,55,79,72,37,50,95,,
+2017,CRNPRS,Crown Prosecution Service,61,75,87,69,75,53,75,70,33,46,68,,
+2017,CRTCOM,Charity Commission,54,80,84,71,89,38,69,61,17,39,90,,
+2017,CRTTRB,HM Courts and Tribunals Service,53,71,78,67,81,46,74,72,16,43,63,,
+2017,CSRVHR,Civil Service HR,59,77,71,69,82,53,77,70,37,49,83,,
+2017,DEFELC,Defence Electronics and Components Agency,34,53,46,38,57,19,42,47,10,18,93,,
+2017,DEFEQP,Defence Equipment & Support,51,74,71,64,75,52,73,61,30,37,85,,
+2017,DEFRA,"Department for Environment, Food and Rural Affairs",61,79,81,71,84,57,82,69,30,48,85,,
+2017,DGCLMD,"Department for Digital, Culture, Media & Sport",69,82,80,72,83,57,84,73,30,59,98,,
+2017,DRVHST,Driver and Vehicle Standards Agency,49,63,66,58,68,39,63,62,17,27,66,,
+2017,DRVLIC,Driver and Vehicle Licensing Agency,62,71,83,78,84,59,79,81,36,51,81,,
+2017,DSCSCT,Disclosure Scotland,62,65,91,72,73,58,76,79,38,52,94,,
+2017,DSTL,Dstl,56,77,67,62,76,54,75,66,23,33,80,,
+2017,EDUCAT,Department for Education,63,78,81,74,84,56,81,72,44,48,88,,
+2017,EDUSCT,Education Scotland,45,68,60,61,73,28,61,57,35,20,73,,
+2017,ESTYN,Estyn,78,85,96,84,93,69,91,89,55,82,80,,
+2017,EXITEU,Department for Exiting the European Union,63,73,81,69,87,54,79,61,27,58,94,,
+2017,EXPFIN,UK Export Finance,66,79,90,73,84,54,76,74,21,53,93,,
+2017,FCDSRV,FCO Services,58,76,74,67,80,52,77,67,23,40,75,,
+2017,FDSTDS,Food Standards Agency,60,75,81,70,76,55,74,72,25,49,87,,
+2017,FDSTSC,Food Standards Scotland,65,78,91,73,80,61,83,82,42,56,91,,
+2017,FORCOM,Foreign and Commonwealth Office,70,80,84,73,83,60,79,77,30,58,86,,
+2017,GOVLEG,Government Legal Department,62,79,78,71,81,66,82,74,17,50,78,,
+2017,GVACTS,Government Actuary's Department,55,69,63,62,79,38,70,70,32,31,88,,
+2017,HEALTH,Department of Health,62,80,82,74,86,56,82,72,36,49,78,,
+2017,HELSFT,Health and Safety Executive,51,72,74,66,77,39,66,61,21,27,76,,
+2017,HMCPSI,HM CPS Inspectorate,53,71,72,70,74,39,61,75,45,53,92,,
+2017,HMRC,HM Revenue & Customs,50,68,82,70,84,55,74,68,22,39,67,,
+2017,HMTRES,HM Treasury,74,82,87,73,84,63,81,75,28,62,94,,
+2017,HOMEOF,Home Office,61,78,82,69,82,55,78,69,34,43,64,,
+2017,HYDROG,UK Hydrographic Office,61,73,75,65,84,45,71,70,30,35,73,,
+2017,IMMENF,Home Office: Immigration Enforcement,55,70,85,63,75,45,69,65,23,41,56,,
+2017,INSOLV,The Insolvency Service,61,79,88,77,85,55,82,77,34,51,89,,
+2017,INTAUD,Government Internal Audit Agency,49,72,72,65,72,44,69,67,22,42,78,,
+2017,INTDEV,Department for International Development,71,80,87,72,80,63,78,72,37,49,85,,
+2017,INTPRP,Intellectual Property Office,66,79,87,74,83,69,80,81,34,52,85,,
+2017,INTTRD,Department for International Trade,63,77,84,70,81,51,79,66,27,48,87,,
+2017,ISCFRS,HM Inspectorate of Constabulary and Fire & Rescue Services,67,81,89,72,81,45,73,72,49,45,72,,
+2017,JSTARM,MoJ Arms Length Bodies,63,77,87,70,79,49,79,72,29,57,71,,
+2017,LEGAID,Legal Aid Agency,71,82,91,79,89,64,87,83,40,69,88,,
+2017,LNDREG,Land Registry,60,67,79,65,81,47,75,74,33,41,72,,
+2017,MEDPRD,Medicines and Healthcare Products Regulatory Agency,64,79,84,71,80,52,78,73,30,50,75,,
+2017,METOFF,Met Office,61,79,82,68,82,54,74,69,19,40,74,,
+2017,MINDEF,Ministry of Defence,58,74,76,64,77,50,73,67,28,31,60,,
+2017,MINJST,Ministry of Justice (HQ),63,79,82,71,84,53,81,72,35,48,87,,
+2017,MRTCST,Maritime and Coastguard Agency,65,78,81,66,78,53,73,66,39,43,80,,
+2017,NATARC,The National Archives,66,76,80,72,80,45,78,73,21,48,61,,
+2017,NATCRM,National Crime Agency,53,67,75,61,75,33,69,60,14,26,65,,
+2017,NATPRB,National Probation Service,56,71,81,65,76,41,71,61,19,30,70,,
+2017,NATSAV,National Savings and Investments,67,79,90,74,83,65,76,74,34,57,91,,
+2017,NTRCSC,National Records of Scotland,56,76,73,69,80,49,76,72,26,33,63,,
+2017,OFGEM,Ofgem,59,74,80,69,82,51,77,71,30,42,88,,
+2017,OFPBGD,Office of the Public Guardian,58,65,85,68,79,47,71,74,16,43,79,,
+2017,OFQUAL,Ofqual,67,76,87,76,88,66,78,80,57,64,85,,
+2017,OFRLRD,Office of Rail and Road,57,79,81,67,81,52,73,74,23,45,80,,
+2017,OFSCCR,Office of the Scottish Charity Regulator,63,78,90,74,75,49,73,76,51,51,79,,
+2017,OFSTED,Ofsted,68,78,93,76,84,56,81,77,51,63,86,,
+2017,ONS,Office for National Statistics,61,73,80,68,79,53,78,73,29,42,79,,
+2017,PLNISP,Planning Inspectorate,59,81,85,71,80,51,77,70,29,50,60,,
+2017,PRISON,HM Prison Service,54,69,72,57,70,42,66,61,19,31,26,,
+2017,PRPBHQ,HM Prison and Probation Service (HQ),62,82,85,73,86,57,80,74,40,46,45,,
+2017,PSSOFF,HM Passport Office,57,69,83,67,83,53,71,73,24,43,59,,
+2017,PUBHEL,Public Health England,59,78,76,69,80,52,79,73,38,42,73,,
+2017,REGSCT,Registers of Scotland,51,61,69,53,75,33,67,65,33,26,52,,
+2017,REVSCT,Revenue Scotland,62,72,86,71,82,53,79,72,47,62,95,,
+2017,RURPAY,Rural Payments Agency,44,62,79,65,76,35,67,63,21,36,68,,
+2017,SCTCTR,Scottish Courts and Tribunals Service,63,74,88,67,75,60,75,78,23,43,72,,
+2017,SCTGVT,Scottish Government,63,79,82,73,82,57,81,75,37,46,78,,
+2017,SCTHUS,Scottish Housing Regulator,68,83,98,86,90,57,88,87,58,67,94,,
+2017,SCTPEN,Scottish Public Pensions Agency,55,68,77,66,76,41,66,67,26,34,86,,
+2017,SCTPRS,Scottish Prison Service,55,67,76,53,67,47,62,68,17,30,35,,
+2017,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office combined",70,82,93,77,87,59,84,77,34,68,86,,
+2017,SRSFRD,Serious Fraud Office,67,76,90,69,79,56,78,79,23,51,80,,
+2017,STAWSC,Student Awards Agency for Scotland,59,66,87,72,78,59,77,81,35,48,73,,
+2017,TRNSCT,Transport Scotland,62,81,83,71,83,50,80,75,33,54,77,,
+2017,TRNSPT,Department for Transport,65,81,82,71,83,64,82,75,33,59,89,,
+2017,UKDMO,UK Debt Management Office,62,67,86,62,80,48,69,75,33,50,77,,
+2017,UKSTAT,UK Statistics Authority,71,80,88,73,84,64,81,80,43,78,100,,
+2017,VALOFF,Valuation Office Agency,45,68,72,69,78,45,68,64,21,28,57,,
+2017,VEHCRT,Vehicle Certification Agency,61,75,70,60,76,44,75,68,35,44,83,,
+2017,VETMED,Veterinary Medicines Directorate,66,82,95,71,91,62,84,83,25,54,80,,
+2017,VISAIM,Home Office: UK Visas and Immigration,58,68,81,63,77,45,72,69,28,45,72,,
+2017,WLSGVT,Welsh Government,62,77,83,72,81,51,80,73,52,41,73,,
+2017,WLTPRK,Wilton Park,77,84,86,73,84,55,74,77,39,51,100,,
+2017,WRKPEN,Department for Work and Pensions,60,75,86,75,86,60,80,74,38,48,69,,
+2018,ACAS,Acas,62,73,83,72,78,48,77,74,28,40,63,,
+2018,ACTIBK,Accountant in Bankruptcy,62,72,86,73,74,56,82,82,46,54,82,,
+2018,ANPHEL,Animal and Plant Health Agency,53,70,75,65,74,46,70,65,25,33,62,,
+2018,ATTGEN,Attorney General's Office,86,91,97,90,96,72,91,81,21,78,94,,
+2018,BRDFCE,Home Office: Border Force,49,64,77,60,69,40,64,57,21,31,40,,
+2018,BUSENG,"Department for Business, Energy & Industrial Strategy",62,80,80,73,84,64,83,74,37,57,95,,
+2018,CABOFF,Cabinet Office,67,78,77,70,84,54,80,73,31,48,90,,
+2018,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",66,81,75,66,80,60,77,72,25,45,100,,
+2018,CMPHSE,Companies House,69,78,84,72,85,59,81,80,37,52,92,,
+2018,CMPMKT,Competition and Markets Authority,63,78,91,70,79,56,75,74,27,55,74,,
+2018,COPFSV,Crown Office and Procurator Fiscal Service,61,74,85,65,73,46,72,73,30,38,64,,
+2018,CRMINJ,Criminal Injuries Compensation Authority,64,75,90,73,80,58,78,79,12,56,74,,
+2018,CRNCOM,Crown Commercial Service,66,82,90,78,86,64,82,78,37,56,95,,
+2018,CRNPRS,Crown Prosecution Service,61,73,84,68,74,56,73,67,30,43,63,,
+2018,CRTCOM,Charity Commission,65,80,87,71,87,52,80,67,27,55,91,,
+2018,CRTTRB,HM Courts and Tribunals Service,49,68,72,64,77,42,70,68,14,35,61,,
+2018,CSRVHR,Civil Service HR,63,79,76,72,86,57,79,72,38,57,85,,
+2018,DEFELC,Defence Electronics and Components Agency,47,62,57,44,66,28,52,59,16,31,66,,
+2018,DEFEQP,Defence Equipment & Support,44,72,64,62,74,45,69,60,21,32,78,,
+2018,DEFRA,"Department for Environment, Food and Rural Affairs",61,77,78,70,83,55,80,67,34,45,72,,
+2018,DGCLMD,"Department for Digital, Culture, Media and Sport",70,79,85,72,84,59,83,72,33,57,91,,
+2018,DRVHST,Driver and Vehicle Standards Agency,52,63,69,63,70,42,65,64,17,30,79,,
+2018,DRVLIC,Driver and Vehicle Licensing Agency,61,69,81,78,83,56,79,77,33,46,76,,
+2018,DSCSCT,Disclosure Scotland,58,66,89,67,74,52,69,72,39,42,88,,
+2018,DSTL,Dstl,60,80,75,61,76,56,76,65,24,42,79,,
+2018,EDUCAT,Department for Education,65,79,83,75,85,60,83,74,47,53,91,,
+2018,EDUSCT,Education Scotland,48,71,63,59,76,35,63,61,44,28,71,,
+2018,ESTYN,Estyn,77,86,97,83,90,62,85,89,62,77,80,,
+2018,EXITEU,Department for Exiting the European Union,68,77,85,73,90,68,83,70,34,64,92,,
+2018,EXPFIN,UK Export Finance,63,78,91,73,83,54,75,75,23,51,96,,
+2018,FCDSRV,FCO Services,60,76,74,67,79,51,76,69,20,43,79,,
+2018,FDSTDS,Food Standards Agency,64,78,85,73,80,62,78,75,29,53,85,,
+2018,FDSTSC,Food Standards Scotland,62,76,88,69,81,57,80,79,37,50,80,,
+2018,FORCOM,Foreign and Commonwealth Office,72,80,84,73,82,61,79,77,29,60,87,,
+2018,GOVEQU,Government Equalities Office,66,74,70,71,80,47,75,67,45,50,88,,
+2018,GOVLEG,Government Legal Department,63,80,79,72,81,64,82,73,15,50,77,,
+2018,GVACTS,Government Actuary's Department,61,76,76,66,79,48,73,72,34,42,89,,
+2018,GVPRPT,Government Property Agency,57,75,76,71,82,53,71,68,29,48,96,,
+2018,HEALTH,Department of Health and Social Care,63,77,85,73,85,60,80,73,33,50,77,,
+2018,HELSFT,Health and Safety Executive,54,75,79,68,79,43,71,64,23,33,75,,
+2018,HMCPSI,HM CPS Inspectorate,69,71,83,79,81,52,74,82,50,67,72,,
+2018,HMRC,HM Revenue & Customs,49,67,80,69,82,54,73,68,22,38,64,,
+2018,HMTRES,HM Treasury,75,81,87,73,84,61,82,75,29,63,98,,
+2018,HOMEOF,Home Office,60,79,82,70,81,58,78,69,34,44,74,,
+2018,HSCMLG,"Ministry of Housing, Communities and Local Government (excluding agencies)",66,82,87,76,87,64,84,74,40,61,94,,
+2018,HYDROG,UK Hydrographic Office,61,74,73,65,85,48,73,72,26,39,70,,
+2018,IMMENF,Home Office: Immigration Enforcement,54,69,81,65,75,47,70,67,23,37,65,,
+2018,INSOLV,The Insolvency Service,62,79,89,79,85,57,84,78,35,50,83,,
+2018,INTAUD,Government Internal Audit Agency,50,74,75,66,72,44,70,65,27,39,90,,
+2018,INTDEV,Department for International Development,72,80,87,73,81,61,78,71,39,51,85,,
+2018,INTPRP,Intellectual Property Office,68,80,86,73,84,72,82,81,38,56,80,,
+2018,INTTRD,Department for International Trade,64,79,86,71,82,55,79,69,24,50,89,,
+2018,ISCFRS,HM Inspectorate of Constabulary and Fire & Rescue Services,68,81,89,70,83,50,79,73,49,42,75,,
+2018,JSTARM,MoJ Arms Length and Other Bodies,62,74,82,68,76,44,75,70,25,52,74,,
+2018,LEGAID,Legal Aid Agency,71,81,90,81,89,66,88,84,32,64,88,,
+2018,LNDREG,HM Land Registry,61,66,81,65,80,49,77,75,37,45,73,,
+2018,MEDPRD,Medicines and Healthcare Products Regulatory Agency,62,77,81,69,78,48,76,73,28,45,71,,
+2018,METOFF,Met Office,61,77,77,69,83,53,75,69,32,36,74,,
+2018,MINDEF,Ministry of Defence,61,76,76,66,78,52,76,69,30,35,62,,
+2018,MINJST,Ministry of Justice (HQ),60,76,79,71,82,54,79,72,31,43,87,,
+2018,MRTCST,Maritime and Coastguard Agency,65,76,83,67,79,54,73,67,37,46,86,,
+2018,NATARC,The National Archives,67,79,83,73,83,49,80,74,22,51,73,,
+2018,NATCRM,National Crime Agency,50,66,69,60,75,32,67,58,23,23,61,,
+2018,NATPRB,National Probation Service,58,74,83,68,77,47,73,66,17,37,73,,
+2018,NATSAV,National Savings and Investments,67,80,84,72,84,65,77,77,34,55,90,,
+2018,NTRCSC,National Records of Scotland,52,70,67,62,76,49,70,69,37,29,60,,
+2018,OFGEM,Ofgem,61,76,81,69,83,51,79,70,27,45,77,,
+2018,OFPBGD,Office of the Public Guardian,58,65,82,68,77,49,69,71,18,43,76,,
+2018,OFQUAL,Ofqual,69,81,93,78,90,61,81,82,60,68,91,,
+2018,OFRLRD,Office of Rail and Road,60,83,84,72,84,62,77,75,26,51,76,,
+2018,OFSCCR,Office of the Scottish Charity Regulator,57,75,85,70,73,38,68,76,47,42,89,,
+2018,OFSTED,Ofsted,68,78,90,75,85,58,82,77,49,63,86,,
+2018,ONS,Office for National Statistics,62,72,80,69,81,55,79,72,30,43,82,,
+2018,PLNISP,Planning Inspectorate,61,81,87,74,78,55,79,71,27,49,75,,
+2018,PRISON,HM Prison Service,57,71,73,58,72,48,68,65,26,36,27,,
+2018,PRPBHQ,HM Prison and Probation Service (HQ),65,83,88,75,86,61,82,76,46,49,60,,
+2018,PSSOFF,HM Passport Office,58,70,84,70,84,57,72,74,23,45,68,,
+2018,PUBHEL,Public Health England,61,79,78,70,81,54,80,74,35,44,78,,
+2018,REGSCT,Registers of Scotland,59,69,77,63,80,38,78,71,53,36,63,,
+2018,REVSCT,Revenue Scotland,67,78,94,79,89,54,87,75,60,66,93,,
+2018,RURPAY,Rural Payments Agency,48,62,71,65,77,35,70,67,22,36,65,,
+2018,SCTCTR,Scottish Courts and Tribunals Service,65,76,89,71,78,59,78,80,35,46,75,,
+2018,SCTGVT,Scottish Government,65,79,81,72,82,58,82,74,47,47,78,,
+2018,SCTHUS,Scottish Housing Regulator,71,85,92,84,85,64,86,82,66,72,83,,
+2018,SCTPEN,Scottish Public Pensions Agency,54,65,75,64,74,43,66,66,33,33,82,,
+2018,SCTPRS,Scottish Prison Service,52,66,73,52,66,45,58,65,17,27,29,,
+2018,SCWLNI,"Scotland Office, Office of the Advocate General, Wales Office and Northern Ireland Office combined",67,82,90,76,85,52,82,75,38,64,85,,
+2018,SRSFRD,Serious Fraud Office,63,71,84,67,76,53,76,77,22,45,77,,
+2018,STAWSC,Student Awards Agency for Scotland,54,63,84,63,74,53,70,76,36,36,72,,
+2018,SUBDEL,Submarine Delivery Agency,49,73,67,60,74,37,69,57,20,34,83,,
+2018,TRNSCT,Transport Scotland,63,80,84,71,79,49,80,73,39,53,80,,
+2018,TRNSPT,Department for Transport,64,80,83,72,82,64,81,74,31,56,94,,
+2018,UKDMO,UK Debt Management Office,70,75,93,74,86,48,86,80,23,62,64,,
+2018,UKSTAT,UK Statistics Authority,76,87,95,81,87,67,89,83,37,79,100,,
+2018,VALOFF,Valuation Office Agency,44,63,66,66,74,46,68,62,23,25,62,,
+2018,VEHCRT,Vehicle Certification Agency,64,77,77,64,74,49,76,67,37,49,85,,
+2018,VETMED,Veterinary Medicines Directorate,64,77,93,72,86,59,73,82,25,54,76,,
+2018,VISAIM,Home Office: UK Visas and Immigration,59,69,80,64,78,50,75,71,29,47,62,,
+2018,WLSGVT,Welsh Government,64,79,83,73,82,52,81,75,56,44,73,,
+2018,WLSREV,Welsh Revenue Authority,85,92,95,84,96,61,92,87,82,85,87,,
+2018,WLTPRK,Wilton Park,75,82,80,80,92,51,81,80,33,51,95,,
+2018,WRKPEN,Department for Work and Pensions,59,73,85,74,85,61,79,74,37,46,68,,
+2019,ACAS,Acas,63,73,85,71,81,49,77,70,23,43,71,9,16
+2019,ACTIBK,Accountant in Bankruptcy,63,71,79,74,82,54,79,78,46,57,78,8,13
+2019,ANPHEL,Animal and Plant Health Agency,55,70,76,65,76,45,72,66,24,33,58,10,15
+2019,ATTGEN,Attorney General's Office,76,77,96,78,88,65,78,81,24,68,100,13,44
+2019,BRDFCE,Home Office: Border Force,55,66,80,63,70,45,69,61,26,37,45,10,12
+2019,BUSENG,"Department for Business, Energy and Industrial Strategy",62,78,80,73,85,64,83,75,39,57,92,7,23
+2019,CABOFF,Cabinet Office,65,77,74,71,84,53,79,73,30,47,90,9,25
+2019,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",61,78,73,67,78,58,74,71,26,43,98,9,11
+2019,CMPHSE,Companies House,70,80,89,74,86,61,81,81,35,58,92,4,9
+2019,CMPMKT,Competition and Markets Authority,64,76,88,70,81,56,80,74,30,59,75,7,18
+2019,COPFSV,Crown Office and Procurator Fiscal Service,63,77,87,70,77,50,77,73,28,38,60,7,9
+2019,CRMINJ,Criminal Injuries Compensation Authority,61,71,83,67,74,54,75,74,12,46,81,21,19
+2019,CRNCOM,Crown Commercial Service,68,82,92,76,86,62,82,77,42,58,97,5,13
+2019,CRNPRS,Crown Prosecution Service,65,76,88,71,76,60,76,71,42,47,68,7,9
+2019,CRTCOM,Charity Commission,65,79,90,71,84,47,78,69,28,55,81,7,14
+2019,CRTTRB,HM Courts and Tribunals Service,54,70,75,66,79,48,74,72,17,40,61,11,16
+2019,DEFELC,Defence Electronics and Components Agency,53,71,62,48,72,35,58,63,20,31,52,7,9
+2019,DEFEQP,Defence Equipment and Support,53,76,72,68,78,55,77,66,32,40,83,10,15
+2019,DEFRA,"Department for Environment, Food and Rural Affairs",63,77,79,70,84,57,81,68,33,47,76,7,18
+2019,DGCLMD,"Department for Digital, Culture, Media and Sport",69,77,81,71,84,58,82,74,32,53,97,9,25
+2019,DRVHST,Driver and Vehicle Standards Agency,57,67,75,70,76,48,72,71,17,39,84,9,10
+2019,DRVLIC,Driver and Vehicle Licensing Agency,63,70,84,79,83,58,79,79,36,49,72,5,8
+2019,DSCSCT,Disclosure Scotland,57,70,84,68,79,47,73,65,38,38,80,20,20
+2019,DSTL,Dstl,62,80,77,64,78,60,78,66,26,44,77,6,12
+2019,EDUCAT,Department for Education,69,81,84,77,88,65,85,78,50,57,91,4,12
+2019,EDUSCT,Education Scotland,60,76,78,66,84,48,71,70,51,47,71,8,13
+2019,ESTYN,Estyn,78,86,91,79,88,67,86,88,64,78,80,3,15
+2019,EXITEU,Department for Exiting the European Union,64,73,81,72,88,63,82,69,43,62,93,16,40
+2019,EXPFIN,UK Export Finance,64,79,92,71,81,59,75,74,24,55,86,9,22
+2019,FCDSRV,FCO Services,63,76,75,66,79,56,79,69,34,44,80,4,10
+2019,FDSTDS,Food Standards Agency,67,79,86,75,83,64,81,78,30,57,87,8,11
+2019,FDSTSC,Food Standards Scotland,70,78,92,70,82,66,78,79,44,57,78,6,3
+2019,FORCOM,Foreign and Commonwealth Office,72,80,84,73,83,61,80,78,32,61,85,6,11
+2019,FRLDSC,Forestry and Land Scotland,59,75,75,64,71,41,70,64,36,33,71,9,12
+2019,GOVEQU,Government Equalities Office,69,78,87,72,90,49,80,75,42,55,86,12,38
+2019,GOVLEG,Government Legal Department,65,79,80,74,84,65,83,77,14,55,81,6,15
+2019,GVACTS,Government Actuary's Department,68,77,76,69,82,56,82,77,38,51,87,5,13
+2019,GVPRPT,Government Property Agency,58,76,83,71,81,52,72,61,31,53,89,8,23
+2019,HEALTH,Department of Health and Social Care,66,80,85,73,86,63,82,75,39,55,87,7,19
+2019,HELSFT,Health and Safety Executive,54,76,79,68,78,42,71,64,23,32,75,9,16
+2019,HMCPSI,HM CPS Inspectorate,79,86,93,80,88,73,85,89,61,80,96,5,9
+2019,HMRC,HM Revenue and Customs,49,66,79,69,82,52,72,68,20,37,60,12,13
+2019,HMTRES,HM Treasury,74,80,85,75,84,62,82,77,28,64,98,5,19
+2019,HOMEOF,Home Office,61,78,81,71,82,58,79,72,36,47,76,7,17
+2019,HSCMLG,"Ministry of Housing, Communities and Local Government",65,78,83,73,86,61,82,74,39,58,97,9,24
+2019,HYDROG,UK Hydrographic Office,64,76,74,65,85,50,75,72,31,47,75,6,14
+2019,IMMENF,Home Office: Immigration Enforcement,56,70,82,66,76,50,70,67,25,41,61,13,19
+2019,INSOLV,The Insolvency Service,62,81,91,78,85,58,83,78,38,49,79,7,11
+2019,INTAUD,Government Internal Audit Agency,56,77,85,70,77,50,77,70,33,53,91,7,16
+2019,INTDEV,Department for International Development,69,78,84,72,79,51,76,72,33,45,82,7,12
+2019,INTPRP,Intellectual Property Office,68,79,85,72,86,70,80,79,42,54,73,6,9
+2019,INTTRD,Department for International Trade,65,78,85,71,81,59,80,71,24,51,93,8,21
+2019,ISCFRS,Her Majesty's Inspectorate of Constabulary and Fire and Rescue Services,67,81,87,73,85,49,82,77,49,46,75,10,17
+2019,JSTARM,Ministry of Justice Arm’s Length and Other Bodies,64,77,87,69,79,46,75,74,29,55,75,12,23
+2019,LEGAID,Legal Aid Agency,71,83,92,83,90,68,88,86,32,66,84,4,13
+2019,LNDREG,HM Land Registry,63,67,80,67,80,54,78,76,38,48,70,6,8
+2019,MEDPRD,Medicines and Healthcare products Regulatory Agency,63,78,82,69,81,50,77,73,31,47,76,9,20
+2019,METOFF,Met Office,66,81,82,71,84,57,80,71,32,47,74,4,10
+2019,MINDEF,Ministry of Defence,63,77,79,67,79,56,77,70,33,39,67,6,9
+2019,MINJST,Ministry of Justice Headquarters,64,79,80,72,84,58,82,73,37,50,82,8,18
+2019,MRTCST,Maritime and Coastguard Agency,65,75,81,67,79,52,73,69,34,46,87,8,13
+2019,NATARC,The National Archives,71,81,87,74,83,57,84,77,25,59,78,6,14
+2019,NATCRM,National Crime Agency,59,73,81,65,79,43,74,63,30,38,68,8,14
+2019,NATINF,National Infrastructure Commission,67,77,86,70,75,56,74,74,47,71,96,10,38
+2019,NATPRB,National Probation Service,60,74,84,68,77,50,74,67,25,37,71,8,12
+2019,NATSAV,National Savings and Investments,67,81,85,74,82,63,79,76,42,57,95,6,20
+2019,NTRCSC,National Records of Scotland,56,75,72,69,79,45,74,70,44,31,62,12,15
+2019,OFGEM,Office of Gas and Electricity Markets,64,78,85,72,85,50,83,72,30,48,85,7,22
+2019,OFPBGD,Office of the Public Guardian,62,68,85,73,79,53,74,75,18,48,76,13,22
+2019,OFQUAL,Office of Qualifications and Examinations Regulation,70,80,93,79,88,58,81,81,60,69,93,6,16
+2019,OFRLRD,Office of Rail and Road,63,83,84,74,84,60,79,79,28,58,84,7,22
+2019,OFSCCR,Office of the Scottish Charity Regulator,60,85,85,67,80,49,64,66,63,49,93,5,27
+2019,OFSTED,Ofsted,71,80,93,78,86,63,83,77,51,65,85,5,12
+2019,OFWAT,Water Regulation Services Authority (Ofwat),66,76,80,67,84,54,81,75,49,61,66,7,21
+2019,ONS,Office for National Statistics,63,74,78,69,82,58,79,74,35,41,79,7,12
+2019,PLNISP,Planning Inspectorate,63,82,88,78,78,60,81,75,34,50,70,4,9
+2019,PRISON,HM Prison Service,58,70,73,59,73,48,68,65,25,38,28,9,11
+2019,PRPBHQ,HM Prison and Probation Service Headquarters,66,83,88,77,85,61,81,76,49,50,60,4,10
+2019,PSSOFF,Home Office: HM Passport Office,57,70,82,69,85,54,72,73,21,43,62,11,15
+2019,PUBHEL,Public Health England,62,79,81,70,81,55,80,76,35,45,81,8,15
+2019,REGSCT,Registers of Scotland,59,71,81,62,80,42,79,75,55,41,73,5,6
+2019,REVSCT,Revenue Scotland,54,65,81,71,80,47,74,63,58,52,87,16,40
+2019,RURPAY,Rural Payments Agency,50,63,76,67,78,38,71,66,29,38,51,10,14
+2019,SCFRST,Scottish Forestry,57,77,82,68,80,41,77,66,35,43,86,8,18
+2019,SCSESC,Social Security Scotland,82,83,94,81,91,76,90,82,69,76,85,1,7
+2019,SCTCTR,Scottish Courts and Tribunals Service,66,76,90,70,79,59,78,80,41,49,70,5,9
+2019,SCTGVT,Scottish Government,67,80,83,74,83,60,83,76,52,49,81,3,6
+2019,SCTHUS,Scottish Housing Regulator,70,84,96,80,86,63,89,81,67,73,90,4,7
+2019,SCTPEN,Scottish Public Pensions Agency,47,57,64,56,71,32,56,59,39,23,76,16,19
+2019,SCTPRS,Scottish Prison Service,54,68,76,55,68,46,62,69,31,29,27,11,13
+2019,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",67,81,88,73,83,50,80,72,39,61,85,13,28
+2019,SRSFRD,Serious Fraud Office,63,71,82,67,76,53,75,75,22,42,75,11,26
+2019,STAWSC,Student Awards Agency Scotland,59,70,84,70,83,51,80,79,37,45,61,14,21
+2019,SUBDEL,Submarine Delivery Agency,58,78,79,68,79,49,77,64,36,45,92,8,16
+2019,TRNSCT,Transport Scotland,64,80,82,71,82,54,84,75,44,54,75,5,14
+2019,TRNSPT,Department for Transport,64,79,79,73,82,63,82,75,34,58,92,7,19
+2019,UKDMO,UK Debt Management Office,74,77,91,76,83,49,88,83,24,67,70,4,17
+2019,UKSPCE,UK Space Agency,60,77,62,62,74,44,70,60,31,32,84,12,23
+2019,UKSTAT,UK Statistics Authority,72,85,90,76,93,65,91,83,40,75,100,6,26
+2019,VALOFF,Valuation Office Agency,54,72,80,72,79,57,79,71,28,37,65,9,11
+2019,VEHCRT,Vehicle Certification Agency,63,76,75,64,76,49,79,66,38,50,75,4,12
+2019,VETMED,Veterinary Medicines Directorate,65,78,93,71,87,62,76,83,24,58,76,6,16
+2019,VISAIM,Home Office: UK Visas and Immigration,58,67,80,66,78,50,73,72,29,46,60,9,16
+2019,WLSREV,Welsh Revenue Authority,80,83,93,80,89,57,88,83,78,75,89,5,15
+2019,WLTPRK,Wilton Park,74,78,85,75,90,48,81,79,35,45,100,6,10
+2019,WRKPEN,Department for Work and Pensions,59,72,84,73,85,60,79,75,36,45,67,9,11
+2020,ACAS,Acas,68,75,88,71,81,48,79,73,28,53,78,5,12
+2020,ACTIBK,Accountant in Bankruptcy,67,78,86,74,81,56,84,80,53,66,76,6,11
+2020,ANPHEL,Animal and Plant Health Agency,59,74,81,67,77,49,75,68,28,42,62,8,12
+2020,APPTCH,Institute for Apprenticeships and Techincal Education,69,85,86,76,88,58,84,77,50,65,98,3,15
+2020,ATTGEN,Attorney General's Office,69,79,88,77,82,54,76,79,27,73,85,15,36
+2020,BRDFCE,Home Office: Border Force,56,67,80,65,73,47,68,63,29,39,50,10,12
+2020,BUSENG,"Department for Business, Energy and Industrial Strategy",65,81,82,75,86,60,85,74,40,62,89,5,19
+2020,CABOFF,Cabinet Office,63,80,71,73,86,51,79,72,39,49,84,7,22
+2020,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",65,82,78,72,83,59,77,75,30,53,98,5,10
+2020,CMPHSE,Companies House,75,84,91,78,89,64,86,83,41,69,90,2,6
+2020,CMPMKT,Competition and Markets Authority,67,78,90,70,82,57,77,77,33,65,80,6,19
+2020,COPFSV,Crown Office and Procurator Fiscal Service,65,79,87,68,77,49,78,72,31,47,56,6,6
+2020,CRMINJ,Criminal Injuries Compensation Authority,67,77,91,74,83,56,83,82,13,59,84,9,16
+2020,CRNCOM,Crown Commercial Service,72,86,90,81,89,66,86,80,46,64,99,4,8
+2020,CRNPRS,Crown Prosecution Service,70,81,91,75,80,66,82,73,44,59,70,5,6
+2020,CRTCOM,Charity Commission,65,80,87,75,87,49,82,75,34,54,89,4,14
+2020,CRTTRB,HM Courts and Tribunals Service,56,70,77,65,78,46,73,70,17,45,55,10,15
+2020,DEFELC,Defence Electronics and Components Agency,57,76,73,56,79,38,64,67,25,43,51,8,9
+2020,DEFEQP,Defence Equipment and Support,60,82,79,74,83,61,83,72,40,53,85,5,10
+2020,DEFRA,"Department for Environment, Food and Rural Affairs",65,79,80,73,85,54,84,69,42,57,66,5,14
+2020,DGCLMD,"Department for Digital, Culture, Media and Sport",70,82,78,75,88,58,86,73,38,64,94,7,19
+2020,DRVHST,Driver and Vehicle Standards Agency,62,71,79,75,81,51,77,77,26,48,88,7,9
+2020,DRVLIC,Driver and Vehicle Licensing Agency,63,67,81,75,80,54,77,77,41,49,60,5,7
+2020,DSCSCT,Disclosure Scotland,61,70,86,67,75,47,76,70,42,45,90,12,17
+2020,DSTL,Dstl,65,82,81,68,81,61,81,70,31,53,75,5,9
+2020,EDUCAT,Department for Education,69,82,83,78,89,63,86,76,53,65,91,4,11
+2020,EDUSCT,Education Scotland,56,72,66,71,83,50,68,66,58,37,72,10,15
+2020,ESTYN,Estyn,77,85,89,83,84,59,84,87,60,75,86,2,13
+2020,EXPFIN,UK Export Finance,71,87,95,80,89,67,85,81,37,70,89,3,14
+2020,FCDSRV,FCDO Services,65,80,76,73,81,56,80,72,37,51,82,4,6
+2020,FDSTDS,Food Standards Agency,70,82,87,76,84,62,82,81,46,64,87,6,9
+2020,FDSTSC,Food Standards Scotland,70,78,92,74,81,66,80,82,48,65,85,4,5
+2020,FRCMDV,"Foreign, Commonwealth and Development Office",67,80,74,74,84,57,78,77,33,54,74,5,10
+2020,FRLDSC,Forestry and Land Scotland,63,79,77,69,76,39,74,69,45,43,70,6,10
+2020,GOVLEG,Government Legal Department,65,82,78,75,83,64,83,74,14,59,78,5,15
+2020,GVACTS,Government Actuary's Department,67,80,83,69,81,58,82,75,40,64,86,6,10
+2020,GVPRPT,Government Property Agency,62,80,87,74,83,50,77,67,44,57,102,10,14
+2020,HEALTH,Department of Health and Social Care,69,83,82,76,89,56,85,72,47,62,86,4,15
+2020,HELSFT,Health and Safety Executive,60,79,82,73,80,45,77,68,30,46,78,7,12
+2020,HMCPSI,HM CPS Inspectorate,82,86,96,87,98,75,94,94,59,86,90,0,35
+2020,HMRC,HM Revenue and Customs,57,72,84,73,84,56,78,74,23,49,60,9,10
+2020,HMTRES,HM Treasury,76,84,87,77,87,56,84,72,33,70,100,4,15
+2020,HOMEOF,Home Office,61,81,83,74,85,60,81,73,42,57,78,6,15
+2020,HSCMLG,"Ministry of Housing, Communities and Local Government",67,81,83,78,89,59,85,76,41,64,94,6,21
+2020,HYDROG,UK Hydrographic Office,69,83,83,71,88,56,83,79,40,58,83,4,7
+2020,IMMENF,Home Office: Immigration Enforcement,57,73,83,68,78,53,73,71,29,48,59,10,16
+2020,INSOLV,The Insolvency Service,65,81,91,80,87,60,85,76,43,60,75,6,9
+2020,INTAUD,Government Internal Audit Agency,60,80,89,75,82,54,82,76,40,63,89,8,15
+2020,INTPRP,Intellectual Property Office,73,83,90,77,89,70,86,82,48,67,77,3,7
+2020,INTTRD,Department for International Trade,66,80,86,75,84,61,82,73,30,58,91,7,19
+2020,ISCFRS,Her Majesty's Inspectorate of Constabulary and Fire and Rescue Services,71,83,88,76,87,52,83,78,54,59,88,7,19
+2020,JSTARM,Ministry of Justice Arm’s Length and Other Bodies,67,80,88,72,81,48,79,75,33,62,79,6,18
+2020,LEGAID,Legal Aid Agency,72,84,91,82,90,67,87,87,29,71,88,4,11
+2020,LNDREG,HM Land Registry,71,78,89,76,87,67,86,84,55,65,80,3,6
+2020,MEDPRD,Medicines and Healthcare products Regulatory Agency,67,82,83,74,84,51,82,74,36,54,77,5,14
+2020,METOFF,Met Office,72,84,85,74,87,61,84,76,34,59,71,3,6
+2020,MINDEF,Ministry of Defence,67,79,83,70,81,58,79,73,42,47,73,4,8
+2020,MINJST,Ministry of Justice Headquarters,66,82,81,75,86,59,84,75,36,59,82,6,13
+2020,MRTCST,Maritime and Coastguard Agency,68,78,83,75,83,51,77,73,37,53,78,7,9
+2020,NATARC,The National Archives,75,85,91,78,86,61,87,81,33,70,72,2,10
+2020,NATCRM,National Crime Agency,65,78,85,70,81,47,78,67,39,48,64,6,10
+2020,NATINF,National Infrastructure Commission,66,82,88,78,89,42,83,79,54,73,95,20,39
+2020,NATPRB,National Probation Service,63,76,86,68,78,51,74,68,24,49,68,7,10
+2020,NATSAV,National Savings and Investments,66,82,87,75,86,66,78,75,39,60,96,7,15
+2020,NHSTAT,NHS Test and Trace,62,74,78,60,85,32,75,52,44,53,50,14,32
+2020,NTRCSC,National Records of Scotland,62,80,79,75,84,48,81,74,48,46,61,6,13
+2020,OFGEM,Office of Gas and Electricity Markets,65,79,83,73,84,53,83,70,31,56,82,6,19
+2020,OFPBGD,Office of the Public Guardian,64,71,87,72,78,53,77,77,20,55,72,11,20
+2020,OFQUAL,Office of Qualifications and Examinations Regulation,66,78,86,75,87,52,81,77,59,61,90,7,13
+2020,OFRLRD,Office of Rail and Road,66,86,85,75,87,63,83,78,37,66,82,7,15
+2020,OFSCCR,Office of the Scottish Charity Regulator,51,71,82,65,78,37,61,54,53,33,72,18,24
+2020,OFSTED,Ofsted,72,81,93,80,88,62,84,84,56,68,84,4,11
+2020,OFWAT,Water Regulation Services Authority (Ofwat),72,83,86,75,89,53,86,78,47,71,90,3,15
+2020,ONS,Office for National Statistics,71,78,84,74,85,63,85,79,40,60,85,3,9
+2020,PLNISP,Planning Inspectorate,65,83,87,76,78,62,81,75,38,54,57,2,9
+2020,PRISON,HM Prison Service,59,69,74,58,72,42,66,67,28,42,23,8,11
+2020,PRPBHQ,HM Prison and Probation Service Headquarters,68,83,88,75,86,58,81,76,49,58,58,3,9
+2020,PSSOFF,Home Office: HM Passport Office,58,69,80,67,81,50,70,72,25,44,57,10,15
+2020,PUBHEL,Public Health England,60,78,75,70,84,52,80,72,37,42,69,8,16
+2020,REGSCT,Registers of Scotland,66,78,88,74,87,48,85,81,62,56,83,2,4
+2020,REVSCT,Revenue Scotland,57,69,82,79,89,51,80,70,62,57,93,17,28
+2020,RURPAY,Rural Payments Agency,60,71,85,75,81,47,80,76,40,55,65,6,12
+2020,SCFRST,Scottish Forestry,66,80,89,71,85,39,79,71,44,60,92,5,10
+2020,SCSESC,Social Security Scotland,79,83,97,83,89,72,90,83,71,75,77,2,6
+2020,SCTCTR,Scottish Courts and Tribunals Service,64,72,85,64,74,51,71,72,41,48,65,7,11
+2020,SCTGVT,Scottish Government,69,83,85,77,86,59,85,76,57,58,79,3,5
+2020,SCTHUS,Scottish Housing Regulator,71,88,94,82,92,65,90,81,71,86,84,0,7
+2020,SCTPEN,Scottish Public Pensions Agency,49,61,58,59,72,37,61,56,40,26,73,17,16
+2020,SCTPRS,Scottish Prison Service,59,68,76,53,67,44,63,69,35,37,29,9,7
+2020,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",70,83,90,78,90,49,86,77,45,71,83,9,29
+2020,SRSFRD,Serious Fraud Office,62,74,85,69,76,49,76,75,27,48,75,12,21
+2020,STAWSC,Student Awards Agency Scotland,65,77,90,78,80,54,84,82,44,64,68,7,14
+2020,SUBDEL,Submarine Delivery Agency,64,84,84,74,82,57,83,72,40,58,92,5,13
+2020,TRNSCT,Transport Scotland,68,84,86,78,86,58,87,78,52,68,77,4,12
+2020,TRNSPT,Department for Transport,67,81,81,75,86,61,84,74,41,66,86,6,16
+2020,UKDMO,UK Debt Management Office,74,82,94,72,80,52,85,83,29,69,84,0,13
+2020,UKSPCE,UK Space Agency,65,78,72,68,80,44,75,64,37,52,86,13,20
+2020,UKSTAT,UK Statistics Authority,78,88,94,77,92,65,91,83,50,85,94,4,19
+2020,VALOFF,Valuation Office Agency,62,77,86,76,82,62,83,77,49,51,73,5,8
+2020,VEHCRT,Vehicle Certification Agency,68,81,79,71,84,54,83,75,50,65,84,5,10
+2020,VETMED,Veterinary Medicines Directorate,70,87,94,74,88,61,84,82,36,73,71,6,9
+2020,VISAIM,Home Office: UK Visas and Immigration,59,69,82,68,79,51,73,72,31,49,57,10,15
+2020,WLSGVT,Welsh Government,69,84,87,76,86,54,86,79,64,62,63,2,5
+2020,WLSREV,Welsh Revenue Authority,80,89,96,83,93,60,90,85,86,85,91,4,7
+2020,WLTPRK,Wilton Park,76,83,91,75,89,51,84,82,28,68,97,2,14
+2020,WRKPEN,Department for Work and Pensions,63,73,87,70,83,60,79,76,40,53,66,7,9
+2021,ACAS,Acas,67.064,73.747,86.511,74.821,78.577,53.477,80.216,78.943,27.418,51.291,78.31,6.024,14.699
+2021,ACTIBK,Accountant in Bankruptcy,63.125,72.273,86.932,72.727,78.03,57.67,79.261,80.019,46.591,59.217,75.862,10.345,17.241
+2021,ANPHEL,Animal and Plant Health Agency,57.823,72.984,82.069,67.365,77.046,50.105,74.69,68.002,25.715,42.169,55.957,9.473,13.142
+2021,APPTCH,Institute for Apprenticeships and Technical Education,71.454,84.493,84.802,77.621,87.518,53.414,88.216,75.257,55.8,67.432,91.532,3.524,14.537
+2021,ATTGEN,Attorney General's Office,70.385,86,81.25,76.5,87.5,51.923,75.625,68.803,30,65.527,83.333,10.256,35.897
+2021,BUSENG,"Department for Business, Energy and Industrial Strategy",66.695,81.437,83.962,75.691,87.147,60.03,86.863,74.756,40.237,64.019,86.987,5.764,18.895
+2021,CABOFF,Cabinet Office,62.336,77.917,70.657,72.922,85.368,52.002,79.753,72.038,37.6,49.33,75.635,9.911,24.033
+2021,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",62.937,81.555,77.055,71.483,83.333,53.101,77.099,74.414,27.533,49.71,88.514,6.358,14.258
+2021,CMPHSE,Companies House,71.008,80.01,89.54,75.861,87.387,60.602,85.325,81.849,34.599,63.384,93.29,4.213,9.729
+2021,CMPMKT,Competition and Markets Authority,65.424,78.862,91.445,72.911,84.496,59.551,79.9,75.858,32.337,63.208,72.793,7.82,19.301
+2021,COPFSV,Crown Office and Procurator Fiscal Service,65.703,79.543,89.297,69.123,77.449,51.547,78.37,70.793,40.232,47.362,58.395,4.048,6.984
+2021,CRMINJ,Criminal Injuries Compensation Authority,68.073,76.205,84.615,78.472,83.248,57.222,82.051,80.581,33.846,59.316,65.217,7.179,14.872
+2021,CRNCOM,Crown Commercial Service,71.37,84.482,87.331,81.583,91.385,69.642,87.05,80.518,50.864,63.58,93.968,4.983,10.079
+2021,CRNPRS,Crown Prosecution Service,69.131,79.163,90.085,74.596,78.535,65.508,80.717,73.042,41.274,55.777,68.652,5.161,8.166
+2021,CRTCOM,Charity Commission,65.947,82.314,84.848,76.208,87.42,56.956,82.92,72.103,30.487,55.747,85.012,5.249,12.155
+2021,CRTTRB,HM Courts and Tribunals Service,58.547,71.198,77.251,67.833,78.852,49.975,75.879,71.894,29.456,46.711,53.286,9.206,14.43
+2021,DEFELC,Defence Electronics and Components Agency,52.065,73.837,60.396,56.139,75.578,37.376,61.386,64.934,19.224,33.333,44.789,11,14.5
+2021,DEFEQP,Defence Equipment and Support,58.575,80.028,78.325,73.05,81.112,59.403,82.419,71.552,30.722,50.43,73.802,7.045,13.129
+2021,DEFRA,"Department for Environment, Food and Rural Affairs",66.518,80.256,81.096,74.1,86.719,56.336,85.535,71.704,37.306,58.914,76.233,4.787,14.019
+2021,DGCLMD,"Department for Digital, Culture, Media and Sport",69.814,82.278,79.84,76.197,87.773,58.32,86.335,74.651,38.966,64.05,93.118,5.873,20.222
+2021,DRVHST,Driver and Vehicle Standards Agency,53.325,67.016,69.579,72.085,77.47,46.396,71.4,69.425,19.568,38.255,76.245,13.107,14.752
+2021,DRVLIC,Driver and Vehicle Licensing Agency,53.213,64.817,74.118,74.392,79.03,49.402,73.486,73.013,31.348,40.743,52.399,10.261,12.251
+2021,DSCSCT,Disclosure Scotland,65.608,70.19,87.833,74.52,74.046,51.901,80.798,78.264,45.627,49.558,79.697,6.13,19.54
+2021,DSTL,Dstl,60.17,80.265,74.75,67.104,78.141,57.803,78.742,66.639,26.174,45.454,75.327,7.813,12.854
+2021,EDUCAT,Department for Education,69.282,81.684,84.213,78.244,88.872,63.137,86.577,77.192,46.45,64.369,89.811,3.967,11.576
+2021,EDUSCT,Education Scotland,54.5,75.372,70.539,69.41,81.68,52.135,69.318,68.402,53.306,45.96,60.957,11.25,12.917
+2021,ESTYN,Estyn,72.71,82.617,88.785,76.636,83.178,53.738,84.112,82.96,60.436,62.163,90.678,4.673,13.084
+2021,EXPFIN,UK Export Finance,74.299,87.249,94.444,80.758,90.3,67.46,88.889,83.175,36.508,72.092,80.085,3.704,14.286
+2021,FCDSRV,FCDO Services,60.997,76.866,68.308,71.747,81.306,51.217,76.014,70.37,27.508,41.631,70.878,7.093,12.791
+2021,FDSTDS,Food Standards Agency,68.36,80.234,84.924,76.652,83.651,61.427,80.988,77.613,39.758,62.335,76.777,6.52,11.697
+2021,FDSTSC,Food Standards Scotland,72.757,82.449,92.181,76.328,86.283,70.473,83.162,84.417,51.989,67.894,79.153,3.704,9.465
+2021,FRCMDV,"Foreign, Commonwealth and Development Office",63.361,77.24,72.935,72.218,81.979,53.547,75.227,72.26,29.076,45.925,66.218,7.68,13.503
+2021,FRLDSC,Forestry and Land Scotland,61.493,79.203,76.6,68.933,76.008,39.083,74.324,67.093,40.038,41.784,68.054,5.882,11.478
+2021,GOVLEG,Government Legal Department,61.961,80.73,76.442,74.379,83.807,63.428,84.831,73.909,13.073,55.742,75.284,6.777,15.872
+2021,GVACTS,Government Actuary's Department,68.736,81.648,81.868,69.298,86.081,60.027,81.868,75.275,40.293,65.14,83.871,2.21,14.365
+2021,GVPRPT,Government Property Agency,60.449,79.126,85.502,75.774,86.989,54.554,78.253,63.879,42.786,53.728,102.281,8.271,19.549
+2021,HEALTH,Department of Health and Social Care,64.94,79.69,72.651,74.927,87.818,53.813,83.479,72.226,43.468,55.649,72.045,5.984,18.53
+2021,HELSEC,UK Health Security Agency,59.712,77.899,61.125,70.527,85.991,40.769,80.27,69.755,41.806,46.269,56.857,7.29,20.144
+2021,HELSFT,Health and Safety Executive,61.997,79.439,80.751,75.41,81.647,51.012,80.183,70.705,35.336,49.015,63.129,6.787,13.399
+2021,HMCPSI,HM CPS Inspectorate,88.125,91.2,94,94,94.444,85,93.75,93.056,69.444,92.444,89.286,4,4
+2021,HMRC,HM Revenue and Customs,59.253,72.866,84.252,74.484,83.849,61.288,80.943,73.79,47.637,51.458,58.121,7.537,8.661
+2021,HMTRES,HM Treasury,73.959,82.774,87.446,77.699,86.277,57.824,84.59,76.106,27.629,69.449,91.642,5.481,18.968
+2021,HOMEOF,Home Office,57.036,72.156,78.839,69.797,79.316,54.784,75.418,70.372,30.273,46.395,58.349,8.699,13.556
+2021,HSCMLG,"Ministry of Housing, Communities and Local Government",65.964,80.972,79.651,77.908,87.899,63.932,86.112,75.976,41.715,63.506,88.161,5.574,18.91
+2021,HYDROG,UK Hydrographic Office,69.214,82.917,83.403,71.227,87.731,57.813,84.132,78.611,29.491,62.452,79.208,4.056,8.671
+2021,INSOLV,The Insolvency Service,61.79,76.462,88.75,78.881,84.606,58.472,84.253,76.262,35.233,55.461,81.218,6.998,13.366
+2021,INTAUD,Government Internal Audit Agency,63.935,82.45,89.925,75.395,84.411,57.96,84.017,77.62,38.071,68.135,87.965,4.261,15.288
+2021,INTPRP,Intellectual Property Office,72.978,82.175,90.798,77.384,89.08,70.95,86.719,81.219,47.114,65.127,65.271,3.64,7.188
+2021,INTTRD,Department for International Trade,66.576,78.904,86.021,74.082,83.727,58.708,81.149,72.005,28.193,56.472,88.737,6.937,19.628
+2021,ISCFRS,Her Majesty's Inspectorate of Constabulary and Fire and Rescue Services,71.939,83.719,91.206,77.408,87.772,50.251,85.93,75.796,49.916,62,75.094,5.076,19.289
+2021,JSTARM,Ministry of Justice Arm's Length and Other Bodies,67.124,79.086,87.013,72.269,81.703,50.859,79.004,76.28,38.182,61.457,71.033,7.372,19.861
+2021,LEGAID,Legal Aid Agency,71.014,82.935,90.44,82.323,87.56,66.522,88.062,85.954,43.797,70.967,84.602,3.509,10.526
+2021,LNDREG,HM Land Registry,70.671,78.734,87.357,76.838,88.077,67.286,87.584,82.221,51.86,61.726,72.029,3.181,5.973
+2021,MEDPRD,Medicines and Healthcare products Regulatory Agency,50.632,75.48,66.85,71.363,84.724,38.446,72.743,61.265,25.131,27.524,47.888,20.353,19.872
+2021,METOFF,Met Office,69.889,83.688,86.158,74.744,86.734,59.144,83.365,74.829,29.659,58.635,70.863,3.479,9.171
+2021,MINDEF,Ministry of Defence,65.232,78.77,81.008,69.859,80.487,55.781,78.624,70.881,35.679,44.274,63.09,5.585,10.455
+2021,MINJST,Ministry of Justice Headquarters,65.508,80.877,81.049,75.194,86.982,60.262,84.756,75.076,43.541,58.356,77.574,6.32,15.902
+2021,MRTCST,Maritime and Coastguard Agency,65.813,77.055,83.353,72.353,82.452,51.2,75.982,70.146,33.213,48.266,69.129,7.358,13.872
+2021,NATARC,The National Archives,72.918,83.581,91.049,78.193,86.445,60.166,85.678,79.642,32.31,68.569,69.326,4.627,15.424
+2021,NATCRM,National Crime Agency,62.298,75.135,83.844,68.35,79.897,44.675,76.834,64.435,34.066,45.263,58.79,7.149,12.706
+2021,NATINF,National Infrastructure Commission,68.69,77.143,95.238,80.714,87.302,48.214,85.714,79.365,53.175,71.429,97.674,4.878,31.707
+2021,NATSAV,National Savings and Investments,60.838,77.572,84.682,75.573,82.659,60.838,73.555,74.894,31.407,54.913,90.576,15.789,22.807
+2021,NTRCSC,National Records of Scotland,61.216,78.047,78.788,72.462,81.706,44.088,79.63,71.493,48.255,44.519,57.336,8.874,12.628
+2021,OFGEM,Office of Gas and Electricity Markets,59.131,75.767,80.153,71.416,84.079,42.121,79.198,68.179,24.755,46.396,75.535,13.158,24.89
+2021,OFPBGD,Office of the Public Guardian,64.696,71.767,85.784,72.788,76.241,53.408,76.745,77.254,35.136,53.336,71.073,9.659,18.927
+2021,OFQUAL,Office of Qualifications and Examinations Regulation,69.145,80.873,90.393,78.011,87.918,58.443,84.934,81.077,57.205,70.397,79.239,7.424,11.354
+2021,OFRLRD,Office of Rail and Road,67.363,86.977,88.953,75.194,84.109,61.24,84.787,79.535,33.333,67.769,75.439,6.589,18.217
+2021,OFSCCR,Office of the Scottish Charity Regulator,45.156,64.375,59.375,61.563,67.742,35.156,56.25,51.042,53.125,35.069,69.565,25,28.125
+2021,OFSTED,Ofsted,70.826,81.404,92.467,80.393,86.218,61.312,83.707,79.662,52.885,65.668,78.883,4.587,13.55
+2021,OFWAT,Water Regulation Services Authority (Ofwat),72.16,83.01,88.107,74.369,88.511,55.583,86.165,77.023,44.337,71.245,84.426,4.854,18.447
+2021,ONS,Office for National Statistics,70.265,76.907,81.906,73.366,85.651,63.904,85.351,77.572,42.083,58.644,76.425,4.072,11.127
+2021,PLNISP,Planning Inspectorate,64.656,82.654,85.308,81.103,81.122,61.137,82.642,77.271,36.019,54.311,53.485,4.535,12.888
+2021,PRBSRV,Probation Service,59.565,72.413,79.246,67.031,75.231,48.001,71.896,61.839,21.277,41.882,60.321,9.261,13.446
+2021,PRISON,HM Prison Service,54.327,65.685,68.725,53.788,68.827,39.108,61.126,60.11,18.894,35.905,23.249,12.223,14.709
+2021,PRPBHQ,HM Prison and Probation Service Headquarters,66.194,81.194,87.215,74.449,84.549,58.803,81.223,76.587,42.255,55.77,62.973,4.51,9.278
+2021,REGSCT,Registers of Scotland,65.957,76.946,87.274,74.257,84.314,50.982,85.577,81.587,58.664,55.385,68.527,4.082,6.349
+2021,REVSCT,Revenue Scotland,65.473,78.649,90.541,83.649,95.045,60.135,85.135,73.784,66.216,70.27,94.872,5.479,21.918
+2021,RURPAY,Rural Payments Agency,61.873,74.412,85.954,75.59,82.98,53.042,84.45,78.015,38.52,58.364,61.086,5.148,9.54
+2021,SCFRST,Scottish Forestry,66.993,85.694,90.278,73.056,84.491,38.889,84.201,72.685,42.361,60.108,78.804,5.634,7.042
+2021,SCSESC,Social Security Scotland,78.754,85.553,96.03,81.151,89.602,74.357,90.577,81.804,68.835,74.518,76.176,0.964,6.345
+2021,SCTCTR,Scottish Courts and Tribunals Service,64.237,73.638,84.049,65.833,76.151,56.292,73.788,73.117,39.808,47.915,58.754,8.081,9.275
+2021,SCTGVT,Scottish Government,68.499,82.735,84.102,77.685,86.374,61.366,86.434,76.082,56.079,58.32,74.6,2.433,6.007
+2021,SCTHUS,Scottish Housing Regulator,74.744,92.5,98.75,87.25,90.833,63.75,93.75,84.583,65.833,83.889,80,0,7.5
+2021,SCTPEN,Scottish Public Pensions Agency,52.121,66.585,64.955,61.944,76.339,40.625,69.754,63.423,44.345,28.28,65.882,10.811,14.865
+2021,SCTPRS,Scottish Prison Service,56.196,67.317,74.305,51.656,67.559,45.975,60.891,67.69,32.75,33.084,21.525,10.434,9.814
+2021,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",69.583,82.474,86.332,76.242,86.159,56.661,83.391,78.281,49.02,65.585,81.408,8.711,21.951
+2021,SRSFRD,Serious Fraud Office,62.575,77.667,84.615,72.768,82.217,44.706,78.164,73.532,27.213,45.179,67.504,11.471,23.94
+2021,STAWSC,Student Awards Agency Scotland,62.724,76.943,90.764,76.178,81.104,55.626,82.643,80.287,44.374,58.586,65.145,7.143,15.584
+2021,SUBDEL,Submarine Delivery Agency,63.08,81.884,82.866,74.863,81.707,56.692,83.572,70.228,35.428,54.256,79.265,7.278,15.229
+2021,TRNSCT,Transport Scotland,66.167,83.716,82.5,75.93,82.273,54.223,85.038,75.394,47.153,62.648,70.288,5.695,12.756
+2021,TRNSPT,Department for Transport,67.787,80.742,82.438,76.385,85.884,62.25,85.915,76.159,39.633,66.165,85.137,6.425,17.265
+2021,UKDMO,UK Debt Management Office,74.789,85,93.75,77.5,88.889,55.556,83.333,86.111,30.556,69.29,59.016,5.634,9.859
+2021,UKSPCE,UK Space Agency,62.3,76.561,69.831,70.436,85.373,41.28,75.738,66.385,34.88,44.398,84.342,15.19,23.207
+2021,UKSTAT,UK Statistics Authority,77.85,87.2,91.5,80.9,91.667,65.75,92.25,84.167,58.333,83.611,92.593,5,18
+2021,VALOFF,Valuation Office Agency,65.717,79.18,88.776,78.636,83.801,69.6,85.712,79.755,51.201,60.236,79.006,4.485,7.238
+2021,VEHCRT,Vehicle Certification Agency,64.718,77.757,75.467,70.223,81.153,53.972,81.503,70.561,36.307,54.913,92.241,6.604,8.019
+2021,VETMED,Veterinary Medicines Directorate,63.415,80.325,87.398,73.984,86.992,50.203,78.049,76.775,26.344,58.692,66.31,6.612,12.397
+2021,WLSGVT,Welsh Government,67.746,82.502,87.058,76.297,85.995,52.756,85.266,78.654,59.842,59.902,66.586,2.875,7.016
+2021,WLSREV,Welsh Revenue Authority,77.647,88.824,91.912,84.412,95.588,66.176,92.647,89.216,83.824,76.797,95.775,2.941,11.765
+2021,WLTPRK,Wilton Park,70.597,75.882,80.882,65,82.353,51.838,77.941,62.01,29.902,50,89.474,1.471,11.765
+2021,WRKPEN,Department for Work and Pensions,62.216,72.231,84.982,71.988,82.995,61.263,79.226,74.41,38.305,50.787,62.239,8.341,11.926
+2022,ACAS,Acas,62.802,72.423,81.526,76.519,78.001,51.339,77.086,74.293,19.768,46.393,72.665,9.177,14.71
+2022,ACTIBK,Accountant in Bankruptcy,69.895,81.474,90,85.965,89.123,66.053,86.316,80.632,43.158,64.02,81.197,4.211,9.474
+2022,ANPHEL,Animal and Plant Health Agency,54.674,71.976,78.895,71.198,77.455,48.141,74.268,64.271,13.232,39.663,50.213,10.993,17.447
+2022,APPTCH,Institute for Apprenticeships and Technical Education,67.269,79.695,81.489,78.621,87.023,45.42,83.27,69.707,48.659,57.358,93.238,6.87,17.176
+2022,ATTGEN,Attorney General's Office,69.167,78.75,80.208,73.814,77.083,55.208,79.688,73.958,27.083,67.332,85.714,8.511,31.915
+2022,BLDDIG,Building Digital UK,66.132,80.169,91.949,79.002,85.816,59.468,85.213,72.766,32.906,63.215,90.421,5.579,26.609
+2022,BUSENG,"Department for Business, Energy and Industrial Strategy",60.639,77.776,77.854,77.953,84.594,53.792,83.268,72.8,22.099,54.266,85.26,8.778,23.511
+2022,CABOFF,Cabinet Office,53.575,72.689,61.737,74.315,83.117,46.261,73.583,69.175,24.613,37.809,71.96,16.412,28.317
+2022,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",63.676,82.289,76.93,74.529,84.62,58.762,80.423,73.113,21.722,50.306,82.953,5.195,12.987
+2022,CMPHSE,Companies House,65.488,78.47,86.733,77.31,86.587,58.045,82.797,80.102,24.224,57.349,87.069,7.044,13.69
+2022,CMPMKT,Competition and Markets Authority,63.656,76.925,83.91,74.511,80.823,55.564,77.068,75.268,20.482,56.514,75.397,9.077,19.97
+2022,COPFSV,Crown Office and Procurator Fiscal Service,64.612,77.163,88.251,74.127,77.763,52.682,79.221,72.217,31.255,45.966,63.175,4.385,8.573
+2022,CRMINJ,Criminal Injuries Compensation Authority,69.661,79.462,92.377,81.054,85.052,56.39,87.22,83.767,20.179,59.802,74.086,7.175,11.211
+2022,CRNCOM,Crown Commercial Service,68.957,81.92,86.462,81.29,88.529,68.581,85.428,79.698,43.294,56.407,96.462,5.189,14.162
+2022,CRNPRS,Crown Prosecution Service,68.573,78.552,91.123,77.667,79.067,66.037,80.024,73.087,30.029,55.257,70.273,5.196,9.173
+2022,CRTCOM,Charity Commission,65.013,78.89,86.352,79.046,85.289,55.293,81.378,74.643,17.177,53.447,82.875,5.371,19.693
+2022,CRTTRB,HM Courts and Tribunals Service,57.001,69.745,76.196,69.943,78.385,49.532,75.009,70.011,20.611,43.213,59.569,9.941,15.809
+2022,DEFELC,Defence Electronics and Components Agency,46.686,69.824,61.961,57.952,76.993,32.745,59.706,61.83,11.765,32.015,59.859,14.902,17.647
+2022,DEFEQP,Defence Equipment and Support,59.663,81.222,79.97,77.585,81.606,59.416,83.333,71.364,32.178,49.982,77.693,5.931,12.62
+2022,DEFRA,"Department for Environment, Food and Rural Affairs",60.412,75.961,73.385,76.138,84.153,51.872,81.401,69.634,19.305,49.851,76.106,8.829,21.398
+2022,DGCLMD,"Department for Digital, Culture, Media and Sport",67.605,77.351,79.754,78.784,85.805,52.359,84.569,75.077,24.082,59.452,93.985,9.982,26.987
+2022,DRVHST,Driver and Vehicle Standards Agency,53.651,68.195,71.352,78.39,79.148,47.579,73.121,73.304,13.02,35.288,75.81,11.406,15.603
+2022,DRVLIC,Driver and Vehicle Licensing Agency,54.452,65.893,78.093,77.937,80.816,52.537,75.999,74.432,22.816,43.364,64.404,8.946,15.253
+2022,DSCSCT,Disclosure Scotland,64.502,69.051,89.234,78.183,73.358,48.814,77.737,79.112,33.333,53.731,79.191,4.745,18.613
+2022,DSTL,Dstl,60.191,80.094,74.712,70.419,78.074,56.922,79.719,63.507,21.288,44.279,75.966,8.02,14.244
+2022,EDUCAT,Department for Education,60.868,77.523,77.285,81.359,87.607,57.256,82.206,75.252,32.974,49.456,88.007,6.667,17.828
+2022,EDUSCT,Education Scotland,58.712,79.667,70.401,75.065,83.612,56.104,75.167,70.814,51.23,48.123,75.567,6.061,11.785
+2022,ESTYN,Estyn,66.162,74.141,85.859,77.553,85.859,37.121,74.495,68.855,43.771,52.076,82.5,11.111,21.212
+2022,EXPFIN,UK Export Finance,71.771,85.062,91.687,83.53,88.308,65.633,87.717,82.539,26.285,68.073,78.865,8.189,15.385
+2022,FCDSRV,FCDO Services,57.88,76.989,66.149,71.258,79.272,55.546,75.172,63.989,20.958,36.485,70.962,6.567,14.516
+2022,FDSTDS,Food Standards Agency,68.662,80.028,87.73,79.049,83.752,61.697,82.58,78.448,30.511,62.128,79.388,5.971,11.438
+2022,FDSTSC,Food Standards Scotland,72.033,83.239,89.676,85.459,88.799,73.077,87.652,84.116,43.995,68.826,85.467,2.429,9.717
+2022,FRCMDV,"Foreign, Commonwealth and Development Office",61.474,77.266,72.762,73.658,81.632,52.872,74.223,70.792,21.205,44.455,69.869,7.944,13.691
+2022,FRLDSC,Forestry and Land Scotland,61.483,80.159,77.379,73.113,78.345,44.195,75.483,67.745,27.448,41.607,67.505,5.548,10.957
+2022,GOVLEG,Government Legal Department,58.733,79.882,74.523,78.942,83.636,61.924,83.256,73.265,8.865,50.199,69.954,10.458,19.608
+2022,GVACTS,Government Actuary's Department,67.182,80.874,80.874,75.228,81.239,53.825,81.284,76.011,26.047,62.037,84.332,4.396,13.736
+2022,GVPRPT,Government Property Agency,65.542,83.459,87.973,81.441,85.818,59.392,81.374,66.91,37.94,61.044,100,7.046,17.886
+2022,HEALTH,Department of Health and Social Care,59.772,76.272,68.958,77.175,84.893,50.982,80.46,71.363,28.886,49.141,83.914,10.143,24.124
+2022,HELSEC,UK Health Security Agency,55.55,74.253,67.557,71.635,81.767,43.468,76.936,68.549,29.27,40.652,66.076,11.117,21.859
+2022,HELSFT,Health and Safety Executive,56.132,76.68,78.209,77.504,80.179,51.146,77.414,67.612,22.014,44.008,69.472,9.151,16.014
+2022,HMCPSI,HM CPS Inspectorate,85.741,88.889,94.444,96.708,91.358,81.481,89.815,90.123,60.494,88.889,93.103,3.704,3.704
+2022,HMRC,HM Revenue and Customs,59.065,72.057,84.427,77.452,82.863,59.518,80.433,73.425,35.509,49.424,65.859,6.784,9.617
+2022,HMTRES,HM Treasury,68.185,78.224,79.752,79.366,84.306,52.795,81.488,73.245,17.896,60.216,89.645,10.138,24.463
+2022,HOMEOF,Home Office,56.657,72.881,79.413,74.455,80.343,55.545,77.043,71.876,23.964,46.465,57.496,7.958,13.701
+2022,HYDROG,UK Hydrographic Office,66.343,81.53,81.787,73.099,86.288,57.248,82.064,76.122,27.248,58.012,74.922,5,11.25
+2022,INSOLV,The Insolvency Service,59.248,77.853,88.049,82.305,84.4,59.946,81.655,76.065,25.122,51.874,76.009,9.288,17.57
+2022,INTAUD,Government Internal Audit Agency,63.124,82.749,87.796,81.227,83.807,60.328,83.116,77.82,25.829,66.459,87.552,5.251,14.558
+2022,INTPRP,Intellectual Property Office,65.704,77.424,83.619,75.979,85.124,63.955,80.243,78.58,30.201,55.915,79.199,6.306,10.736
+2022,INTTRD,Department for International Trade,64.821,77.298,85.57,76.024,81.984,55.451,80.769,71.852,18.546,54.973,82.535,8.251,21.64
+2022,ISCFRS,Her Majesty's Inspectorate of Constabulary and Fire and Rescue Services,69.71,82.286,93.571,80.317,86.349,45.159,85,77.762,40.794,65.641,81.081,9.569,18.182
+2022,JSTARM,Ministry of Justice Arm's Length and Other Bodies,68.267,80.429,88.754,78.759,82.067,53.559,82.213,78.432,30.393,62.903,75.214,6.723,19.022
+2022,LEGAID,Legal Aid Agency,68.468,80.711,90.073,84.423,87.182,64.437,86.155,84.577,27.76,64.57,84.615,4.927,13.312
+2022,LEVLUP,"Department for Levelling Up, Housing and Communities",60.228,75.999,70.871,80.27,85.115,55.608,82.761,74.976,26.49,54.479,87.186,10.266,25.309
+2022,LNDREG,HM Land Registry,64.779,74.257,80.046,80.282,87.778,61.468,83.375,78.634,34.292,50.063,69.895,4.984,8.342
+2022,MEDPRD,Medicines and Healthcare products Regulatory Agency,49.046,72.182,64.059,68.2,78.965,32.411,69.837,56.942,19.466,27,70.08,13.718,20
+2022,METOFF,Met Office,69.558,83.742,88.362,78.225,85.981,59.253,83.012,74.338,18.68,58.929,76.939,3.821,10.354
+2022,MINDEF,Ministry of Defence,64.607,78.457,82.143,72.146,79.823,54.847,77.832,70.127,26.854,43.36,61.524,5.536,11.697
+2022,MINJST,Ministry of Justice Headquarters,65.447,80.712,82.007,78.662,85.983,61.118,83.875,76.212,35.927,55.799,81.244,6.093,16.281
+2022,MRTCST,Maritime and Coastguard Agency,64.989,75.835,82.449,73.79,81.339,52.521,75.395,69.56,21.539,45.445,74.142,7.5,15.909
+2022,NATARC,The National Archives,69.037,81.409,87.273,80.978,87.273,50.265,84.148,78.045,20.682,60.106,76.923,5.76,14.286
+2022,NATCRM,National Crime Agency,58.617,72.717,80.693,70.21,78.102,43.419,73.882,61.857,21.999,39.047,57.426,9.675,13.994
+2022,NATINF,National Infrastructure Commission,67.907,79.07,90.698,77.519,75.969,52.907,75.581,76.357,33.333,67.183,87.755,9.302,32.558
+2022,NATSAV,National Savings and Investments,65.294,81.905,89.683,81.171,86.243,59.877,81.217,76.508,31.57,63.61,91.304,4.813,20.856
+2022,NTRCSC,National Records of Scotland,58.043,75.654,71.311,74.852,81.863,43.818,77.124,70.937,43.202,40.668,62.322,10.667,15.333
+2022,OFGEM,Office of Gas and Electricity Markets,57.683,77.64,79.993,74.845,83.569,40.037,82.628,69.869,21.505,48.878,91.945,9.084,23.455
+2022,OFPBGD,Office of the Public Guardian,63.163,69.499,86.269,75.274,76.071,53.902,76.294,73.929,23.901,50.613,76.452,8.885,17.687
+2022,OFQUAL,Office of Qualifications and Examinations Regulation,71.174,83.488,89.203,85.171,89.59,65.006,90.365,83.776,53.378,71.896,87.5,3,11.333
+2022,OFRLRD,Office of Rail and Road,62.071,81.196,80.233,74.382,78.295,53.987,78.405,73.699,24.806,56.921,80.914,9.967,15.947
+2022,OFSCCR,Office of the Scottish Charity Regulator,55.833,68.333,69.444,69.676,75.926,47.222,65.972,69.907,55.556,47.84,83.721,16.667,11.111
+2022,OFSTED,Ofsted,70.748,81.638,92.998,84.628,86.86,62.688,83.493,80.292,44.294,63.663,85.092,5.015,14.799
+2022,OFWAT,Water Regulation Services Authority (Ofwat),66.463,83.043,85.749,77.214,89.211,49.029,84.903,76.795,32.524,66.754,81.176,8.213,20.29
+2022,ONS,Office for National Statistics,67.873,76.462,81.347,76.891,85.457,61.399,84.585,75.122,27.774,56.509,72.958,4.845,13.13
+2022,PLNISP,Planning Inspectorate,64.587,83.753,85.815,85.245,78.672,60.06,84.306,75.989,24.413,52.256,57.192,4.435,9.677
+2022,PRBSRV,Probation Service,60.301,74.541,86.284,73.157,77.424,52.75,74.128,62.817,18.253,43.394,61.075,7.452,13.283
+2022,PRISON,HM Prison Service,57.251,68.871,73.067,60.988,71.349,45.698,65.589,63.398,24.086,39.235,27.747,8.35,11.914
+2022,PRPBHQ,HM Prison and Probation Service Headquarters,65.092,81.583,87.563,78.91,85.195,60.654,81.409,76.669,44.4,53.27,62.814,3.959,8.661
+2022,REGSCT,Registers of Scotland,64.583,75.698,86.887,78.762,83.156,53.305,84.168,81.631,43.081,49.787,80.792,3.842,5.763
+2022,REVSCT,Revenue Scotland,69.416,84.156,92.208,88.023,91.775,67.857,89.61,79.87,60.606,77.345,96.25,3.896,16.883
+2022,RURPAY,Rural Payments Agency,61.605,72.283,85.08,78.545,82.151,54.856,83.206,76.217,25.512,57.513,53.91,5.965,11.482
+2022,SCFRST,Scottish Forestry,66.37,80.822,83.562,76.408,82.877,40.24,79.452,70.548,27.968,56.186,73,7.639,10.417
+2022,SCSESC,Social Security Scotland,78.118,83.29,95.82,84.997,90.107,73.085,91.169,81.3,54.271,67.364,71.285,2.392,5.582
+2022,SCTCTR,Scottish Courts and Tribunals Service,62.454,72.992,82.341,69.609,75.582,57.057,73.095,72.942,28.598,46.695,64.549,7.888,10.916
+2022,SCTGVT,Scottish Government,66.255,80.998,82.453,81.197,85.612,58.27,85.62,75.279,47.504,52.668,73.136,2.847,6.72
+2022,SCTHUS,Scottish Housing Regulator,74.091,88.636,94.318,86.837,91.667,69.886,91.477,88.561,69.697,80.556,84.615,4.545,9.091
+2022,SCTPEN,Scottish Public Pensions Agency,50.833,63.537,66.376,60.547,70.306,45.197,68.45,58.588,39.156,29.403,68.155,12.664,14.41
+2022,SCTPRS,Scottish Prison Service,55.894,68.386,74.908,56.3,68.648,48.429,62.729,67.417,18.342,33.687,29.585,9.419,10.596
+2022,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",65.976,82.416,84.228,78.859,86.689,52.349,81.376,76.566,38.143,56.264,80.759,10.774,24.916
+2022,SRSFRD,Serious Fraud Office,57.06,75.459,81.486,72.166,78.288,42.297,74.257,67.252,14.505,37.188,63.032,13.279,25.745
+2022,STAWSC,Student Awards Agency Scotland,63.757,78.159,90.659,82.723,81.319,62.225,83.791,79.67,42.125,57.776,64.769,2.747,17.582
+2022,SUBDEL,Submarine Delivery Agency,63.462,81.752,85.011,77.342,82.797,58.851,83.707,70.479,34.861,54.934,90.252,6.286,14.316
+2022,TRNSCT,Transport Scotland,59.98,79.116,75,76.997,80.656,46.026,79.669,69.391,41.062,50.055,75.455,9.237,14.458
+2022,TRNSPT,Department for Transport,64.281,78.689,81.632,79.568,84.454,57.745,82.902,75.473,28.833,60.834,87.203,7.664,20.164
+2022,UKDMO,UK Debt Management Office,75.776,83.793,93.966,87.165,91.379,48.276,84.483,85.345,22.414,68.774,43.284,6.897,8.621
+2022,UKSPCE,UK Space Agency,60.651,77.169,80.822,74.531,84.17,44.14,72.945,65.586,24.201,49.061,76.573,13.242,27.854
+2022,UKSTAT,UK Statistics Authority,74.28,87.899,93.697,81.559,88.515,64.076,88.866,84.734,41.737,77.124,96.748,5.042,19.328
+2022,VALOFF,Valuation Office Agency,65.11,77.705,89.498,80.152,81.925,66.615,85.519,79.256,37.11,58.302,81.918,4.453,9.659
+2022,VEHCRT,Vehicle Certification Agency,61.881,76.114,67.299,71.722,81.27,49.961,78.436,69.668,23.697,52.343,87.917,6.19,16.667
+2022,VETMED,Veterinary Medicines Directorate,61.341,79.675,90.244,73.261,83.469,46.341,78.862,73.984,12.466,66.125,69.101,7.317,20.325
+2022,WLSGVT,Welsh Government,65.134,81.121,83.266,79.276,84.726,51.504,84.348,76.585,47.009,55.805,68.927,3.484,8.77
+2022,WLSREV,Welsh Revenue Authority,77.23,89.189,91.892,88.138,92.342,66.554,93.243,92.568,79.279,78.679,89.157,1.351,13.514
+2022,WLTPRK,Wilton Park,70.726,82.742,71.774,75.381,82.258,53.226,79.435,68.226,24.194,52.33,88.571,4.839,14.516
+2022,WRKPEN,Department for Work and Pensions,60.29,72.655,85.044,75.906,82.959,59.826,79.22,74.955,29.28,49.853,64.596,8.395,12.126
+2023,ACAS,Acas,62.037,72.539,79.334,76.444,78.87,50.542,76.948,71.734,24.355,43.942,65.517,5.919,15.109
+2023,ACTIBK,Accountant in Bankruptcy,67.979,77.083,83.854,76.244,81.25,63.021,84.375,77.604,48.611,60.764,76.8,5.208,8.333
+2023,ACTREN,Active Travel England,77.214,86.286,92.857,83.175,91.905,54.286,86.429,72.143,46.667,68.115,85.366,1.429,10
+2023,ANPHEL,Animal and Plant Health Agency,56.965,72.978,81.063,73.138,78.084,53.12,75.29,68.072,14.63,41.985,73.613,9.113,16.238
+2023,APPTCH,Institute for Apprenticeships and Technical Education,65.149,77.311,81.148,81.858,85.355,45.082,82.869,75.628,52.357,54.45,92.145,9.211,18.421
+2023,ATTGEN,Attorney General's Office,75,84.8,97,86.389,94,59.5,80.5,82.667,30.667,74.861,79.365,14,30
+2023,BLDDIG,Building Digital UK,68.025,78.051,92.78,81.258,88.087,64.531,84.206,76.883,25.271,63.984,98.577,7.246,26.812
+2023,BUSTRD,Department for Business and Trade,61.862,77.038,78.888,77.189,81.97,54.258,80.833,72.866,24.42,51.947,84.277,7.643,21.598
+2023,CABOFF,Cabinet Office,57.874,76.707,68.879,75.266,83.767,49.826,76.966,71.857,32.029,45.199,75.427,10.816,22.234
+2023,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",62.193,81.886,73.238,74.159,80.317,57.81,79.175,71.2,21.356,47.103,82.704,4.389,16.031
+2023,CLMDSP,"Department for Culture, Media and Sport",70.458,81.649,82.476,79.153,87.256,56.412,85.205,75.245,24.094,62.43,89.137,8.144,21.796
+2023,CMPHSE,Companies House,66.73,78.037,86.422,77.344,85.887,57.401,84.22,77.581,29.125,56.744,87.2,5.051,11.662
+2023,CMPMKT,Competition and Markets Authority,65.101,77.453,89.885,74.896,81.875,55.057,77.714,76.016,21.121,59.085,72.228,8.058,17.986
+2023,COPFSV,Crown Office and Procurator Fiscal Service,63.034,76.896,88.259,76.19,77.287,50.495,78.298,70.582,39.985,43.635,60.374,3.971,8.736
+2023,CRMINJ,Criminal Injuries Compensation Authority,65.837,78.224,89.768,76.426,86.486,57.304,83.687,81.274,19.048,53.598,82.484,10.078,12.791
+2023,CRNCOM,Crown Commercial Service,62.382,77.41,79.926,81.062,86.452,57.569,80.204,74.866,41.223,43.147,93.295,7.357,17.83
+2023,CRNPRS,Crown Prosecution Service,67.097,77.404,90.559,75.963,77.501,65.582,78.19,72.213,30.125,52.227,61.22,6.557,10.764
+2023,CRTCOM,Charity Commission,64.694,77.222,86.111,80.062,84.498,50.221,81.944,74.557,42.915,53.656,81.055,5.854,13.415
+2023,CRTTRB,HM Courts and Tribunals Service,57.064,70.425,76.806,71.019,77.942,51.179,75.257,70.722,22.201,43.612,54.935,10.125,15.507
+2023,DEFEQP,Defence Equipment and Support,59.379,81.032,77.407,77.664,83.061,60.189,83.202,72.84,36.412,49.854,77.294,5.471,11.773
+2023,DEFRA,"Department for Environment, Food and Rural Affairs",61.092,77.494,76.749,76.677,84.163,57.454,81.872,71.023,21.277,49.637,80.405,7.772,18.361
+2023,DRVHST,Driver and Vehicle Standards Agency,52.99,67.217,68.75,78.645,78.301,47.451,72.351,73.638,15.316,34.169,70.331,10.697,15.587
+2023,DRVLIC,Driver and Vehicle Licensing Agency,53.752,67.268,77.263,79.881,82.624,55.356,76.382,75.947,22.583,44.378,67.251,10.4,15.613
+2023,DSCSCT,Disclosure Scotland,63.741,68.414,90.858,76.658,70.274,50.093,79.353,74.565,40.92,53.234,69.072,7.491,14.607
+2023,DSTL,Dstl,60.435,79.684,74.696,69.438,78.017,57.761,80.148,64.131,34.253,44.591,74.207,6.377,11.921
+2023,EDUCAT,Department for Education,62.648,79.101,80.297,80.398,87.289,59.998,82.994,75.689,37.519,51.039,85.087,5.572,13.976
+2023,EDUSCT,Education Scotland,57.802,77.2,66.667,71.81,83,48.694,75.417,70.778,53,43.088,79.365,6.689,13.712
+2023,ENGNET,Department for Energy Security and Net Zero,60.804,77.831,77.096,77.279,82.564,54.292,83.141,71.64,22.193,52.688,81.792,7.514,22.601
+2023,ESTYN,Estyn,67.087,78.59,85.897,79.487,83.476,45.726,78.632,71.311,45.869,55.805,78,5.983,12.821
+2023,EXPFIN,UK Export Finance,70.034,84.063,92.522,82.794,84.821,64.9,83.333,81.217,32.289,66.363,79.857,7.383,16.779
+2023,FCDSRV,FCDO Services,58.499,76.13,66.562,70.323,78.444,52.638,76.122,66.39,29.408,40.472,70.759,5.479,14.858
+2023,FDSTDS,Food Standards Agency,68.79,79.512,88.968,80.988,84.153,60.529,83.948,79.492,34.947,61.431,82.192,5.569,10.819
+2023,FDSTSC,Food Standards Scotland,71.708,84.453,88.664,82.49,87.179,67.24,84.109,84.615,49.663,61.971,89.17,4.858,10.121
+2023,FRCMDV,"Foreign, Commonwealth and Development Office",65.933,79.994,81.603,75.218,82.554,56.631,76.733,74.164,27.775,50.069,71.326,5.732,11.083
+2023,FRLDSC,Forestry and Land Scotland,62.836,81.303,79.586,73.559,78.483,50.138,77.908,71.834,35.862,44.548,62.825,5.021,10.46
+2023,GOVLEG,Government Legal Department,60.819,80.254,77.19,78.451,82.752,65.526,81.519,73.927,17.744,50.38,68.902,6.926,14.75
+2023,GVACTS,Government Actuary's Department,69.715,82.875,82.188,77.153,84.486,62.893,84.375,79.271,30.818,70.3,77.295,3.75,13.75
+2023,GVPRPT,Government Property Agency,64,82.394,87.324,81.931,84.977,59.527,82.257,67.864,44.053,57.851,103.398,9.39,15.023
+2023,HEALTH,Department of Health and Social Care,57.243,76.765,69.742,77.197,84.31,53.045,79.898,72.22,31.318,44.77,83.985,13.751,23.029
+2023,HELSEC,UK Health Security Agency,59.834,78.509,78.92,75.977,83.556,52.844,79.817,72.428,32.139,48.107,73.227,7.656,16.658
+2023,HELSFT,Health and Safety Executive,55.228,76.1,76.461,77.434,80.466,50.84,76.643,66.727,24.086,40.867,71.99,10.124,15.568
+2023,HMCPSI,HM CPS Inspectorate,62.6,70.4,78,58.667,68,52,61,80,41.333,48.444,96.154,12,40
+2023,HMRC,HM Revenue and Customs,56.379,70.701,83.388,77.721,81.852,56.519,79.076,73.982,30.811,46.329,63.968,7.737,11.01
+2023,HMTRES,HM Treasury,66.918,79.285,82.476,79.258,83.586,49.81,80.668,74.444,19.566,54.927,91.663,11.286,24.905
+2023,HOMEOF,Home Office,57.972,72.907,81.173,75.502,79.911,57.919,77.714,73.184,35.49,46.589,60.959,6.522,11.88
+2023,HYDROG,UK Hydrographic Office,67.438,82.973,79.11,74.466,86.856,58.694,84.209,76.757,37.939,52.745,77.49,4.821,10.012
+2023,INSOLV,The Insolvency Service,60.251,78.886,89.866,83.284,85.251,60.895,83.191,75.257,27.34,52.479,76.765,7.463,13.806
+2023,INTAUD,Government Internal Audit Agency,62.167,80.069,87.071,79.37,78.566,59.687,81.693,75.507,40.902,59.614,85.352,5.3,18.894
+2023,INTPRP,Intellectual Property Office,62.722,75.047,80.818,76.341,81.997,60.508,77.837,76.635,32.115,47.117,72.206,7.334,11.12
+2023,ISCFRS,HM Inspectorate of Constabulary and Fire and Rescue Services,76.372,86.193,93.807,83.384,87.615,60.359,87.271,83.624,53.211,71.789,82.576,4.587,16.514
+2023,JSTARM,Ministry of Justice Arm's Length and Other Bodies,65.652,78.362,87.119,78.195,80.586,52.499,79.167,76.72,27.976,58.028,73.862,10.415,20.466
+2023,LEGAID,Legal Aid Agency,70.226,82.639,92.082,84.343,88.856,66.683,87.203,84.832,30.398,66.303,86.622,5.387,11.753
+2023,LEVLUP,"Department for Levelling Up, Housing and Communities",62.026,78.906,78.162,80.823,85.272,61.301,83.663,75.541,26.172,55.037,90.119,7.555,20.842
+2023,LNDREG,HM Land Registry,61.927,72.293,80.655,80.007,86.165,59.058,81.193,75.577,34.227,41.632,71.516,5.464,9.018
+2023,MEDPRD,Medicines and Healthcare products Regulatory Agency,58.154,77.709,79.036,77.366,82.484,47.183,78.313,66.302,26.941,39.235,71.606,6.024,17.744
+2023,METOFF,Met Office,65.561,81.928,85.417,78.622,85.379,58.661,82.321,73.777,19.034,53.349,70.471,5.412,11.294
+2023,MINDEF,Ministry of Defence,63.196,77.856,81.43,72.277,79.656,53.739,77.287,70.167,29.971,42.199,58.662,6.579,11.704
+2023,MINJST,Ministry of Justice Headquarters,66.091,81.638,83.782,79.522,86.562,63.629,84.954,77.787,39.817,56.949,82.138,6.009,16.169
+2023,MRTCST,Maritime and Coastguard Agency,66.305,76.968,81.903,77.289,81.696,56.11,77.786,70.982,25.362,47.714,78.002,6.854,12.669
+2023,NATARC,The National Archives,66.57,76.201,76.773,74.676,81.388,42.201,80.664,73.12,25.172,50.598,73.199,6.897,19.31
+2023,NATCRM,National Crime Agency,57.371,74.316,79.861,71.838,79.298,45.529,73.756,61.815,21.023,37.98,59.914,7.748,14.521
+2023,NATINF,National Infrastructure Commission,66.25,74.872,97.5,79.688,78.333,39.375,81.875,82.083,33.333,67.222,85.106,12.5,47.5
+2023,NATSAV,National Savings and Investments,68.908,83.107,91.019,83.859,85.599,66.748,83.981,78.252,41.1,64.995,90.351,4.878,15.61
+2023,NTRCSC,National Records of Scotland,55.111,73.856,63.793,71.317,80.669,34.639,75.784,69.811,46.436,36.298,73.502,9.494,17.089
+2023,OFGEM,Office of Gas and Electricity Markets,59.331,78.404,82.515,76.283,85.291,50.758,84.025,73.186,17.231,50.098,84.058,7.651,21.158
+2023,OFPBGD,Office of the Public Guardian,64.012,70.761,86.119,77.216,76.808,55.481,77.368,77.939,26.622,51.117,76.41,8.52,15.172
+2023,OFQUAL,Office of Qualifications and Examinations Regulation,71.869,82.152,92.089,85.338,89.979,57.91,89.953,85.443,55.802,73.154,92.128,3.81,14.603
+2023,OFRLRD,Office of Rail and Road,63.684,82.557,85.082,83.01,84.262,51.093,80.738,77.322,34.426,58.811,82.21,7.566,16.447
+2023,OFSCCR,Office of the Scottish Charity Regulator,64.75,76,87.5,79.167,81.667,51.25,74.375,77.917,67.5,62.396,90.909,12.5,15
+2023,OFSTED,Ofsted,68.142,80.538,92.735,83.786,86.168,63.446,83.14,80.988,41.248,62.919,86.775,4.72,14.103
+2023,OFWAT,Water Regulation Services Authority (Ofwat),67.478,84.386,84.868,80.897,87.208,57.164,86.513,77.266,36.842,64.169,86.692,3.524,16.3
+2023,ONS,Office for National Statistics,63.621,73.385,78.381,77.401,84.835,53.975,83.437,75.319,30.112,47.853,71.034,7.617,16.626
+2023,PLNISP,Planning Inspectorate,67.078,85.555,89.775,82.862,79.942,66.19,84.099,76.112,27.008,56.177,63.969,2.094,7.504
+2023,PRBSRV,Probation Service,60.134,75.176,87.832,75.281,77.385,56.43,74.908,66.107,20.452,44.249,61.832,8.107,12.84
+2023,PRISON,HM Prison Service,57.897,69.47,74.605,61.831,69.884,48.649,65.932,64.537,28.574,40.748,26.864,8.105,11.8
+2023,PRPBHQ,HM Prison and Probation Service Headquarters,64.332,80.868,86.072,79.619,83.875,59.529,80.311,76.708,46.631,50.444,62.609,4.587,11.315
+2023,REGSCT,Registers of Scotland,64.537,76.72,88.252,80.626,83.742,53.007,84.818,83.094,48.738,50.735,76.818,2.564,7.358
+2023,REVSCT,Revenue Scotland,70.398,83.636,96.591,89.078,89.394,70.739,90.341,85.606,70.076,75.505,96.703,6.818,12.5
+2023,RURPAY,Rural Payments Agency,58.211,69.403,84.365,77.369,80.529,54.185,80.186,71.916,21.43,49.748,55.929,7.832,13.847
+2023,SCFRST,Scottish Forestry,65.212,82.876,86.269,76.166,83.938,45.337,82.427,72.884,31.261,50.345,84.649,2.632,13.684
+2023,SCITCH,"Department for Science, Innovation and Technology",60.255,77.423,71.103,75.845,82.982,50.369,81.905,70.496,23.572,53.577,77.265,10.649,27.221
+2023,SCSESC,Social Security Scotland,68.83,74.742,90.166,84.099,86.093,58.827,84.633,74.072,60.408,50.431,74.22,5.155,10.143
+2023,SCTCTR,Scottish Courts and Tribunals Service,63.941,74.092,86.632,71.843,77.548,60.703,74.951,76.381,32.226,49.094,67.363,4.684,10.706
+2023,SCTGVT,Scottish Government,64.609,79.848,82.069,80.156,84.576,58.735,83.875,75.159,55.799,49.503,74.618,2.808,7.084
+2023,SCTHUS,Scottish Housing Regulator,76.628,93.636,97.727,91.162,93.182,74.432,93.182,90.53,73.485,85.322,80,0,6.818
+2023,SCTPEN,Scottish Public Pensions Agency,54.604,68.399,72.776,67.398,73.072,49.288,72.094,62.776,51.839,31.091,71.32,10.469,16.968
+2023,SCTPRS,Scottish Prison Service,56.302,69.194,72.665,58.453,69.689,49.367,62.683,66.248,26.496,34.661,23.703,9.283,10.294
+2023,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",65.893,79.177,83.54,77.692,84.783,51.734,80.409,76.159,38.716,55.866,82.143,11.285,26.959
+2023,SRSFRD,Serious Fraud Office,60.023,77.834,84.101,75.755,81.139,47.005,78.341,73.786,16.513,44.091,71.499,9.767,23.953
+2023,STAWSC,Student Awards Agency Scotland,65.515,77.842,91.239,85.391,84.615,61.004,84.58,81.311,49.288,58.98,83.274,5.15,15.88
+2023,SUBDEL,Submarine Delivery Agency,63.772,81.935,85.982,78.501,82.535,61.929,82.401,70.812,38.186,53.852,90.36,5.938,13.539
+2023,TRNSCT,Transport Scotland,58.509,77.228,70.87,76.709,80.29,46.848,78.279,68.21,46.667,48.726,73.6,7.843,15.468
+2023,TRNSPT,Department for Transport,63.92,78.243,79.794,79.729,83.354,61.332,82.846,76.766,28.344,57.399,85.511,7.916,21.15
+2023,UKDMO,UK Debt Management Office,74.545,82.571,98.571,80.476,85.714,50.595,86.786,88.571,33.81,67.214,52.239,7.353,10.294
+2023,UKSPCE,UK Space Agency,64.525,80.377,86.415,77.61,82.197,52.936,78.585,68.805,24.621,52.973,80.793,10.606,22.348
+2023,UKSTAT,UK Statistics Authority,71.326,83.636,88.636,83.333,85.859,62.879,87.879,80.758,37.879,68.35,91.667,6.818,20.455
+2023,VALOFF,Valuation Office Agency,59.993,72.742,86.173,78.211,81.267,61.853,80.735,74.721,33.205,50.06,79.807,8.147,12.17
+2023,VEHCRT,Vehicle Certification Agency,58.169,74.432,63.784,69.595,81.351,46.622,78.784,68.739,25.181,48.093,77.083,9.392,15.47
+2023,VETMED,Veterinary Medicines Directorate,62.889,82.409,93.796,75.101,85.401,48.723,81.022,73.966,19.951,64.325,74.863,5.882,22.794
+2023,WLSGVT,Welsh Government,65.658,82.673,84.735,80.162,85.071,55.887,85.346,78.673,51.614,55.396,68.661,2.947,7.541
+2023,WLSREV,Welsh Revenue Authority,75.789,84.359,89.103,83.618,94.444,63.141,88.141,87.564,74.786,80.075,93.976,7.692,12.821
+2023,WLTPRK,Wilton Park,75,80.38,89.241,73.84,85.654,50.949,84.494,80.38,39.241,64.979,96.341,1.266,11.392
+2023,WRKPEN,Department for Work and Pensions,60.713,73.827,85.717,76.96,83.357,61.543,79.813,75.805,33.41,49.97,68.123,7.407,11.68
+2024,ACAS,Acas,63.174,74.001,84.951,78.04,79.559,52.368,78.821,73.793,21.917,47.993,66.823,7.334,12.835
+2024,ACTIBK,Accountant in Bankruptcy,66.325,77.349,78.313,79.669,83.133,57.731,81.426,81.727,52.61,61.161,69.167,4.878,4.878
+2024,ACTREN,Active Travel England,72.53,77.765,77.059,79.69,86.667,54.314,81.471,68.157,46.275,54.281,92.391,8.235,17.647
+2024,ANPHEL,Animal and Plant Health Agency,59.412,73.572,81.754,73.107,78.583,54.855,75.612,69.854,18.35,43.679,55.437,6.193,13.691
+2024,APPTCH,Institute for Apprenticeships and Technical Education,65.302,74.678,82.403,81.178,86.266,45.977,85.56,75.632,52.011,52.134,82.042,9.17,20.524
+2024,ATTGEN,Attorney General's Office,80.476,83.81,94.048,83.862,90.476,59.325,82.738,79.762,25.397,76.455,82.353,7.143,28.571
+2024,BLDDIG,Building Digital UK,65.307,76.331,91.367,80.825,83.213,58.663,81.115,77.746,33.933,61.856,96.528,8.273,27.698
+2024,BUSTRD,Department for Business and Trade,63.197,76.842,80.904,78.044,83.345,57.944,82.429,75.181,28.117,52.863,81.041,7.077,19.781
+2024,CABOFF,Cabinet Office,60.17,75.807,67.678,76.188,84.215,51.648,77.48,73.65,34.148,46.828,78.553,9.555,23.395
+2024,CEFAS,"Centre for Environment, Fisheries and Aquaculture Science",63.836,80.787,75.776,73.479,81.435,59.99,77.174,72.07,26.294,47.242,75.824,3.326,10.811
+2024,CLMDSP,"Department for Culture, Media and Sport",71.525,78.72,81.725,76.878,84.689,58.397,83.65,75.973,29.967,62.235,90.127,8.043,16.739
+2024,CMPHSE,Companies House,68.98,80.191,88.876,79.761,87.927,62.822,85.438,78.635,31.835,61.391,86.559,3.869,8.11
+2024,CMPMKT,Competition and Markets Authority,64.076,73.707,83.105,74.677,81.897,52.155,75.718,73.926,29.338,46.192,65.443,8.253,17.331
+2024,COPFSV,Crown Office and Procurator Fiscal Service,63.441,75.818,88.483,76.694,78.099,49.58,78.697,71.454,48.909,43.304,65.797,3.725,7.449
+2024,CRMINJ,Criminal Injuries Compensation Authority,67.647,79.641,91.48,86.005,91.629,64.499,86.323,85.755,13.154,56.452,70.347,6.757,17.117
+2024,CRNCOM,Crown Commercial Service,67.444,81.849,83.158,80.948,88.713,66.568,83.52,78.14,44.84,54.227,90.8,3.821,11.726
+2024,CRNPRS,Crown Prosecution Service,65.284,75.545,90.272,75.431,76.463,63.271,75.967,70.746,29.741,48.003,45.672,8.028,12.628
+2024,CRTCOM,Charity Commission,65.408,76.96,84.4,79.141,85.778,47.867,80.556,74.427,42.8,49.244,82.965,4.582,13.208
+2024,CRTTRB,HM Courts and Tribunals Service,57.372,69.932,77.808,71.13,79.007,51.128,75.64,72.7,17.357,44.576,48.342,9.559,15.504
+2024,DEFEQP,Defence Equipment and Support,56.589,77.412,73.224,76.446,82.916,54.196,81.012,71.344,33.763,43.586,70.607,6.198,12.609
+2024,DEFRA,"Department for Environment, Food and Rural Affairs",62.378,75.776,78.313,76.96,84.872,55.901,82.483,73.334,29.351,49.461,76.583,6.674,17.619
+2024,DRVHST,Driver and Vehicle Standards Agency,54.971,68.741,72.989,78.52,81.022,51.747,75.051,75.556,12.524,36.553,69.572,8.295,13.722
+2024,DRVLIC,Driver and Vehicle Licensing Agency,57.529,70.055,80.802,81.678,83.94,60.268,79.471,78.637,22.113,49.695,68.776,7.236,12.192
+2024,DSCSCT,Disclosure Scotland,63.133,69.401,95.041,75.918,74.38,50.379,76.86,74.022,52.893,54.867,64.706,4.545,12.397
+2024,DSTL,Dstl,58.194,76.667,69.183,69.548,78.56,51.969,78.289,64.114,33.102,37.721,68.54,5.81,12.9
+2024,EDUCAT,Department for Education,64.408,76.749,80.418,81.148,87.468,56.014,83.885,77.574,39.151,52.284,84.162,5.764,14.104
+2024,EDUSCT,Education Scotland,51.992,73.106,63.878,71.864,80.051,43.371,70.644,68.485,56.566,39.531,70.213,9.924,16.031
+2024,ENGNET,Department for Energy Security and Net Zero,67.449,78.659,85.735,78.635,84.491,53.831,85.126,74.33,34.722,58.97,83.884,4.793,17.47
+2024,ESTYN,Estyn,68.636,82.909,89.091,78.346,84.545,51.061,80.455,81.333,53.333,64.747,73.826,6.422,5.505
+2024,EXPFIN,UK Export Finance,71.224,84.002,94.266,83.266,86.85,67.106,83.945,82.244,34.327,67.138,73.524,4.828,15.172
+2024,FCDSRV,FCDO Services,58.813,76.451,70.821,71.217,79.624,54.359,76.342,67.415,31.094,40.59,68.565,5.755,12.744
+2024,FDSTDS,Food Standards Agency,70.136,79.538,89.869,83.042,85.131,62.207,85.172,81.337,30.773,60.965,79.481,5.902,11.393
+2024,FDSTSC,Food Standards Scotland,71.71,83.162,92.308,83.998,86.681,63.248,84.544,84.544,57.479,62.215,84.783,5.128,8.547
+2024,FRCMDV,"Foreign, Commonwealth and Development Office",65.337,78.338,81.564,74.28,81.457,55.723,75.387,74.548,26.349,47.237,71.214,6.516,11.357
+2024,FRLDSC,Forestry and Land Scotland,62.219,78.745,81.403,71.185,79,51.877,76.126,71.845,41.956,41.72,70.83,5.577,9.339
+2024,GOVLEG,Government Legal Department,63.739,79.644,77.415,78.197,83.855,66.167,81.974,76.429,23.397,49.751,71.717,5.406,13.497
+2024,GVACTS,Government Actuary's Department,68.382,81.882,79.706,77.383,83.137,62.647,84.118,80.667,34.118,66.348,82.126,6.471,12.353
+2024,GVPRPT,Government Property Agency,62.137,79.898,80.662,78.762,83.206,57.782,79.071,66.73,42.366,53.69,96.56,7.379,20.102
+2024,HEALTH,Department of Health and Social Care,62.458,78.154,76.809,79.38,86.177,57.105,82.412,75.681,35.165,50.735,83.476,7.028,17.861
+2024,HELSEC,UK Health Security Agency,58.59,75.57,78.397,76.182,84.062,51.382,78.835,72.12,28.194,44.757,66.299,8.107,17.039
+2024,HELSFT,Health and Safety Executive,57.876,75.256,79.592,79.239,82.414,51.954,78.414,68.564,34.09,41.002,70.221,8.702,13.541
+2024,HMCPSI,HM CPS Inspectorate,74.688,80,88.235,83.007,94.118,70.588,72.059,79.412,50,72.549,100,5.882,17.647
+2024,HMRC,HM Revenue and Customs,56.17,69.918,83.862,76.887,81.445,55.923,78.411,73.7,29.544,45.094,59.513,7.127,10.55
+2024,HMTRES,HM Treasury,68.812,79.644,83.304,79.54,83.762,52.283,81.117,74.253,24.981,54.374,86.341,9.234,24.839
+2024,HOMEOF,Home Office,58.885,71.209,81.436,76.145,80.377,56.836,76.877,73.325,33.703,45.78,64.225,6.502,11.85
+2024,HSCMLG,"Ministry of Housing, Communities and Local Government",63.772,76.462,76.49,80.101,85.588,60.56,83.643,76.261,31.424,56.437,86.596,8.027,20.318
+2024,HYDROG,UK Hydrographic Office,65.712,80.182,73.087,75.112,86.792,54.204,82.847,78.206,33.463,46.213,70.864,4.54,10.376
+2024,INSOLV,The Insolvency Service,58.657,79.128,89.714,80.096,84.776,60.352,82.671,75.819,17.077,52.603,69.596,6.789,15.096
+2024,INTAUD,Government Internal Audit Agency,58.797,77.373,84.028,78.495,78.935,54.958,78.241,74.221,35.924,51.797,85.545,7.692,19.347
+2024,INTPRP,Intellectual Property Office,65.712,76.344,82.778,76.52,83.472,62.358,79.618,77.946,41.199,52.156,77.233,5.842,9.712
+2024,ISCFRS,HM Inspectorate of Constabulary and Fire and Rescue Services,77.863,87.012,97.41,84.623,92.961,63.347,91.135,87.888,55.6,75.155,87.762,4,12
+2024,JSTARM,Ministry of Justice Arm's Length and Other Bodies,64.237,76.766,87.092,76.926,80.708,51.18,79.065,75.57,27.735,56.518,72.462,9.895,22.16
+2024,LEGAID,Legal Aid Agency,70.75,82.254,91.45,86.682,89.622,69.029,88.096,85.663,21.949,67.325,83.866,4.473,10.065
+2024,LNDREG,HM Land Registry,59.362,69.754,77.473,79.752,87.242,56.452,79.407,75.267,28.317,40.909,65.358,6.02,9.715
+2024,MEDPRD,Medicines and Healthcare products Regulatory Agency,59.25,78.726,78.142,74.024,82.981,47.349,78.346,68.739,26.919,41.507,62.779,6.816,17.654
+2024,METOFF,Met Office,68.821,82.849,85.253,79.968,86.698,61.717,82.675,75.143,23.582,54.707,71.152,4.123,10.028
+2024,MINDEF,Ministry of Defence,62.779,76.132,80.998,72.341,80.083,52.972,76.798,70.607,31.493,41.228,45.646,6.169,12.148
+2024,MINJST,Ministry of Justice Headquarters,66.864,80.036,82.455,79.645,86.469,63.601,84.919,78.51,37.248,56.092,77.196,5.774,13.994
+2024,MRTCST,Maritime and Coastguard Agency,66.921,77.115,79.072,77.68,83.616,53.988,78.309,72.025,25.321,44.032,70.833,4.983,14.723
+2024,NATARC,The National Archives,67.591,77.579,81.477,75.656,80.751,47.256,79.661,76.037,25.545,51.554,72.456,7.073,13.902
+2024,NATCRM,National Crime Agency,56.973,73.982,78.066,73.062,80.526,43.974,76.239,61.563,33.971,37.117,56.83,7.583,14.178
+2024,NATINF,National Infrastructure Commission,63.472,69.189,75.676,71.471,80.18,56.757,78.378,79.505,36.036,62.222,78.723,18.919,32.432
+2024,NATSAV,National Savings and Investments,65.636,76.909,85.227,76.774,84.167,59.735,78.409,71.47,34.545,57.904,89.069,7.306,21.918
+2024,NTRCSC,National Records of Scotland,56.714,73.574,66.064,69.48,82.796,42.068,74.294,69.679,50.134,39.006,58.314,8.097,14.575
+2024,OFGEM,Office of Gas and Electricity Markets,61.537,77.264,84.891,78.082,85.691,54.412,85.273,74.923,20.012,53.664,82.293,7.676,19.002
+2024,OFPBGD,Office of the Public Guardian,64.377,69.934,86.574,78.431,76.867,57.699,77.686,79.692,20.712,52.814,74.116,7.617,16.212
+2024,OFQUAL,Office of Qualifications and Examinations Regulation,70.547,79.829,91.563,83.593,89.2,61.033,88.162,85.462,52.648,73.499,88.43,6.25,14.063
+2024,OFRLRD,Office of Rail and Road,62.624,78.958,86.926,79.334,80.919,49.558,79.682,76.355,36.749,58.873,74.474,9.609,20.285
+2024,OFSCCR,Office of the Scottish Charity Regulator,66.818,81.212,92.424,72.727,90.909,55.303,76.515,88.384,73.737,63.973,80.488,6.061,15.152
+2024,OFSTED,Ofsted,64.074,76.547,90.344,82.015,85.448,57.734,81.343,77.025,37.625,57.416,79.573,5.082,14.617
+2024,OFWAT,Water Services Regulation Authority (Ofwat),66.355,84.933,87.833,81.745,88.5,58.083,88.306,79.311,40.778,62.505,83.565,3.02,18.121
+2024,ONS,Office for National Statistics,60.441,73.654,76.317,75.37,84.254,53.698,80.663,74.167,25.259,42.217,65.831,6.27,14.756
+2024,PLNISP,Planning Inspectorate,69.3,84.787,92.477,85.574,80.851,67.275,85.22,80.193,32.472,61.831,70.224,2.595,8.702
+2024,PRBSRV,Probation Service,59.736,74.493,88.076,75.252,78.152,55.972,74.787,67.578,18.878,44.077,54.908,7.285,13.589
+2024,PRISON,HM Prison Service,59.504,70.311,76.793,63.037,71.859,51.716,66.635,67.148,31.042,42.546,25.495,6.627,11.035
+2024,PRPBHQ,HM Prison and Probation Service Headquarters,65.165,80.698,87.225,78.448,84.321,60.449,79.88,77.264,49.811,51.953,57.584,3.758,8.677
+2024,REGSCT,Registers of Scotland,66.564,78.956,91.542,81.984,83.797,55.969,86.626,84.536,58.101,54.677,83.096,1.501,4.502
+2024,REVSCT,Revenue Scotland,70.625,85.455,93.75,86.995,92.424,73.295,91.856,86.742,71.212,78.157,97.778,5.682,15.909
+2024,RURPAY,Rural Payments Agency,59.309,69.186,80.014,77.163,81.585,55.389,80.365,71.982,26.671,48.483,47.267,6.82,14.142
+2024,SCFRST,Scottish Forestry,65.234,83.316,82.732,75.237,82.818,49.356,82.345,72.766,48.454,51.253,80.833,3.125,9.896
+2024,SCITCH,"Department for Science, Innovation and Technology",61.317,74.581,75.374,76.738,83.378,51.103,80.71,70.774,28.84,55.127,87.94,8.731,26.513
+2024,SCSESC,Social Security Scotland,65.277,72.428,87.916,81.329,84.759,53.967,81.156,74.313,63.788,45.129,60.994,4.955,11.251
+2024,SCTCTR,Scottish Courts and Tribunals Service,64.741,73.036,85.756,70.786,76.603,61.98,74.388,77.022,44.689,49.833,67.526,5.018,9.594
+2024,SCTGVT,Scottish Government,63.474,78.432,81.354,79.572,84.552,56.305,83.583,74.928,59.657,48.399,70.152,3.193,7.322
+2024,SCTHUS,Scottish Housing Regulator,80.444,94.783,97.826,95.592,97.826,76.63,94.565,95.725,79.71,90.338,80.702,0,2.174
+2024,SCTPEN,Scottish Public Pensions Agency,55.051,68.007,74.493,70.904,76.158,48.136,72.514,65.311,59.209,34.105,74.811,7.823,11.565
+2024,SCTPRS,Scottish Prison Service,57.788,68.447,73.929,59.958,71.243,51.427,64.221,67.427,45.508,35.677,15.992,8.987,8.228
+2024,SCWLNI,"Scotland, Wales and Northern Ireland Offices, and the Office of the Advocate General",68.584,79.431,80.427,77.056,85.291,55.427,80.783,75.682,37.841,56.92,77.839,13.571,26.429
+2024,SRSFRD,Serious Fraud Office,63.904,77.286,90.342,74.973,79.87,50.815,78.28,75.526,21.027,56.938,61.411,7.598,22.794
+2024,STAWSC,Student Awards Agency Scotland,62.565,74.653,87.5,82.318,82.993,51.786,79.719,78.765,51.692,51.337,70.609,9.645,13.198
+2024,SUBDEL,Submarine Delivery Agency,62.997,79.981,84.192,76.411,82.801,62.814,80.15,70.145,41.563,51.29,85.508,6.189,12.11
+2024,TRNSCT,Transport Scotland,60.508,78.09,76.073,77.303,82.833,51.466,78.433,73.441,54.578,51.744,71.914,6.867,12.017
+2024,TRNSPT,Department for Transport,60.884,75.547,79.365,78.985,83.255,57.94,80.212,76.046,29.043,48.724,80.438,9.723,24.733
+2024,UKDMO,UK Debt Management Office,77.135,83.681,96.154,85.714,85.348,55.22,88.462,87.179,34.066,69.353,67.91,3.297,5.495
+2024,UKSPCE,UK Space Agency,70.648,79.176,82.418,76.842,84.615,52.106,80.8,71.673,27.717,60.263,76.685,8.059,20.513
+2024,UKSTAT,UK Statistics Authority,72.093,86.512,90.698,82.171,84.496,65.116,86.047,84.884,48.837,79.328,97.727,6.977,25.581
+2024,VALOFF,Valuation Office Agency,64.298,76.643,88.718,80.633,82.032,65.278,84.725,77.721,37.491,55.213,75.775,4.416,9.175
+2024,VEHCRT,Vehicle Certification Agency,59.538,72.716,69.036,70.636,78.173,46.997,74.873,67.8,26.142,45.888,84.188,4.615,13.333
+2024,VETMED,Veterinary Medicines Directorate,64.071,81.135,90.071,78.881,84.397,53.546,81.028,77.541,27.619,63.199,77.049,5,15.714
+2024,WLSGVT,Welsh Government,66.642,82.308,83.244,80.588,86.27,59.603,85.986,79.936,56.891,57.077,66.494,3.017,6.058
+2024,WLSREV,Welsh Revenue Authority,75.833,85.641,88.462,86.467,92.735,63.462,90.064,86.966,82.051,71.652,85.714,2.564,8.974
+2024,WLTPRK,Wilton Park,76.41,82.785,92.405,80.186,89.03,56.54,86.392,87.089,35.021,69.761,91.86,1.266,11.392
+2024,WRKPEN,Department for Work and Pensions,62.228,74.353,86.539,78.611,84.006,63,81.393,77.557,29.787,52.138,65.125,6.303,11.093
