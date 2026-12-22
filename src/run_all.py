@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import analysis_drivers
 import analysis_measurement
 import analysis_nonresponse
+import analysis_public
 import analysis_scores
 import analysis_text
 import analysis_turnover
@@ -59,7 +60,8 @@ reproduced from the code in this repository
 > The survey, the answers and the comments are synthetic, generated with a fixed seed by
 > `src/generate_survey.py`. No real employee ever wrote any of this. What is meant to be
 > judged is the method: how participation is checked before results are quoted, how drivers
-> are separated from noise, and how free text is scored before it is believed.
+> are separated from noise, and how free text is scored before it is believed. Section 7 is the
+> exception: it runs on real published results, the UK Civil Service People Survey.
 
 ---
 
@@ -143,6 +145,9 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
                          ("measurement", analysis_measurement)):
         sections.append(module.run())
         print(f"     - {name}")
+    if not PRIVATE_MODE:              # compares the demo company with a published survey: no place in a client's report
+        sections.append(analysis_public.run())
+        print("     - the same claims on a real survey")
 
     print("\n3/4  writing the read-out")
     REPORT.parent.mkdir(parents=True, exist_ok=True)

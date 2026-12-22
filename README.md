@@ -18,7 +18,7 @@
 </p>
 
 <!-- portfolio-status:start · generated from d0m3n1c0x.github.io/map/portfolio.json by tools/map.py; edit there, not here -->
-> **Status: synthetic demo.** The pipeline rebuilds from its seed and 286 workbook figures match Python. The answers are generated, so the effects it finds are not evidence about real teams. Last checked: 21 December 2026.
+> **Status: synthetic demo.** The pipeline rebuilds from its seed and 286 workbook figures match Python. The answers are generated, so the effects it finds are not evidence about real teams; four of them are [compared with a published real survey](#and-on-a-real-survey). Last checked: 22 December 2026.
 <!-- portfolio-status:end -->
 
 ## Why this matters
@@ -28,12 +28,14 @@ read-outs stop at a table of scores. This one answers what an HR director needs 
 people who answered speak for those who did not, which dimensions move engagement and how sure the order
 is, whether low-scoring teams lose more people, whether last year's action plan worked against a
 comparison group, and whether the questionnaire measures what it claims. Each answer is checked against
-what the generator planted, so the method is judged and not only shown. A separate local-only workflow
-runs the same read-out on a real export; it is an analysis tool, not a hosted HR service.
+what the generator planted, so the method is judged and not only shown. Then four of the findings are put to
+[a real survey](#and-on-a-real-survey): sixteen years of the UK Civil Service People Survey. A separate
+local-only workflow runs the same read-out on a real export; it is an analysis tool, not a hosted HR service.
 
 > **Synthetic data.** The survey, the answers and the comments are generated with a fixed
 > seed by [`src/generate_survey.py`](src/generate_survey.py). No real employee wrote any of
-> this. What is meant to be judged is the method.
+> this. What is meant to be judged is the method. The one exception is section 7 of the read-out, which uses
+> published results of a real survey ([`data/public/csps/`](data/public/csps/)).
 >
 > **One company.** The 3,483 people invited are Velatura's, the fictional group the portfolio shares: everyone in
 > post on 4 May 2026 in the frozen employee file and org chart of
@@ -249,6 +251,27 @@ check against what the generator knows each scale really measures
 
 ![Scale distinctness](reports/figures/10_scale_distinctness.svg)
 
+## And on a real survey?
+
+Synthetic data can grade a method; it cannot show that real surveys behave this way. So
+[section 7 of the read-out](reports/survey_report.md#7-do-these-findings-hold-in-a-real-survey) puts four findings to
+the UK Civil Service People Survey: 1,601 published results from 172 departments and agencies, 2009 to 2024, every
+row checked against the government's own files.
+
+| Finding | Here | In the real survey |
+|---|---|---|
+| Where fewer people answer, those who do are less engaged | correlation 0.39 | **holds**: 0.36 to 0.54, in each of 12 years |
+| Pay scores low and moves engagement little | 3% of the explained variance | **holds**: 3%, last of nine themes |
+| The manager is the first driver | 33%, first of eight | **does not hold between organisations**: 7%, eighth of nine; the work and the leadership lead |
+| Low engagement goes with leaving | 15.2% against 6.8% resigned | **holds for changes**: when an organisation's engagement falls, more of its people want to go (correlation -0.72); the level alone says little |
+| The worst scorers rise with nothing done | +2.3 points | **holds**: +2.3 a year later, 1.3 more than everyone else, in 15 years of 15 |
+
+The disagreement is the useful line: a driver ranking belongs to the survey, and to the unit, it came from.
+Published tables have no individual answers, so the questionnaire checks and the text pipeline are not tested on
+real data here, and the read-out says so.
+
+![Change in engagement against change in wanting to leave](reports/figures/12_real_leaving.svg)
+
 ## The part most survey projects skip: scoring the text pipeline
 
 Themes come from a keyword lexicon and sentiment from a word list with negation handling —
@@ -314,14 +337,17 @@ correlation matrix.
 │   ├── analysis_drivers.py       module 2 - key driver analysis
 │   ├── analysis_text.py          module 3 - free text, scored before it is believed
 │   ├── analysis_measurement.py   module 6 - reliability, structure, invariance, team reliability, a pulse
+│   ├── analysis_public.py        module 7 - four findings put to a real survey
+│   ├── fetch_csps.py             builds and checks the real-survey snapshot (by hand; the pipeline is offline)
 │   ├── build_dashboard.py        payload + HTML + JS for the dashboard
 │   ├── build_briefings.py        one printable page per team: deliverables/manager_briefings.html
 │   ├── run_all.py                synthetic demo pipeline
 │   └── local_run.py              validated local CSV workflow
-├── data/                         generated CSVs + data dictionary; source/ = Velatura, copied from hr-people-analytics
+├── data/                         generated CSVs + data dictionary; source/ = Velatura, copied from hr-people-analytics;
+│                                 public/ = the UK Civil Service People Survey, published results
 └── reports/
     ├── survey_report.md          the written read-out
-    └── figures/                  10 SVG charts
+    └── figures/                  12 SVG charts
 ```
 
 Four tables: the invite list with every answer, the free-text verbatims, the team roster and

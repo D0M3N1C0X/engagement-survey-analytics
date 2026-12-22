@@ -9,7 +9,8 @@ reproduced from the code in this repository
 > The survey, the answers and the comments are synthetic, generated with a fixed seed by
 > `src/generate_survey.py`. No real employee ever wrote any of this. What is meant to be
 > judged is the method: how participation is checked before results are quoted, how drivers
-> are separated from noise, and how free text is scored before it is believed.
+> are separated from noise, and how free text is scored before it is believed. Section 7 is the
+> exception: it runs on real published results, the UK Civil Service People Survey.
 
 ---
 
@@ -411,6 +412,83 @@ Between annual surveys most organisations run a short pulse. The rule: the best 
 Pulse items: Manager Support: mgr_01 ('My manager gives me feedback that helps me improve'), mgr_03 ('My manager is available when I need support'); Career Growth: grw_01 ('I can see a realistic path to progress here'); Recognition: rec_01 ('Good work is recognised in my team'), rec_02 ('I receive recognition beyond my direct manager'); Workload & Wellbeing: wlb_03 ('My team has enough people to do the work'); Leadership & Direction: ldr_02 ('Senior leaders communicate openly and honestly'); Pay & Benefits: pay_01 ('I am paid fairly for the work I do'); Inclusion & Belonging: inc_03 ('People here are treated fairly regardless of background'); Tools & Process: tls_01 ('I have the tools I need to do my job well'); engagement: eng_02 ('I would go beyond what is expected to help this company succeed'), eng_01 ('I am proud to work here').
 
 The pulse keeps the story: the driver ranking correlates 0.93 with the full survey's and the top three are the same. What it gives up is precision on single dimensions measured by one question, which is why it is for tracking between annual surveys, not for replacing them, and why a team's pulse score needs more respondents than its annual score to mean the same.
+
+
+## 7. Do these findings hold in a real survey?
+
+Everything above runs on synthetic answers: the truth is known, so the method can be graded, but the patterns are there because they were planted. This section takes four of them to a survey nobody here designed. The **UK Civil Service People Survey** publishes its results by organisation every year: **1,601 results from 172 departments and agencies, 2009 to 2024**, with an engagement index, nine themes, the response rate and, since 2019, whether people want to leave.
+
+Two differences to keep in mind. The unit is an organisation, not a person or a team. And its engagement index is an average on a 0-100 scale, not a share of favourable answers, so its level does not compare with the 57% of section 1; the patterns do.
+
+| Claim in this read-out | Velatura (synthetic) | UK Civil Service (real) | Holds? |
+| :--- | :--- | :--- | :--- |
+| Where fewer people answer, those who do are less engaged (section 1) | correlation 0.39 across teams | 0.36 to 0.54, every one of 12 years | **Yes** |
+| Pay scores low but moves engagement little (section 2) | 3% of explained variance | 3%, last of nine | **Yes** |
+| The manager is the first driver (section 2) | 33%, first of eight | 7%, 8th of nine | **Not between organisations** |
+| Low engagement goes with people leaving (section 4) | resignations, team by team | intention to leave: weak on levels, strong on changes | **Yes, for changes** |
+| The lowest scorers rise with nothing done (section 5) | +2.3 points on Manager Support | +2.3 on My manager, +1.3 more than everyone else | **Yes** |
+
+### Silence and disengagement travel together, every year
+
+In each of the 12 surveys that publish a response rate, organisations where fewer people answer score lower among those who did: the correlation runs from 0.36 to 0.54. In 2024 the third that answered least averages 61 on the engagement index, the third that answered most 68. Size may be part of it, if small organisations both answer more and score higher; the file gives no headcounts to separate the two. It is still the pattern a weighting on HRIS fields cannot see, and the reason to quote engagement as a range.
+
+### What separates engaged organisations: not pay, and not the line manager
+
+![Drivers in a real survey](figures/11_real_drivers.svg)
+
+| Theme | Impact | 90% bootstrap range | Rank range | Correlation | Score in 2024 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| My work | **19%** | 16%-22% | 1-3 | 0.77 | 78 |
+| Leadership and managing change | **18%** | 16%-20% | 1-2 | 0.83 | 54 |
+| Objectives and purpose | **13%** | 10%-15% | 2-7 | 0.68 | 83 |
+| Inclusion and fair treatment | **12%** | 11%-13% | 3-5 | 0.77 | 81 |
+| Resources and workload | **11%** | 10%-13% | 3-6 | 0.72 | 76 |
+| Learning and development | **10%** | 8%-11% | 3-8 | 0.68 | 57 |
+| My team | **8%** | 6%-9% | 5-8 | 0.64 | 84 |
+| My manager | **7%** | 6%-8% | 6-9 | 0.67 | 78 |
+| Pay and benefits | **3%** | 2%-5% | 8-9 | 0.39 | 37 |
+
+The same method as section 2, organisations resampled with all their years; the nine themes explain 80% of the differences between organisations. **My work** (19%) and **Leadership and managing change** (18%) lead. **Pay and benefits is last at 3%**: the finding that is hardest to present in section 2, and there true by construction, shows up in a real survey, where pay is last in 15 of the 16 years taken one at a time.
+
+**The manager is where the two disagree**: 33% and first in Velatura, 7% and 8th here. The likeliest reason is the unit. Good and poor managers sit side by side in every organisation, so they average out between organisations, while leadership and the work itself do not. This file cannot test that, because it has no teams in it. The practical reading: look for the manager's effect between teams, and for leadership's between organisations. And a driver ranking belongs to the survey it came from; do not import one, this one included.
+
+### Who wants to leave: watch the change, not the level
+
+![Change in engagement against change in wanting to leave](figures/12_real_leaving.svg)
+
+| Organisations by engagement, within each year | Results | Engagement index | Want to leave within a year |
+| :--- | ---: | ---: | ---: |
+| Lowest quarter | 158 | 57 | 24.8% |
+| Second | 154 | 63 | 22.9% |
+| Third | 157 | 66 | 21.1% |
+| Highest quarter | 152 | 72 | 19.0% |
+
+On levels the link is there but weak: from 24.8% wanting to leave in the lowest quarter to 19.0% in the highest, with a correlation between -0.16 and -0.51 depending on the year. A place can be enjoyable and still be one people pass through.
+
+**On changes it is strong.** Following each organisation from one year to the next (501 changes), those whose engagement fell are those where more people started wanting to go: correlation **-0.72** (95% interval -0.78 to -0.64). Each point of engagement lost goes with 1.3 points more (1.0 to 1.5); without the 5 changes of 10 points or more, 1.1. Comparing an organisation with itself removes what is permanently different about it, its pay, its location, its trade.
+
+These are intentions, not resignations, and the same people answer both questions in the same sitting, which makes them move together more than engagement and actual exits would. It supports watching a team's trend; it does not size the exits.
+
+### The worst scorers improve on their own
+
+Each year, take the third of organisations lowest on one theme and look at them again a year later, 1,420 pairs over 15 years:
+
+| Picked on | Third | Distance from average | Change a year later | Less everyone's change | 95% interval |
+| :--- | :--- | ---: | ---: | ---: | ---: |
+| My manager | Lowest | -6.4 | +2.3 | **+1.3** | +0.9 to +1.7 |
+| My manager | Highest | +5.9 | -0.1 | **-1.2** | -1.5 to -0.8 |
+| Engagement index | Lowest | -7.5 | +1.4 | **+1.0** | +0.8 to +1.3 |
+| Engagement index | Highest | +7.4 | -0.5 | **-0.9** | -1.1 to -0.6 |
+
+The lowest third on My manager rose **+2.3 points** a year later. Had one programme run in all of them, a before-and-after would have credited it. +1.0 is what the average organisation gained; the other **+1.3** is the rebound, and it appeared in 15 of 15 years. The mirror image gives it away: the highest third fell back by a similar -1.2, and nobody runs a programme to lower scores. On engagement it is +1.0 and -0.9.
+
+It is about 19% of the distance from the average: most organisations have hundreds or thousands of respondents, so little of a low score is luck. Teams have a dozen, and more of theirs is. Some organisations may have acted on their scores, so the rebound need not be all luck either; that is the reason for a comparison group, and no published table can stand in for one.
+
+### What this check cannot say
+
+The file has no individual answers, so the checks of section 6 (reliability, structure, translation) and the free text of section 3 are not tested on real data. Organisations are counted equally, whatever their size, because headcounts are not in the file. Mergers and renamings change what an organisation is between surveys. And one public service in one country is one case, not a benchmark for a private company.
+
+*Source: Civil Service People Survey, Cabinet Office, © Crown copyright, Open Government Licence v3.0; harmonised by M. Kerlogue (CC BY 4.0). All 1,601 rows were checked against the government's own files ([`data/public/csps`](../data/public/csps/)).*
 
 ---
 
