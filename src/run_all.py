@@ -29,7 +29,9 @@ import analysis_waves
 import build_brief
 import build_briefings
 import build_dashboard
+import comment_themes
 import generate_survey
+import survey_followup
 import tool_reference
 from surveylib import FIELD_WINDOW, MIN_GROUP, OUTPUT, PRIVATE_MODE, SURVEY_NAME, md_text
 
@@ -175,6 +177,8 @@ def run_pipeline(generate_synthetic: bool = True, write_dashboard: bool = True) 
         build_dashboard.main()
     if not PRIVATE_MODE:
         print(f"     tests/fixtures/tool_vectors.json ({tool_reference.write_vectors()} cases for the browser tool)")
+        print(f"     tests/fixtures/followup_vectors.json ({survey_followup.write_vectors()} cases)")
+        print(f"     tests/fixtures/comment_vectors.json ({comment_themes.write_vectors()} comments)")
     else:
         print("\n4/4  dashboard skipped")
 

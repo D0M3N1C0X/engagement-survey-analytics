@@ -100,6 +100,7 @@ function check() {
   const { S, t } = A, out = [], add = (level, text, more = "") => out.push({ level, text, more }), list = (xs, n = 6) => xs.slice(0, n).join(", ") + (xs.length > n ? ` ${t("andMore", { n: A.n(xs.length - n) })}` : "");
   const c = columnsOf(S.now, { ...S.roles.now });
   if (!A.sets().outcome.length) add("stop", t("k_outcome"));
+  else if (A.res().engagement.score == null) add("stop", t("k_few", { m: A.MIN }));
   if (!A.sets().dims.length) add("look", t("k_dims"));
   if (!S.roles.now.team) add("look", t("k_team"));
   for (const h of S.now.headers.filter((x) => PERSONAL.test(normalise(x)))) add("look", t("k_personal", { d: h }));
@@ -113,7 +114,8 @@ function check() {
   const groups = new Set(A.rows().map((r) => r.group)), hidden = groups.size - A.shown().size;
   if (S.roles.now.team && hidden) add("ok", t("k_hidden", { n: A.n(hidden), m: A.MIN }));
   if (S.before) {
-    const p = A.pair();
+    const p = A.pair(), answersOf = (rows) => JSON.stringify(rows.map((r) => [r.group, Object.values(r.items)]));
+    if (S.now.rows.length === S.before.rows.length && !p.missing.length && answersOf(p.first) === answersOf(p.second)) add("look", t("k_same"));
     if (!p.sets.length) add("look", t("k_nothing"));
     else if (p.missing.length) add("look", t("k_missing", { q: list(p.missing) }));
     if (!p.both.length) add("look", t("k_noteams"));

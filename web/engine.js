@@ -116,14 +116,14 @@ export function analyse(rows, dims, outcome) {
   const scored = (items) => {
     const vals = [], clus = [];
     for (const r of resp) { const s = share(answers(r, items)); if (s != null) { vals.push(s); clus.push(r.group); } }
-    return [vals, clus];
+    return vals.length >= MIN_GROUP ? [vals, clus] : [[], []];          // nor a company figure from four people
   };
   const [ev, ec] = scored(outcome);
   out.engagement = { score: ev.length ? mean(ev) : null, people: ev.length, ci: bootstrap(ev, ec) };
   out.dimensions = dims.map(([d, items]) => { const [v, c] = scored(items); return { dimension: d, score: v.length ? mean(v) : null, people: v.length, ci: bootstrap(v, c) }; });
   const rated = resp.map((r) => r.enps).filter((e) => e != null);
   out.enps = null;
-  if (rated.length) {
+  if (rated.length >= MIN_GROUP) {
     const pro = rated.filter((e) => e >= 9).length, det = rated.filter((e) => e <= 6).length;
     out.enps = { score: (pro - det) / rated.length * 100, rated: rated.length, promoters: pro, detractors: det };
   }

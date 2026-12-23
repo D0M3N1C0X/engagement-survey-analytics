@@ -72,17 +72,28 @@ does not make a real-data HTML file anonymous or prevent access to its embedded 
 
 ## Try it on your own survey
 
-**[The survey check](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/)** runs the core of this
-read-out on any survey export, in the browser: load the answers (one row per person, a team column, questions
-scored 1 to 5) and, optionally, the questionnaire. You get each dimension's favourable score with a
-team-clustered bootstrap interval, the eNPS, what drives engagement (Johnson's relative weights, only with 50
-complete respondents in five or more teams) and results by team, with every team under five respondents
-hidden, not even its count shown. Results export to Excel; the file never leaves the computer.
+**[Employee survey](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/)** follows a company from one survey
+to the next, in the browser, in English or Italian. Load the answers in Excel or CSV, one row per person; the file never
+leaves the computer.
 
-Its engine, [`web/engine.js`](web/engine.js), is checked on every change against
-[`src/tool_reference.py`](src/tool_reference.py) on this repository's data and 25 random surveys: 3,852 values
-agree. Building that check found a real bug in the read-out's loader: an eNPS of 0, the strongest detractor,
-was read as no answer. It is fixed.
+| Section | What it answers |
+|---|---|
+| **Data** | Which question belongs to which topic, which are worded the other way round, and what looks wrong in the file |
+| **Results** | Scores with intervals, eNPS, and where acting would matter most (Johnson's relative weights) |
+| **Teams** | Which teams are far from the company beyond chance, with a page for each manager |
+| **Comments** | What people wrote in English, Italian, Polish, German and Spanish, by theme and tone; you can add your own themes |
+| **Compare** | What moved since the previous survey, and what chance alone could explain |
+| **Plans** | Draws which teams start now and which wait, says how small an effect the next survey could see, then **tells whether the plan worked** against the teams that waited |
+| **Documents** | A Word note for management, an Excel workbook, one Word page per team |
+
+No figure comes from fewer than five answers, and when hiding one team would let you work it out from the total, a second
+is hidden too. The work can be saved in one file encrypted with your password.
+
+Every calculation has a twin in Python and CI compares the two on this repository's data and on random surveys:
+[`src/tool_reference.py`](src/tool_reference.py) for the scores (3,782 values), [`src/survey_followup.py`](src/survey_followup.py)
+for the comparison and the plans (9,276), [`src/comment_themes.py`](src/comment_themes.py) for 1,147 comments. How often
+the method cries wolf, and where it is weak, is in [the methodology](docs/methodology.md#11-the-browser-tool-two-surveys-the-plans-five-languages-web).
+It has been tried on invented files only, not yet on a real company's.
 
 ## The workbook
 
@@ -338,6 +349,9 @@ correlation matrix.
 │   ├── analysis_text.py          module 3 - free text, scored before it is believed
 │   ├── analysis_measurement.py   module 6 - reliability, structure, invariance, team reliability, a pulse
 │   ├── analysis_public.py        module 7 - four findings put to a real survey
+│   ├── tool_reference.py         the browser tool's scores, checked against web/engine.js
+│   ├── survey_followup.py        two surveys and the action plans, checked against web/followup.js
+│   ├── comment_themes.py         comments in five languages, checked against web/comments.js
 │   ├── fetch_csps.py             builds and checks the real-survey snapshot (by hand; the pipeline is offline)
 │   ├── build_dashboard.py        payload + HTML + JS for the dashboard
 │   ├── build_briefings.py        one printable page per team: deliverables/manager_briefings.html
@@ -345,6 +359,8 @@ correlation matrix.
 │   └── local_run.py              validated local CSV workflow
 ├── data/                         generated CSVs + data dictionary; source/ = Velatura, copied from hr-people-analytics;
 │                                 public/ = the UK Civil Service People Survey, published results
+├── web/                          the Employee survey tool: no libraries, nothing sent anywhere
+├── tools/build_site.py           assembles the published site, tool and samples included
 └── reports/
     ├── survey_report.md          the written read-out
     └── figures/                  12 SVG charts
@@ -370,7 +386,13 @@ python3 -m unittest discover -s tests
 
 runs the tests, also with no packages: bootstrap reproducibility, respondent-level scoring,
 local CSV validation, the hand-written statistics against known values and their defining
-properties, and every figure in the findings above against the read-out.
+properties, and every figure in the findings above against the read-out. The browser tool has its own:
+
+```bash
+for f in tests/js/check_*.mjs; do node "$f"; done      # the same figures as Python
+npm ci && npx playwright install chromium
+python3 tools/build_site.py && npm run test:e2e         # the page in a real browser
+```
 
 To publish the dashboard as a live page, enable GitHub Pages with "GitHub Actions" as the
 source; [`.github/workflows/pages.yml`](.github/workflows/pages.yml) deploys it on every

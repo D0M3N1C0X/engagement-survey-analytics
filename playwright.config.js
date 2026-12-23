@@ -9,7 +9,7 @@ export default defineConfig({
   reporter: "list",
   outputDir: "test-results/playwright",
   use: {
-    baseURL: "http://127.0.0.1:4173",
+    baseURL: "http://127.0.0.1:4173/tool/",
     browserName: "chromium",
     headless: true,
     trace: "retain-on-failure",
@@ -17,8 +17,8 @@ export default defineConfig({
     video: "off"
   },
   webServer: {
-    command: "python3 -m http.server 4173 --bind 127.0.0.1 --directory web",
-    url: "http://127.0.0.1:4173/index.html",
+    command: "python3 -m http.server 4173 --bind 127.0.0.1 --directory site",
+    url: "http://127.0.0.1:4173/tool/index.html",
     reuseExistingServer: !process.env.CI,
     timeout: 30_000,
     stdout: "pipe",

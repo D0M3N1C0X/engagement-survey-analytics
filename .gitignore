@@ -7,5 +7,6 @@ venv/
 .preview.html
 dashboard.fragment.html
 node_modules/
+pw.local.config.js
 site/
 test-results/

@@ -2,8 +2,8 @@
 
 I team scelti per un punteggio basso migliorano alla survey successiva anche senza fare nulla: una parte del
 punteggio basso era sfortuna, e la sfortuna non si ripete. Un confronto prima-dopo attribuisce questo rimbalzo al
-piano. Nell'esempio a due rilevazioni del report il prima-dopo indicava +15 punti dove l'effetto vero del piano era
-+8. L'unica difesa è un gruppo di confronto di team ammissibili che non hanno ancora iniziato. Questo modulo decide
+piano. Nell'esempio a due rilevazioni del report il prima-dopo indicava +9 punti, ma i team in attesa
+erano saliti di 2 da soli. L'unica difesa è un gruppo di confronto di team ammissibili che non hanno ancora iniziato. Questo modulo decide
 quali sono, **prima** che parta qualsiasi piano.
 
 ## 1. Quali piani si valutano

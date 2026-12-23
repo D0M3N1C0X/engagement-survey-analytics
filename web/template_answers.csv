@@ -1,0 +1,5 @@
+response_id,team,country,responded,enps,mgr_1,mgr_2,growth_1,growth_2,engagement_1,engagement_2
+P001,Sales North,IT,1,8,4,5,3,4,4,5
+P002,Sales North,IT,1,6,3,4,2,3,3,3
+P003,Warehouse,PL,0,,,,,,,
+P004,Warehouse,PL,1,9,5,4,4,4,5,4

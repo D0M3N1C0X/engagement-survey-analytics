@@ -33,7 +33,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
 
       - name: Run the full pipeline (nothing to install)
-        run: python3 src/run_all.py
+        run: python3 tools/build_lexicon.py && python3 src/run_all.py
 
       - name: Tests (standard library only)
         run: python3 -m unittest discover -s tests -v
@@ -41,12 +41,18 @@ jobs:
       - name: The browser tool's engine gives Python's answers
         run: node tests/js/check_engine.mjs
 
+      - name: The comparison of two surveys gives Python's answers
+        run: node tests/js/check_followup.mjs
+
+      - name: The comments are read as Python reads them
+        run: node tests/js/check_comments.mjs
+
       - name: The browser tool reads files as Excel saves them
         run: node tests/js/check_table.mjs
 
       - name: Check the outputs are reproducible from the seed
         run: |
-          git diff --exit-code --stat -- data reports dashboard.html deliverables/brief.html \
+          git diff --exit-code --stat -- data reports dashboard.html deliverables/brief.html tests/fixtures web/lexicon.json \
             || (echo "::error::Regenerating changed a committed output - the pipeline is not deterministic" && exit 1)
 
       - name: Publish the read-out and dashboard as a build artifact
@@ -57,6 +63,30 @@ jobs:
           path: |
             reports/
             dashboard.html
+
+  browser:
+    # The Employee survey tool in a real browser, on the published site and on invented files.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: python3 tools/build_site.py
+      - run: npm run test:e2e
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: playwright-test-results
+          path: test-results/
+          if-no-files-found: ignore
+          retention-days: 7
 
   workbook:
     # The Excel twin: rebuilt from the data, compared with the committed file, recalculated by LibreOffice,

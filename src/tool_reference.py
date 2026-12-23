@@ -105,7 +105,7 @@ def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) ->
             if s is not None:
                 vals.append(s)
                 clus.append(r["group"])
-        return vals, clus
+        return (vals, clus) if len(vals) >= MIN_GROUP else ([], [])          # nor a company figure from four people
 
     vals, clus = scored(outcome)
     out["engagement"] = {"score": mean(vals) if vals else None, "people": len(vals), "ci": bootstrap(vals, clus)}
@@ -116,7 +116,7 @@ def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) ->
                                   "ci": bootstrap(v, c)})
     rated = [r["enps"] for r in resp if r.get("enps") is not None]
     out["enps"] = None
-    if rated:
+    if len(rated) >= MIN_GROUP:
         pro, det = sum(1 for e in rated if e >= 9), sum(1 for e in rated if e <= 6)
         out["enps"] = {"score": (pro - det) / len(rated) * 100, "rated": len(rated), "promoters": pro, "detractors": det}
 

@@ -3,7 +3,30 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
-## Unreleased: four findings put to a real survey
+## [3.0.0] - Unreleased: from one survey to the next
+
+**The browser tool becomes a product: Employee survey.** Seven sections in English and Italian, on the same address.
+No figure already published in the read-out moves.
+
+- **Two surveys compared**: what moved for the company, topic by topic, which teams moved, and what chance alone
+  could explain, with corrections for looking at many topics and teams at once.
+- **Action plans that can be judged.** The page draws which teams start now and which wait, says how small an effect the
+  next survey could see, keeps owners and actions, and at the next survey gives the verdict against the teams that waited.
+  On Velatura: +6.8 points on Manager Support, as in the read-out.
+- **Comments in five languages** (English, Italian, Polish, German, Spanish), by theme and tone, with the company's own themes.
+  Names, emails and phone numbers are covered and no team is shown.
+- **A page per team, a Word note, an Excel workbook, an encrypted working file**, and a check of the files: personal data, duplicates, scales
+  other than 1 to 5, questions worded the other way round, the same file loaded twice.
+- **Stronger confidentiality**: when the hidden teams together have fewer than five answers, a further team is hidden, because
+  the total would give them away. A topic, eNPS or company score from fewer than five answers is hidden too.
+- [`src/survey_followup.py`](src/survey_followup.py), [`src/comment_themes.py`](src/comment_themes.py): the references in Python;
+  `tests/e2e/`: the page in a real browser; `tools/build_site.py`: the site that is tested is the one published.
+- New data: `survey_comments_wave2.csv` with its labels, and `data/comments/`. The other files are unchanged.
+
+Fixed: the playbook, the methodology and the evaluation template still quoted the action plan and the exits as they were before 2.0.0
+(+15 and +14 points instead of +9.0 and +6.8; 1.9 times the true effect instead of 1.1; dispersion 0.95 instead of 0.71).
+
+### Four findings put to a real survey
 
 Added, without changing any earlier number:
 

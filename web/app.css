@@ -119,3 +119,7 @@ dialog { border: 0; border-radius: var(--radius); padding: 26px; width: min(460p
 .team-sheet { border-left: 6px solid var(--brand); scroll-margin-top: 84px; } .q-table input[type=text] { width: 100%; min-width: 150px; } .q-table td:first-child { white-space: normal; max-width: 420px; } .q-table td { padding: 6px 10px; }
 .act input[type=text] { min-width: 190px; } details.more { margin-top: 16px; } details.more > .s-table-wrap { margin-top: 8px; }
 @media (max-width: 760px) { .themes button { grid-template-columns: 1fr 48px; gap: 4px 10px; } .themes .track { grid-column: 1 / -1; grid-row: 2; } }
+.group { font: 700 22px/1.25 var(--font-display); margin: 26px 0 14px; } .plan .s-table .tot td { color: var(--ink); }
+.who p { max-height: 14em; } .drops .s-drop { min-width: 0; } .drops .file { overflow-wrap: anywhere; } .act td.wide { width: 50%; } .act td.wide input[type=text] { width: 100%; }
+@media (min-width: 761px) { .heat .open { white-space: nowrap; } }
+@media (max-width: 760px) { .act td.wide { width: auto; } }

@@ -55,7 +55,7 @@ A.pair = () => A.once("pair", () => {
   if (!A.S.before) return null;
   const alias = sameQuestions(A.S.items, A.S.before.headers), among = new Set(Object.keys(alias)), all = dimensions(A.S.items, among);
   const first = toRows(A.S.before, A.S.roles.before, Object.fromEntries(Object.entries(A.S.items).filter(([q]) => among.has(q))), alias), second = A.rows();
-  const sets = [["engagement", (all.find(([d]) => d === A.S.outcome) || [0, []])[1]], ...all.filter(([d]) => d !== A.S.outcome)].filter(([, i]) => i.length);
+  const sets = [["engagement", (all.find(([d]) => d === A.S.outcome) || [0, []])[1]], ...all.filter(([d]) => d !== A.S.outcome)].filter(([, i]) => i.length && [first, second].every((rows) => rows.filter((r) => r.responded && i.some((q) => r.items[q] != null)).length >= A.MIN));
   const missing = Object.entries(A.S.items).filter(([q, i]) => i.use && i.dim && !among.has(q)).map(([q]) => q);
   const g1 = new Set(first.map((r) => r.group)), g2 = new Set(second.map((r) => r.group));
   return { first, second, sets, enps: Boolean(A.S.roles.before.enps && A.S.roles.now.enps), missing, gone: [...g1].filter((g) => !g2.has(g)), born: [...g2].filter((g) => !g1.has(g)), both: [...g1].filter((g) => g2.has(g)) };
@@ -87,7 +87,7 @@ A.talk = () => A.once("talk", () => {
 
 // ---- what the page shows ------------------------------------------------------------------------------------------
 let dirty = false, fileName = "";
-A.ready = () => Boolean(A.S.now && A.sets().outcome.length && A.rows().some((r) => r.responded));
+A.ready = () => Boolean(A.S.now && A.res().engagement.score != null);
 A.changed = () => { memo = new Map(); dirty = true; chrome(); };
 A.touched = () => { dirty = true; chrome(); };
 A.render = () => { VIEWS[A.view].render(A); chrome(); };

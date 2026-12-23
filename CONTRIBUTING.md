@@ -19,7 +19,9 @@ git clone https://github.com/D0M3N1C0X/engagement-survey-analytics.git
 cd engagement-survey-analytics
 python3 src/run_all.py                       # rebuild every output, no dependencies to install
 python3 -m unittest discover -s tests        # the test suite
-node tests/js/check_engine.mjs               # the browser tool gives Python's answers
+for f in tests/js/check_*.mjs; do node "$f"; done    # the browser tool gives Python's answers
+npm ci && npx playwright install chromium    # once, for the tests in a real browser
+python3 tools/build_site.py && npm run test:e2e
 pip install ruff==0.16.10 && ruff check .    # style
 pip install -r tools/requirements.txt
 python tools/build_workbook.py               # the Excel workbook, only if a figure in it moved

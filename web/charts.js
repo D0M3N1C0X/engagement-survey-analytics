@@ -6,12 +6,13 @@ const vgrid = (x, vs, y1, y2, fmt, esc) => vs.map((v) => `<line x1="${r1(x(v))}"
 
 // Score of each dimension with its interval: a dot on a band. rows: { label, value, lo, hi, tip, lead }
 export function intervals({ rows, fmt, title, esc }) {
-  const over = small(), W = over ? 340 : 600, h = over ? 46 : 34, lab = over ? 8 : 200, H = rows.length * h + 28;
-  const x = (v) => lab + v * (W - lab - (over ? 52 : 62)), end = H - 26;
-  return svg(W, H, title, esc, vgrid(x, [0, 0.25, 0.5, 0.75, 1], 0, end, fmt, esc) + rows.map((r, i) => {
+  const over = small(), W = over ? 340 : 600, h = over ? 46 : 34, lab = over ? 14 : 200, H = rows.length * h + 28, step = over ? 2 : 1;
+  const lo = Math.max(0, Math.floor((Math.min(...rows.map((r) => r.lo)) - 0.02) * 10) / 10), hi = Math.min(1, Math.ceil((Math.max(...rows.map((r) => r.hi)) + 0.02) * 10) / 10);
+  const x = (v) => lab + ((v - lo) / (hi - lo)) * (W - lab - (over ? 56 : 66)), end = H - 26, ticks = Array.from({ length: Math.round((hi - lo) * 10) + 1 }, (_, i) => lo + i / 10).filter((_, i) => i % step === 0);
+  return svg(W, H, title, esc, vgrid(x, ticks, 0, end, fmt, esc) + rows.map((r, i) => {
     const y = i * h + (over ? 30 : h / 2), c = r.lead ? "var(--ink)" : "var(--main)";
     return `${text(over ? 0 : 0, over ? y - 13 : y + 4, esc(r.label), r.lead ? "lab" : "")}<rect x="${r1(x(r.lo))}" y="${y - 5}" width="${r1(Math.max(2, x(r.hi) - x(r.lo)))}" height="10" rx="5" fill="${r.lead ? "var(--quiet)" : "var(--band)"}"/>
-      <circle cx="${r1(x(r.value))}" cy="${y}" r="6" fill="${c}" stroke="var(--surface)" stroke-width="2"/>${text(W, y + 4, esc(fmt(r.value)), "lab", "end")}<rect data-tip="${esc(r.tip)}" x="0" y="${r1(y - h / 2)}" width="${W}" height="${h}" fill="transparent"/>`;
+      <circle cx="${r1(x(r.value))}" cy="${y}" r="5" fill="${c}"/>${text(W, y + 4, esc(fmt(r.value)), "lab", "end")}<rect data-tip="${esc(r.tip)}" x="0" y="${r1(y - h / 2)}" width="${W}" height="${h}" fill="transparent"/>`;
   }).join(""));
 }
 
@@ -19,11 +20,11 @@ export function intervals({ rows, fmt, title, esc }) {
 export function quadrant({ points, cx, cy, fmt, title, xName, yName, corner, esc }) {
   const over = small(), W = over ? 340 : 600, H = over ? 320 : 340, L = 44, B = 40, top = Math.max(...points.map((p) => p.y), cy) * 1.18;
   const lo = Math.max(0, Math.min(...points.map((p) => p.x)) - 0.08), hi = Math.min(1, Math.max(...points.map((p) => p.x)) + 0.12);
-  const x = (v) => L + ((v - lo) / (hi - lo)) * (W - L - 10), y = (v) => 12 + (1 - v / top) * (H - 12 - B), taken = [];
+  const x = (v) => L + ((v - lo) / (hi - lo)) * (W - L - 10), y = (v) => 12 + (1 - v / top) * (H - 12 - B), taken = points.map((p) => ({ y: y(p.y), a: x(p.x) - 8, b: x(p.x) + 8, dot: p }));
   const lines = `<rect x="${L}" y="12" width="${r1(x(cx) - L)}" height="${r1(y(cy) - 12)}" fill="var(--accent-wash)"/><line x1="${r1(x(cx))}" x2="${r1(x(cx))}" y1="12" y2="${H - B}" stroke="var(--line)" stroke-dasharray="4 4"/><line x1="${L}" x2="${W - 10}" y1="${r1(y(cy))}" y2="${r1(y(cy))}" stroke="var(--line)" stroke-dasharray="4 4"/>`;
   const dots = [...points].sort((a, b) => b.y - a.y).map((p) => {
     const px = x(p.x), py = y(p.y), wide = p.label.length * 6.6, right = px + wide + 14 < W;
-    const free = [4, 18, -10, 32, -24].find((d) => !taken.some((t) => Math.abs(t.y - (py + d)) < 13 && t.a < (right ? px + 12 + wide : px - 12) && t.b > (right ? px + 12 : px - 12 - wide))) ?? 4;
+    const free = [4, 18, -10, 32, -24].find((d) => !taken.some((t) => t.dot !== p && Math.abs(t.y + (t.dot ? 4 : 0) - (py + d)) < 13 && t.a < (right ? px + 12 + wide : px - 12) && t.b > (right ? px + 12 : px - 12 - wide))) ?? 4;
     taken.push({ y: py + free, a: right ? px + 12 : px - 12 - wide, b: right ? px + 12 + wide : px - 12 });
     return `<circle cx="${r1(px)}" cy="${r1(py)}" r="7" fill="var(--${p.first ? "main" : "quiet"})" stroke="var(--surface)" stroke-width="2"/>${text(right ? px + 12 : px - 12, py + free, esc(p.label), p.first ? "lab" : "", right ? "start" : "end")}<circle data-tip="${esc(p.tip)}" cx="${r1(px)}" cy="${r1(py)}" r="16" fill="transparent"/>`;
   }).join("");
@@ -32,7 +33,7 @@ export function quadrant({ points, cx, cy, fmt, title, xName, yName, corner, esc
 
 // Before and after on one line per measure. rows: { label, before, after, moved, tip }
 export function pairs({ rows, fmt, delta, title, esc }) {
-  const over = small(), W = over ? 340 : 1040, h = over ? 48 : 36, lab = over ? 8 : 230, right = over ? 62 : 120, H = rows.length * h + 28;
+  const over = small(), W = over ? 340 : 1040, h = over ? 48 : 36, lab = over ? 14 : 230, right = over ? 62 : 120, H = rows.length * h + 28;
   const all = rows.flatMap((r) => [r.before, r.after]), lo = Math.max(0, Math.floor((Math.min(...all) - 0.05) * 10) / 10), hi = Math.min(1, Math.ceil((Math.max(...all) + 0.02) * 10) / 10);
   const x = (v) => lab + ((v - lo) / (hi - lo)) * (W - lab - right), ticks = Array.from({ length: Math.round((hi - lo) * 10) + 1 }, (_, i) => lo + i / 10).filter((_, i) => !over || i % 2 === 0);
   return svg(W, H, title, esc, vgrid(x, ticks, 0, H - 26, fmt, esc) + rows.map((r, i) => {
@@ -43,9 +44,9 @@ export function pairs({ rows, fmt, delta, title, esc }) {
 
 // Every team, the first survey across and the second up: on the diagonal nothing changed.
 export function cloud({ points, fmt, title, xName, yName, esc }) {
-  const W = small() ? 340 : 520, H = W * 0.86, L = 46, B = 42, x = (v) => L + v * (W - L - 12), y = (v) => 12 + (1 - v) * (H - 12 - B), t = [0, 0.25, 0.5, 0.75, 1];
+  const W = small() ? 340 : 520, H = W * 0.86, L = 64, B = 42, x = (v) => L + v * (W - L - 22), y = (v) => 12 + (1 - v) * (H - 12 - B), t = [0, 0.25, 0.5, 0.75, 1];
   const mark = { plan: ["main", 6], waiting: ["other", 6] };
-  return svg(W, H, title, esc, t.map((v) => `<line x1="${L}" x2="${W - 12}" y1="${r1(y(v))}" y2="${r1(y(v))}" stroke="var(--line-soft)"/>${text(L - 8, y(v) + 4, esc(fmt(v)), "", "end")}`).join("") + vgrid(x, t, 12, H - B, fmt, esc)
+  return svg(W, H, title, esc, t.map((v) => `<line x1="${L}" x2="${W - 22}" y1="${r1(y(v))}" y2="${r1(y(v))}" stroke="var(--line-soft)"/>${text(L - 8, y(v) + 4, esc(fmt(v)), "", "end")}`).join("") + vgrid(x, t, 12, H - B, fmt, esc)
     + `<line x1="${x(0)}" y1="${y(0)}" x2="${x(1)}" y2="${y(1)}" stroke="var(--ink-2)" stroke-dasharray="5 4"/>` + [...points].sort((a, b) => (a.role ? 1 : 0) - (b.role ? 1 : 0)).map((p) => {
       const [c, r] = mark[p.role] || ["quiet", 4];
       return `<circle data-tip="${esc(p.tip)}" cx="${r1(x(p.x))}" cy="${r1(y(p.y))}" r="${r}" fill="var(--${c})" ${p.role ? "" : 'fill-opacity=".55"'} stroke="var(--surface)" stroke-width="1"/>`;
