@@ -188,15 +188,24 @@ def random_case(rng: random.Random) -> tuple[list[dict], dict, list[str]]:
     return rows, dims, outcome
 
 
+def settled(x):
+    """Ten significant digits: the last ones depend on the processor and on how each Python version adds."""
+    if isinstance(x, float):
+        return float(f"{x:.10g}") if abs(x) > 1e-12 else 0.0
+    if isinstance(x, dict):
+        return {k: settled(v) for k, v in x.items()}
+    return [settled(v) for v in x] if isinstance(x, (list, tuple)) else x
+
+
 def write_vectors() -> int:
     rng = random.Random(2026)
     rows, dims, outcome = repo_case()
     cases = [{"name": "repository data", "source": "data", "dims": list(dims.items()), "outcome": outcome,
-              "result": analyse(rows, dims, outcome)}]
+              "result": settled(analyse(rows, dims, outcome))}]
     for k in range(25):
         rows, dims, outcome = random_case(rng)
         cases.append({"name": f"random {k + 1}", "rows": rows, "dims": list(dims.items()), "outcome": outcome,
-                      "result": analyse(rows, dims, outcome)})
+                      "result": settled(analyse(rows, dims, outcome))})
     VECTORS.parent.mkdir(parents=True, exist_ok=True)
     VECTORS.write_text(json.dumps({"cases": cases}, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(cases)

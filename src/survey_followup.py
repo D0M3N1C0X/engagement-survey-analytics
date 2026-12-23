@@ -22,7 +22,7 @@ import random
 
 from statlib import mean, t_quantile, two_sided_p
 from surveylib import DATA, MIN_GROUP, ROOT
-from tool_reference import repo_case, share, shown_groups
+from tool_reference import repo_case, settled, share, shown_groups
 
 VECTORS = ROOT / "tests" / "fixtures" / "followup_vectors.json"
 REPS, SEED = 1000, 31
@@ -340,15 +340,6 @@ def random_case(rng: random.Random, k: int):
                              "items": {"e1": pick(1), "e2": pick(1), "a1": pick(1), "a2": pick(1), "a3": pick(1), "b1": pick(-1)}})
         return rows
     return wave(0), wave(0.6), sets, role
-
-
-def settled(x):
-    """Ten significant digits: the last ones depend on the processor and on how each Python version adds."""
-    if isinstance(x, float):
-        return float(f"{x:.10g}") if abs(x) > 1e-12 else 0.0
-    if isinstance(x, dict):
-        return {k: settled(v) for k, v in x.items()}
-    return [settled(v) for v in x] if isinstance(x, (list, tuple)) else x
 
 
 def write_vectors() -> int:
