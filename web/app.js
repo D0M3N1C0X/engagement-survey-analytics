@@ -15,7 +15,7 @@ const T = {
     step2: "Check the columns", rGroup: "Team or department *", rResp: "Responded (1/0), if invitees are listed", rEnps: "eNPS question (0-10)",
     rOutcome: "Which dimension is engagement? *", itemsSub: "Questions scored 1 to 5, and the dimension each belongs to. Clear a name to leave a question out.",
     none: "— none —", col: "Column", dim: "Dimension", run: "Show the results",
-    errRead: "The file could not be read: {msg}", errGroup: "Choose the team or department column.", errOutcome: "Choose which dimension is engagement.",
+    errRead: "The file could not be read: {msg}", errEmpty: "The file has no rows.", errGroup: "Choose the team or department column.", errOutcome: "Choose which dimension is engagement.",
     errItems: "No questions scored 1 to 5 were found.", errDims: "Engagement needs at least one other dimension next to it.",
     kResp: "Response rate", kN: "Respondents", kEng: "Engagement", kEnps: "eNPS",
     dimTitle: "Dimension scores", dimSub: "The share of each person's answers that are favourable (4 or 5), averaged over people. The interval resamples whole teams, because people in a team answer alike.",
@@ -40,7 +40,7 @@ const T = {
     step2: "Controlla le colonne", rGroup: "Team o reparto *", rResp: "Ha risposto (1/0), se ci sono anche i non rispondenti", rEnps: "Domanda eNPS (0-10)",
     rOutcome: "Quale dimensione è l'engagement? *", itemsSub: "Le domande da 1 a 5 e la dimensione di ciascuna. Cancella il nome per escludere una domanda.",
     none: "— nessuna —", col: "Colonna", dim: "Dimensione", run: "Mostra i risultati",
-    errRead: "Il file non si legge: {msg}", errGroup: "Scegli la colonna del team o reparto.", errOutcome: "Scegli quale dimensione è l'engagement.",
+    errRead: "Il file non si legge: {msg}", errEmpty: "Il file non ha righe.", errGroup: "Scegli la colonna del team o reparto.", errOutcome: "Scegli quale dimensione è l'engagement.",
     errItems: "Non ho trovato domande con punteggi da 1 a 5.", errDims: "Accanto all'engagement serve almeno un'altra dimensione.",
     kResp: "Tasso di risposta", kN: "Rispondenti", kEng: "Engagement", kEnps: "eNPS",
     dimTitle: "Punteggi per dimensione", dimSub: "La quota di risposte favorevoli (4 o 5) di ogni persona, mediata sulle persone. L'intervallo ricampiona team interi, perché chi lavora insieme risponde in modo simile.",
@@ -104,10 +104,17 @@ function drawOutcome() {
   $("r-outcome").innerHTML = `<option value="">${esc(i18n.t("none"))}</option>` + names.map((n) => `<option${n === current ? " selected" : ""}>${esc(n)}</option>`).join("");
 }
 
+// The columns that tell the header from a title standing above it
+const KNOWN = {
+  q: [{ key: "item_id", aliases: ["item", "id"] }, { key: "dimension", aliases: ["dimensione"] }],
+  a: [{ key: "response_id" }, { key: "team_id", aliases: ["team"] }, { key: "department", aliases: ["reparto", "dept"] },
+    { key: "country", aliases: ["paese"] }, { key: "responded", aliases: ["risposto"] }, { key: "enps", aliases: ["nps"] }],
+};
 async function load(file, which) {
   msg("errore", "");
   try {
-    const t = await readTable(file);
+    const t = await readTable(file, { fields: KNOWN[which] });
+    if (!t.rows.length) return msg("errore", i18n.t("errEmpty"));
     if (which === "q") { questionnaire = t; $("name-q").textContent = file.name; $("drop-q").classList.add("is-done"); if (answers) setupColumns(); return; }
     answers = t; $("name-a").textContent = file.name; $("drop-a").classList.add("is-done"); setupColumns();
   } catch (e) { msg("errore", i18n.t("errRead", { msg: e.message })); }

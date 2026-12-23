@@ -58,7 +58,7 @@ not what changing the dimension would do. Section 5 is how to find that out.
 ## 5. Free text ([src/analysis_text.py](../src/analysis_text.py), [src/textlib.py](../src/textlib.py))
 
 A keyword lexicon for themes and a word list with negation for sentiment, both readable. **Measured before used:**
-precision, recall and F1 per theme against hand labels, and sentiment accuracy by tone, are reported before any
+precision, recall and F1 per theme against the themes the generator built each comment from (hand labels, on real data), and sentiment accuracy by tone, are reported before any
 theme count. *Alternative:* a language model, which would tag better on real text but cannot be read, argued with,
 or run inside the HR team's own machine without sending comments elsewhere. The demo comments come from a template
 bank, so the measured scores flatter a keyword approach; the report says so.
@@ -136,7 +136,7 @@ index is built differently and the questions are not the same; only the patterns
 | Here | In a real survey |
 |---|---|
 | The whole invite list with HRIS attributes | Often only respondents are exported; ask for the invite list, or the non-response check cannot run |
-| Hand labels for every comment | Label a random 200 before trusting a theme count |
+| The generator's own label for every comment | Label a random 200 before trusting a theme count |
 | A planted action effect | No truth: the comparison group is what stands in for it, so plan it before the plans start |
 | Clean team mapping | Re-orgs between waves break team comparisons; freeze a mapping at fieldwork |
 | A truth file for the scales | None: the measurement checks are the evidence, and a scale that fails them is reworded before its score is reported |

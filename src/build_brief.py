@@ -141,7 +141,7 @@ Operations the time and access to answer. That improves accuracy more than any w
 <section>
 <p style="margin-top:7mm">The eight dimensions explain {f["r2"]:.0%} of the differences in engagement between people.
 <b>{html.escape(top)}</b> carries {share[top]:.0%} of it, first in every resample.
-{html.escape(pay)} is a loud complaint ({fav[pay]:.0%} favourable) with {share[pay]:.0%} of the impact: a pay review buys
+{html.escape(pay)} is a real complaint ({fav[pay]:.0%} favourable) with {share[pay]:.0%} of the impact: a pay review buys
 goodwill, not engagement.</p>
 <p class="do"><b>Decide:</b> two or three company priorities -
 {", ".join(html.escape(d) for d in quadrant)} - with manager development behind them; not eight plans.</p>

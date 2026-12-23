@@ -88,7 +88,7 @@ Across 56 teams with at least 15 respondents, respondent-level engagement ranges
 
 **0 teams are suppressed** because they have fewer than 5 respondents.
 
-**8 teams have a 95% within-team bootstrap interval below the observed company mean. This is an exploratory screen, not a significance test: team comparisons are not adjusted for multiplicity and the company mean includes each team.** The ten lowest descriptive results:
+**8 teams have a 95% within-team bootstrap interval below the observed company mean. This is an exploratory screen, not a significance test: team comparisons are not adjusted for multiplicity and the company mean includes each team.** The 8 lowest descriptive results:
 
 | Team | Department | Respondents | Engagement index | 95% bootstrap interval |
 | :--- | :--- | ---: | ---: | ---: |
@@ -150,13 +150,13 @@ Eight dimensions explain **33%** of the variation in the engagement index across
 
 The weights were recomputed on **120 valid team-cluster bootstrap resamples**. The rank range column shows where each dimension landed across those runs.
 
-**Manager Support** finished first in every single resample, so the headline of this analysis is not a sampling artefact. **Recognition** and **Career Growth** never fell below 3th, so they are the second tier - but they trade places with each other, and arguing about which of them is second is arguing about noise. **Leadership & Direction**, **Inclusion & Belonging**, **Pay & Benefits** and 1 others move by two or more places between resamples. Their order relative to each other is not a finding, and a read-out that calls one of them 'the fifth priority' is reading noise.
+**Manager Support** finished first in every single resample, so the headline of this analysis is not a sampling artefact. **Recognition** and **Career Growth** never fell below 3rd, so they are the second tier - but they trade places with each other, and arguing about which of them is second is arguing about noise. **Leadership & Direction**, **Inclusion & Belonging**, **Pay & Benefits** and 1 other move by two or more places between resamples. Their order relative to each other is not a finding, and a read-out that calls one of them 'the fifth priority' is reading noise.
 
 ### The priority quadrant
 
 High impact and a low score is the only quadrant that earns investment: **Recognition** (22% impact, 42% favourable), **Career Growth** (18% impact, 33% favourable).
 
-Compare that with **Pay & Benefits** at 42% favourable but only 3% impact. Pay is the loudest complaint in the free text and one of the lowest scores in the survey, and it still is not what moves engagement in this company. Here that is by construction: the generator gives pay 6% of the weight, and the analysis finds it. On a real survey it would be an uncomfortable finding to present, which is why it needs the bootstrap behind it.
+Compare that with **Pay & Benefits** at 42% favourable but only 3% impact. Pay has one of the lowest scores in the survey, and it still is not what moves engagement in this company. Here that is by construction: the generator gives pay 6% of the weight, and the analysis finds it. On a real survey it would be an uncomfortable finding to present, which is why it needs the bootstrap behind it.
 
 ### What the gap is worth
 
@@ -169,7 +169,7 @@ Among 195 teams with at least 10 complete respondents, those in the top quartile
 
 ### First: does the text pipeline actually work?
 
-Theme tagging uses a keyword lexicon that lives in [`src/textlib.py`](../src/textlib.py) and can be read, argued with and changed. It tagged at least one theme on **98%** of comments. This synthetic corpus has hand-labelled references for 1,154 comments:
+Theme tagging uses a keyword lexicon that lives in [`src/textlib.py`](../src/textlib.py) and can be read, argued with and changed. It tagged at least one theme on **98%** of comments. The generator recorded which themes it built each comment from, so all 1,154 comments have a reference to be checked against:
 
 | Theme | Precision | Recall | F1 | False positives | Misses |
 | :--- | ---: | ---: | ---: | ---: | ---: |

@@ -172,9 +172,9 @@ coefficients) splits the 33% of explained variance across the eight dimensions:
   dimensions combined (17%) — and came first in *every one* of 120 bootstrap resamples.
 - **Recognition (22% impact, 42% favourable) and Career Growth (18%, 33%)** sit in the
   fix-first quadrant: high impact, low score.
-- **Pay & Benefits scores 42% favourable and carries 3% impact.** Pay is the loudest theme
-  in the free text and near the bottom of the scores, and it still is not what separates an
-  engaged employee from a disengaged one here. Here that is by construction, the generator gives pay
+- **Pay & Benefits scores 42% favourable and carries 3% impact.** Pay is near the bottom of the
+  scores, and it still is not what separates an engaged employee from a disengaged one here (in the
+  comments it comes ninth of ten themes). That is by construction, the generator gives pay
   6% of the weight, and the analysis finds it; on a real survey it would be an uncomfortable finding,
   which is why it ships with a bootstrap behind it. Set against the planted weights, the ranking puts 6
   of 8 dimensions in place and swaps only Recognition and Career Growth, which the bootstrap already could
@@ -360,8 +360,8 @@ deliberately planted in the generator — are in [`data/README.md`](data/README.
 python3 src/run_all.py
 ```
 
-Regenerates the data, runs the six analyses, writes ten charts, assembles the read-out and
-builds the dashboard. It took about 17 seconds in the tested environment. **No packages to
+Regenerates the data, runs the eight analyses, writes twelve charts, assembles the read-out and
+builds the dashboard. It takes less than a minute. **No packages to
 install** — Python 3.10 or newer and nothing else.
 
 ```bash

@@ -288,8 +288,8 @@ def run() -> str:
         evaluation_limit = ("A labelled subset from this dataset is not external validation; review "
                             "sampling, class balance and annotator agreement before relying on it.")
     elif truth:
-        evaluation_note = (f"This synthetic corpus has hand-labelled references for "
-                           f"{labelled_comment_count:,} comments:")
+        evaluation_note = (f"The generator recorded which themes it built each comment from, so all "
+                           f"{labelled_comment_count:,} comments have a reference to be checked against:")
         evaluation_limit = ("These demo comments are assembled from a template bank, which makes "
                             "a keyword lexicon's job easier than on real free text. The measured "
                             "scores are not an estimate of performance on employee comments.")

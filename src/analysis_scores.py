@@ -233,7 +233,7 @@ def run() -> str:
             f"**{len(below)} teams have a 95% within-team bootstrap interval below the observed "
             "company mean. This is an exploratory screen, not a significance test: team "
             "comparisons are not adjusted for multiplicity and the company mean includes each "
-            "team.** The ten lowest descriptive results:"
+            f"team.** The {len(bottom)} lowest descriptive results:"
             + "\n\n" + md_table(
                 ["Team", "Department", "Respondents", "Engagement index", "95% bootstrap interval"],
                 [[t["team_id"], t["department"], t["n"], pct(t["favourable"]),
