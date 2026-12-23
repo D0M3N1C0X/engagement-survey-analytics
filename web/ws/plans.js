@@ -2,7 +2,7 @@
 import { effectBar, slopes } from "../charts.js";
 
 const N = { dim: "", part: 3, how: "draw", name: "", seed: 0 };
-const seed = () => 1 + (crypto.getRandomValues(new Uint32Array(1))[0] % 99999);
+const seed = () => 1 + crypto.getRandomValues(new Uint16Array(1))[0];
 const teamsIn = (plan, k) => Object.keys(plan.role).filter((g) => plan.role[g] === k).sort();
 
 // The lowest teams on a dimension, among those that can be shown and are on no other plan for it.

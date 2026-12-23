@@ -342,17 +342,26 @@ def random_case(rng: random.Random, k: int):
     return wave(0), wave(0.6), sets, role
 
 
+def settled(x):
+    """Ten significant digits: the last ones depend on the processor and on how each Python version adds."""
+    if isinstance(x, float):
+        return float(f"{x:.10g}") if abs(x) > 1e-12 else 0.0
+    if isinstance(x, dict):
+        return {k: settled(v) for k, v in x.items()}
+    return [settled(v) for v in x] if isinstance(x, (list, tuple)) else x
+
+
 def write_vectors() -> int:
     first, dims, outcome = repo_case()
     second = second_wave(dims, outcome)
     sets = [("engagement", outcome), *dims.items(), ("enps", [])]
     cases = [{"name": "repository data", "source": "data", "sets": sets, "role": roles(), "target": "Manager Support",
-              "result": everything(first, second, sets, roles(), "Manager Support")}]
+              "result": settled(everything(first, second, sets, roles(), "Manager Support"))}]
     rng = random.Random(2027)
     for k in range(25):
         a, b, sets, role = random_case(rng, k)
         cases.append({"name": f"random {k + 1}", "first": a, "second": b, "sets": sets, "role": role, "target": "D1",
-                      "result": everything(a, b, sets, role, "D1")})
+                      "result": settled(everything(a, b, sets, role, "D1"))})
     VECTORS.write_text(json.dumps({"cases": cases}, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(cases)
 

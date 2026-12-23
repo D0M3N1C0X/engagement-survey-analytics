@@ -39,7 +39,7 @@ class Velatura(unittest.TestCase):
         case = cases[3]
         sets = [(n, i) for n, i in case["sets"]]
         now = F.everything(case["first"], case["second"], sets, case["role"], case["target"])
-        self.assertEqual(json.loads(json.dumps(now)), case["result"])
+        self.assertEqual(json.loads(json.dumps(F.settled(now))), case["result"])
 
 
 class Chance(unittest.TestCase):
