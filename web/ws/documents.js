@@ -14,7 +14,7 @@ const paired = (A) => Boolean(A.S.before && A.pair().sets.length);
 const val = (A, x, k) => (x.measure === "enps" ? A.enps(x[k]) : A.pct(x[k])), chg = (A, x) => (x.measure === "enps" ? A.enps(x.change) : A.points(x.change));
 
 export function note(A) {
-  const { t, S } = A, r = A.res(), out = [{ h1: `${t("nTitle", { s: A.name("now") })}${S.company ? `: ${S.company}` : ""}` }, { small: t("nDraft", { d: A.date(A.today()) }) }];
+  const { t, S } = A, r = A.res(), out = [{ h1: t("nTitle", { s: A.name("now") }) }, { small: `${S.company ? `${S.company}. ` : ""}${t("nDraft", { d: A.date(A.today()) })}` }];
   out.push({ h2: t("nSays") }, { p: resultsSay(A) });
   if (S.roles.now.responded) out.push({ p: t("nResp", { a: A.n(r.respondents), b: A.n(r.invited), r: A.pct(r.response_rate) }) });
   out.push({ table: [[t("qDim"), t("favourable"), t("interval"), ...(r.drivers ? [t("weight")] : [])], ...[{ dimension: "engagement", ...r.engagement }, ...r.dimensions].map((d, i) => [A.dim(d.dimension), A.pct(d.score), d.ci ? `${A.pct(d.ci[0])}–${A.pct(d.ci[1])}` : "–", ...(r.drivers ? [i ? A.pct(r.drivers.weights[d.dimension]) : ""] : [])])] });

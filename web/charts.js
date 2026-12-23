@@ -16,7 +16,8 @@ export function intervals({ rows, fmt, title, esc }) {
   }).join(""));
 }
 
-// Importance against score: the top left corner is where to act. points: { label, x, y, tip, first }
+// Importance against score: the top left corner is where to act. On a phone only the topics
+// above the average weight are named; the table below names them all. points: { label, x, y, tip, first }
 export function quadrant({ points, cx, cy, fmt, title, xName, yName, corner, esc }) {
   const over = small(), W = over ? 340 : 600, H = over ? 320 : 340, L = 44, B = 40, top = Math.max(...points.map((p) => p.y), cy) * 1.18;
   const lo = Math.max(0, Math.min(...points.map((p) => p.x)) - 0.08), hi = Math.min(1, Math.max(...points.map((p) => p.x)) + 0.12);
@@ -26,7 +27,7 @@ export function quadrant({ points, cx, cy, fmt, title, xName, yName, corner, esc
     const px = x(p.x), py = y(p.y), wide = p.label.length * 6.6, right = px + wide + 14 < W;
     const free = [4, 18, -10, 32, -24].find((d) => !taken.some((t) => t.dot !== p && Math.abs(t.y + (t.dot ? 4 : 0) - (py + d)) < 13 && t.a < (right ? px + 12 + wide : px - 12) && t.b > (right ? px + 12 : px - 12 - wide))) ?? 4;
     taken.push({ y: py + free, a: right ? px + 12 : px - 12 - wide, b: right ? px + 12 + wide : px - 12 });
-    return `<circle cx="${r1(px)}" cy="${r1(py)}" r="7" fill="var(--${p.first ? "main" : "quiet"})" stroke="var(--surface)" stroke-width="2"/>${text(right ? px + 12 : px - 12, py + free, esc(p.label), p.first ? "lab" : "", right ? "start" : "end")}<circle data-tip="${esc(p.tip)}" cx="${r1(px)}" cy="${r1(py)}" r="16" fill="transparent"/>`;
+    return `<circle cx="${r1(px)}" cy="${r1(py)}" r="7" fill="var(--${p.first ? "main" : "quiet"})" stroke="var(--surface)" stroke-width="2"/>${over && p.y < cy && !p.first ? "" : text(right ? px + 12 : px - 12, py + free, esc(p.label), p.first ? "lab" : "", right ? "start" : "end")}<circle data-tip="${esc(p.tip)}" cx="${r1(px)}" cy="${r1(py)}" r="16" fill="transparent"/>`;
   }).join("");
   return svg(W, H, title, esc, `${lines}${text(L + 8, 30, esc(corner), "lab")}${text(L, H - 22, esc(fmt(lo)))}${text(W - 10, H - 22, esc(fmt(hi)), "", "end")}${text((L + W) / 2, H - 6, esc(xName), "", "middle")}<text transform="translate(14 ${r1((H - B) / 2 + 6)}) rotate(-90)" text-anchor="middle">${esc(yName)}</text>${dots}`);
 }

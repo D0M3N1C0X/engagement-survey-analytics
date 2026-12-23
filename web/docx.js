@@ -9,7 +9,7 @@ const xml = (s) => String(s ?? "").replace(/[<>&"]/g, (c) => ({ "<": "&lt;", ">"
   .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "");
 const pieces = (text) => String(text ?? "").split(/(\*\*[^*]+\*\*)/).filter(Boolean)
   .map((s) => (/^\*\*[^*]+\*\*$/.test(s) ? [s.slice(2, -2), true] : [s, false]));
-const isNumber = (s) => /^[−+-]?[€$£]?\s?[\d.,\s]+\s?[%€]?$/.test(String(s).replace(/\*\*/g, "").trim()) && /\d/.test(String(s));
+const isNumber = (s) => /^[−+-]?[\d.,]+\s?(%|pts|punti)?([–-][\d.,]+\s?%)?$/.test(String(s).replace(/\*\*/g, "").trim()) && /\d/.test(String(s));
 
 const run = ([text, bold]) => String(text).split("\n").map((line, i) =>
   `<w:r>${bold ? "<w:rPr><w:b/></w:rPr>" : ""}${i ? "<w:br/>" : ""}<w:t xml:space="preserve">${xml(line)}</w:t></w:r>`).join("");
