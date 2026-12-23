@@ -23,7 +23,8 @@ Fixed, without changing any published number:
 - The comment references come from the generator, not from a hand-labelled sample; the table of the lowest teams counts
   the teams it lists (8, not ten); two sentences on the bootstrap ranks read as English.
 - **The browser tool reads files as Excel saves them**: a tab-separated "Unicode text" file, a title above the columns or a
-  workbook whose first sheet is a cover note stopped the page. `tests/js/check_table.mjs` checks each in CI.
+  workbook whose first sheet is a cover note stopped the page. `tests/js/check_table.mjs` checks each in CI. An empty file
+  now says so instead of showing nothing.
 
 ## [2.0.0] - 2026-12-21: the survey moves to Velatura, the portfolio's shared company
 
