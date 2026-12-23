@@ -219,7 +219,7 @@ def run() -> str:
         "",
         f"Compare that with **Pay & Benefits** at {pct(scores['Pay & Benefits'])} favourable "
         f"but only {[t['weight'] for t in table if t['dimension'] == 'Pay & Benefits'][0]:.0%} "
-        "impact. Pay is the loudest complaint in the free text and one of the lowest scores "
+        "impact. Pay has one of the lowest scores "
         "in the survey, and it still is not what moves engagement in this company. Here that is "
         f"by construction: the generator gives pay {PLANTED['Pay & Benefits'] / sum(PLANTED.values()):.0%} "
         "of the weight, and the analysis finds it. On a real survey it would be an uncomfortable "
@@ -253,6 +253,11 @@ def planted_note(table: list[dict]) -> str:
         ", which the bootstrap already could not order.*" if unsure else ", and the bootstrap missed it.*")
 
 
+def ordinal(n: int) -> str:
+    """1st, 2nd, 3rd, 4th: the ranks here never pass ten."""
+    return f"{n}" + {1: "st", 2: "nd", 3: "rd"}.get(n, "th")
+
+
 def stability_note(table: list[dict]) -> str:
     """Describe what the bootstrap actually showed, rather than assuming it was clean."""
     parts = []
@@ -273,14 +278,16 @@ def stability_note(table: list[dict]) -> str:
     ceiling = max(t["rank"][1] for t in tier)
     if ceiling <= 4:
         names = " and ".join(f"**{t['dimension']}**" for t in tier)
-        parts.append(f"{names} never fell below {ceiling}th, so they are the second tier - "
+        parts.append(f"{names} never fell below {ordinal(ceiling)}, so they are the second tier - "
                      "but they trade places with each other, and arguing about which of them "
                      "is second is arguing about noise.")
 
     if unstable:
         named = ", ".join(f"**{t['dimension']}**" for t in unstable[:3])
-        rest = f" and {len(unstable) - 3} others" if len(unstable) > 3 else ""
-        parts.append(f"{named}{rest} move by two or more places between resamples. Their "
+        others = len(unstable) - 3
+        if others > 0:
+            named += f" and {others} {'other' if others == 1 else 'others'}"
+        parts.append(f"{named} move by two or more places between resamples. Their "
                      "order relative to each other is not a finding, and a read-out that "
                      "calls one of them 'the fifth priority' is reading noise.")
     else:

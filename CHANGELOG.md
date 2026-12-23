@@ -15,6 +15,16 @@ Added, without changing any earlier number:
   against the government's own file for its year and the checksum pinned.
 - **Methodology section 10** (the old 10 is now 11) and `tests/test_public.py`.
 
+Fixed, without changing any published number:
+
+- **Pay is not the loudest theme in the comments**, as the read-out, the README and the brief said: it is ninth of ten (15%
+  of commenters); the relationship with the manager is first (30%). It is one of the lowest scores, and the text now
+  says only that.
+- The comment references come from the generator, not from a hand-labelled sample; the table of the lowest teams counts
+  the teams it lists (8, not ten); two sentences on the bootstrap ranks read as English.
+- **The browser tool reads files as Excel saves them**: a tab-separated "Unicode text" file, a title above the columns or a
+  workbook whose first sheet is a cover note stopped the page. `tests/js/check_table.mjs` checks each in CI.
+
 ## [2.0.0] - 2026-12-21: the survey moves to Velatura, the portfolio's shared company
 
 **Every published figure moves**, because the invite list does. The survey no longer runs on an organisation of its

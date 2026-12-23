@@ -104,10 +104,16 @@ function drawOutcome() {
   $("r-outcome").innerHTML = `<option value="">${esc(i18n.t("none"))}</option>` + names.map((n) => `<option${n === current ? " selected" : ""}>${esc(n)}</option>`).join("");
 }
 
+// The columns that tell the header from a title standing above it
+const KNOWN = {
+  q: [{ key: "item_id", aliases: ["item", "id"] }, { key: "dimension", aliases: ["dimensione"] }],
+  a: [{ key: "response_id" }, { key: "team_id", aliases: ["team"] }, { key: "department", aliases: ["reparto", "dept"] },
+    { key: "country", aliases: ["paese"] }, { key: "responded", aliases: ["risposto"] }, { key: "enps", aliases: ["nps"] }],
+};
 async function load(file, which) {
   msg("errore", "");
   try {
-    const t = await readTable(file);
+    const t = await readTable(file, { fields: KNOWN[which] });
     if (which === "q") { questionnaire = t; $("name-q").textContent = file.name; $("drop-q").classList.add("is-done"); if (answers) setupColumns(); return; }
     answers = t; $("name-a").textContent = file.name; $("drop-a").classList.add("is-done"); setupColumns();
   } catch (e) { msg("errore", i18n.t("errRead", { msg: e.message })); }

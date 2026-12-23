@@ -183,7 +183,7 @@ def run() -> str:
            if driver_top in leaders else
            f"Section 2 found {driver_top} the strongest driver of engagement: what makes people engaged and what "
            "keeps them are related but not the same question.")
-        + (" Pay & Benefits, the loudest theme in the comments, has the weakest link to who stays."
+        + (" Pay & Benefits, one of the lowest scores in the survey, has the weakest link to who stays."
            if by_dim[-1][0] == "Pay & Benefits" else "")
         + " Each dimension is read on its own and the eight move together, so the order matters more than the "
         "exact sizes.",
