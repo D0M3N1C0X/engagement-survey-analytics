@@ -1,0 +1,1145 @@
+comment_id,response_id,question,comment_text,team_id
+W2-C00001,W2-00001,what_to_change,"Ganz direkt: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend.",DE-CUST-01
+W2-C00002,W2-00004,what_to_change,"Das Hauptproblem: Urlaubsanträge werden abgelehnt, weil es keine Vertretung gibt. Der Rest meiner Erfahrung hier ist positiv.",DE-CUST-01
+W2-C00003,W2-00008,what_to_change,Strategy changes every quarter and nobody explains why. Otherwise this is a good place to work.,DE-CUST-01
+W2-C00004,W2-00009,what_to_change,"Wir besetzen Stellen extern, in die eigene Leute hineinwachsen könnten. Der Rest meiner Erfahrung hier ist positiv. Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-CUST-01
+W2-C00005,W2-00009,what_works,Wirklich: Das neue Planungstool spart uns jede Woche Stunden. Bitte beibehalten.,DE-CUST-01
+W2-C00006,W2-00010,what_to_change,Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. So schwer sollte es nicht sein. Wir sind dauerhaft unterbesetzt und die Überstunden fühlen sich nicht mehr freiwillig an.,DE-CUST-01
+W2-C00007,W2-00012,what_to_change,"Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte. Ansonsten arbeitet man hier gern.",DE-CUST-01
+W2-C00008,W2-00012,what_works,"Wirklich: Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-CUST-01
+W2-C00009,W2-00016,what_to_change,We are permanently short-staffed and the overtime has stopped feeling optional. The rest of my experience here is positive. My first month was three days of induction and then nothing.,DE-CUST-01
+W2-C00010,W2-00016,what_works,My team lead backs us up when things go wrong and that builds trust. That should be the standard everywhere.,DE-CUST-01
+W2-C00011,W2-00019,what_to_change,Von meiner Stelle ist kein Weg zur nächsten erkennbar. Das muss dieses Jahr gelöst werden.,DE-CUST-01
+W2-C00012,W2-00019,what_works,"Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-CUST-01
+W2-C00013,W2-00020,what_to_change,"Town halls are broadcasts, not conversations - questions get filtered. Good work is expected and never mentioned; mistakes are mentioned immediately.",DE-CUST-02
+W2-C00014,W2-00020,what_works,I can raise a concern here without worrying about how it will be taken. That should be the standard everywhere.,DE-CUST-02
+W2-C00015,W2-00021,what_to_change,"Neue werden über dem Gehalt derer eingestellt, die den Job schon machen.",DE-CUST-02
+W2-C00016,W2-00021,what_works,Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback. Das sollte überall Standard sein.,DE-CUST-02
+W2-C00017,W2-00027,what_to_change,Das Hauptproblem: Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. So schwer sollte es nicht sein.,DE-CUST-02
+W2-C00018,W2-00030,what_to_change,Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. So schwer sollte es nicht sein.,DE-CUST-02
+W2-C00019,W2-00032,what_works,Wirklich: Das neue Planungstool spart uns jede Woche Stunden. Das sollte überall Standard sein.,DE-CUST-02
+W2-C00020,W2-00034,what_to_change,Ganz direkt: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt.,DE-CUST-02
+W2-C00021,W2-00041,what_to_change,"Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Das ist der Hauptgrund, warum sich Leute anderswo umsehen. Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-CUST-03
+W2-C00022,W2-00041,what_works,Mein Entwicklungsplan ist ernst gemeint und wir schauen ihn uns wirklich an. Mein Pate hat mir die ersten Wochen deutlich erleichtert.,DE-CUST-03
+W2-C00023,W2-00052,what_to_change,"My manager avoids difficult conversations, so problems in the team just continue. It should not be this hard.",DE-CUST-03
+W2-C00024,W2-00057,what_to_change,"Das Hauptproblem: Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Der Rest meiner Erfahrung hier ist positiv.",DE-CUST-04
+W2-C00025,W2-00059,what_works,"Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-CUST-04
+W2-C00026,W2-00064,what_to_change,Das Hauptproblem: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. So schwer sollte es nicht sein.,DE-CUST-04
+W2-C00027,W2-00064,what_works,"Eine Sache, die funktioniert: Mein Team ist wirklich offen und die Leute achten aufeinander.",DE-CUST-04
+W2-C00028,W2-00065,what_to_change,"Von Entscheidungen, die uns betreffen, hören wir zuerst aus anderen Teams.",DE-CUST-04
+W2-C00029,W2-00070,what_to_change,"In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend. So schwer sollte es nicht sein.",DE-CUST-04
+W2-C00030,W2-00070,what_works,"Wirklich: Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt.",DE-CUST-04
+W2-C00031,W2-00071,what_works,Wirklich: Das neue Planungstool spart uns jede Woche Stunden.,DE-CUST-04
+W2-C00032,W2-00072,what_to_change,"Promotions here go to people who are visible to leadership, not to people who deliver.",DE-CUST-05
+W2-C00033,W2-00072,what_works,The direction for the year is clear and I can see how my work fits. I can raise a concern here without worrying about how it will be taken.,DE-CUST-05
+W2-C00034,W2-00073,what_to_change,"Das Hauptproblem: Die Schichtpläne kommen zu spät, um irgendetwas planen zu können. Die Gehaltsbänder sind geheim, da kann man dem Verfahren nicht vertrauen.",DE-CUST-05
+W2-C00035,W2-00078,what_to_change,"Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt. Ich sehe mich schon nach anderen Möglichkeiten um.",DE-CUST-05
+W2-C00036,W2-00086,what_to_change,My salary has not kept up with inflation for two years running. Frankly it is exhausting.,DE-CUST-05
+W2-C00037,W2-00094,what_to_change,"Ehrlich gesagt: Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte.",DE-CUST-06
+W2-C00038,W2-00094,what_works,Wirklich: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback.,DE-CUST-06
+W2-C00039,W2-00114,what_to_change,"Die Betriebsversammlungen sind Durchsagen, keine Gespräche: Fragen werden gefiltert. So schwer sollte es nicht sein.",DE-CUST-07
+W2-C00040,W2-00118,what_to_change,Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Ich sehe mich schon nach anderen Möglichkeiten um.,DE-CUST-07
+W2-C00041,W2-00118,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-CUST-07
+W2-C00042,W2-00127,what_to_change,"Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Der Rest meiner Erfahrung hier ist positiv. Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte.",DE-CUST-08
+W2-C00043,W2-00127,what_works,"Eine Sache, die funktioniert: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback.",DE-CUST-08
+W2-C00044,W2-00129,what_works,My manager is genuinely supportive and gives me feedback I can use.,DE-CUST-08
+W2-C00045,W2-00134,what_to_change,"Ganz direkt: Urlaubsanträge werden abgelehnt, weil es keine Vertretung gibt. Das muss dieses Jahr gelöst werden.",DE-CUST-08
+W2-C00046,W2-00138,what_to_change,"Wir besetzen Stellen extern, in die eigene Leute hineinwachsen könnten.",DE-CUST-08
+W2-C00047,W2-00141,what_to_change,"Neue werden über dem Gehalt derer eingestellt, die den Job schon machen. Das muss dieses Jahr gelöst werden.",DE-CUST-09
+W2-C00048,W2-00141,what_works,"Mein interner Wechsel im letzten Jahr ist wirklich gut gelaufen. Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-CUST-09
+W2-C00049,W2-00142,what_to_change,"Das Hauptproblem: Wir besetzen Stellen extern, in die eigene Leute hineinwachsen könnten. Offen gesagt ist es zermürbend.",DE-CUST-09
+W2-C00050,W2-00143,what_to_change,"Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Das muss dieses Jahr gelöst werden.",DE-CUST-09
+W2-C00051,W2-00144,what_to_change,"Mein Vorgesetzter sagt unsere Einzelgespräche öfter ab, als sie stattfinden. So schwer sollte es nicht sein. Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen.",DE-CUST-09
+W2-C00052,W2-00144,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut. Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-CUST-09
+W2-C00053,W2-00149,what_to_change,"Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Das ist der Hauptgrund, warum sich Leute anderswo umsehen.",DE-CUST-09
+W2-C00054,W2-00149,what_works,"Eine Sache, die funktioniert: Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut. Das sollte überall Standard sein.",DE-CUST-09
+W2-C00055,W2-00151,what_to_change,Das Hauptproblem: Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. So schwer sollte es nicht sein.,DE-CUST-09
+W2-C00056,W2-00151,what_works,Wirklich: Mein Pate hat mir die ersten Wochen deutlich erleichtert. Bitte beibehalten.,DE-CUST-09
+W2-C00057,W2-00175,what_to_change,Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.,DE-CUST-10
+W2-C00058,W2-00177,what_to_change,"Ehrlich gesagt: Die Strategie ändert sich jedes Quartal und niemand erklärt, warum. Offen gesagt ist es zermürbend.",DE-CUST-10
+W2-C00059,W2-00181,what_to_change,"Neue werden über dem Gehalt derer eingestellt, die den Job schon machen.",DE-CUST-11
+W2-C00060,W2-00184,what_to_change,"Ganz direkt: Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Der Rest meiner Erfahrung hier ist positiv.",DE-CUST-11
+W2-C00061,W2-00184,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-CUST-11
+W2-C00062,W2-00192,what_to_change,"In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend. Offen gesagt ist es zermürbend.",DE-CUST-11
+W2-C00063,W2-00193,what_to_change,Der Genehmigungsprozess dauert länger als die Arbeit selbst.,DE-CUST-11
+W2-C00064,W2-00196,what_to_change,Ganz direkt: In jeder Besprechung dominieren dieselben Stimmen und der Rest gibt auf. Das muss dieses Jahr gelöst werden. Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an.,DE-CUST-12
+W2-C00065,W2-00198,what_works,"Eine Sache, die funktioniert: Mein Teamleiter steht hinter uns, wenn etwas schiefgeht, und das schafft Vertrauen.",DE-CUST-12
+W2-C00066,W2-00201,what_to_change,Die Büroregeln haben sich dieses Jahr zweimal ohne Erklärung geändert. Das muss dieses Jahr gelöst werden.,DE-CUST-12
+W2-C00067,W2-00201,what_works,"Eine Sache, die funktioniert: Mein Team ist wirklich offen und die Leute achten aufeinander. Das sollte überall Standard sein.",DE-CUST-12
+W2-C00068,W2-00212,what_to_change,"Ehrlich gesagt: Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. Das ist das Einzige, was ich ändern würde.",DE-FINA-01
+W2-C00069,W2-00212,what_works,Wirklich: Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-FINA-01
+W2-C00070,W2-00214,what_to_change,"Das Hauptproblem: Neue werden über dem Gehalt derer eingestellt, die den Job schon machen. Die Leitung redet von Transparenz und strukturiert dann ohne Vorwarnung um.",DE-FINA-01
+W2-C00071,W2-00214,what_works,Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback. Bitte beibehalten. Mein interner Wechsel im letzten Jahr ist wirklich gut gelaufen.,DE-FINA-01
+W2-C00072,W2-00220,what_to_change,Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. Ansonsten arbeitet man hier gern.,DE-FINA-01
+W2-C00073,W2-00222,what_to_change,Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Ansonsten arbeitet man hier gern.,DE-FINA-01
+W2-C00074,W2-00222,what_works,"Wirklich: Seit wir zwei Leute mehr sind, ist der Druck stark gesunken.",DE-FINA-01
+W2-C00075,W2-00231,what_to_change,"Ehrlich gesagt: Die Gehaltsbänder sind geheim, da kann man dem Verfahren nicht vertrauen. Das ist das Einzige, was ich ändern würde.",DE-FINA-02
+W2-C00076,W2-00231,what_works,"Wirklich: Die Flexibilität rund um die Schulzeiten ist der Hauptgrund, warum ich bleibe.",DE-FINA-02
+W2-C00077,W2-00236,what_to_change,"Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Ansonsten arbeitet man hier gern. Die Strategie ändert sich jedes Quartal und niemand erklärt, warum.",DE-FINA-02
+W2-C00078,W2-00236,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut. Bitte beibehalten.,DE-FINA-02
+W2-C00079,W2-00241,what_to_change,To be direct: my salary has not kept up with inflation for two years running.,DE-FINA-02
+W2-C00080,W2-00244,what_to_change,"Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt. Das ist der Hauptgrund, warum sich Leute anderswo umsehen.",DE-FINA-03
+W2-C00081,W2-00244,what_works,Mein Pate hat mir die ersten Wochen deutlich erleichtert. Das sollte überall Standard sein.,DE-FINA-03
+W2-C00082,W2-00246,what_works,"Wirklich: Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt. Bitte beibehalten.",DE-FINA-03
+W2-C00083,W2-00247,what_to_change,Das Hauptproblem: Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.,DE-FINA-03
+W2-C00084,W2-00263,what_to_change,"In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend.",DE-FINA-04
+W2-C00085,W2-00264,what_to_change,Ehrlich gesagt: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt. Der Rest meiner Erfahrung hier ist positiv.,DE-FINA-04
+W2-C00086,W2-00264,what_works,"Mein Teamleiter achtet auf unsere Arbeitsbelastung, und das macht einen echten Unterschied. Bitte beibehalten. Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.",DE-FINA-04
+W2-C00087,W2-00266,what_to_change,"Das Weiterbildungsbudget steht auf dem Papier, aber jeder Antrag wird verschoben. Das muss dieses Jahr gelöst werden.",DE-FINA-04
+W2-C00088,W2-00276,what_works,"Eine Sache, die funktioniert: Mein interner Wechsel im letzten Jahr ist wirklich gut gelaufen. Bitte beibehalten.",DE-FINA-05
+W2-C00089,W2-00283,what_to_change,"Das Weiterbildungsbudget steht auf dem Papier, aber jeder Antrag wird verschoben. Das muss dieses Jahr gelöst werden. Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.",DE-FINA-05
+W2-C00090,W2-00286,what_to_change,"Neue werden über dem Gehalt derer eingestellt, die den Job schon machen.",DE-FINA-05
+W2-C00091,W2-00289,what_to_change,Ehrlich gesagt: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.,DE-FINA-05
+W2-C00092,W2-00289,what_works,Mein Pate hat mir die ersten Wochen deutlich erleichtert.,DE-FINA-05
+W2-C00093,W2-00291,what_works,"Eine Sache, die funktioniert: Die Flexibilität rund um die Schulzeiten ist der Hauptgrund, warum ich bleibe.",DE-HR-01
+W2-C00094,W2-00298,what_to_change,Das Hauptproblem: Von meiner Stelle ist kein Weg zur nächsten erkennbar. Der Rest meiner Erfahrung hier ist positiv.,DE-HR-01
+W2-C00095,W2-00299,what_to_change,"Das Weiterbildungsbudget steht auf dem Papier, aber jeder Antrag wird verschoben. Das muss dieses Jahr gelöst werden.",DE-HR-01
+W2-C00096,W2-00303,what_to_change,"Ehrlich gesagt: Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt.",DE-HR-01
+W2-C00097,W2-00303,what_works,"Wirklich: Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich. Bitte beibehalten.",DE-HR-01
+W2-C00098,W2-00305,what_works,"Mein Teamleiter steht hinter uns, wenn etwas schiefgeht, und das schafft Vertrauen.",DE-HR-01
+W2-C00099,W2-00309,what_to_change,"Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts. Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-HR-02
+W2-C00100,W2-00309,what_works,"Eine Sache, die funktioniert: Seit wir zwei Leute mehr sind, ist der Druck stark gesunken.",DE-HR-02
+W2-C00101,W2-00318,what_to_change,"Ganz direkt: Das Weiterbildungsbudget steht auf dem Papier, aber jeder Antrag wird verschoben. Ansonsten arbeitet man hier gern.",DE-HR-02
+W2-C00102,W2-00319,what_to_change,"Das Hauptproblem: Ich bin seit vier Jahren in derselben Stufe, ohne ein Gespräch darüber, wie es weitergeht. Offen gesagt ist es zermürbend. Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein.",DE-HR-02
+W2-C00103,W2-00323,what_to_change,"Ganz direkt: Neue werden über dem Gehalt derer eingestellt, die den Job schon machen.",DE-HR-03
+W2-C00104,W2-00323,what_works,Auf der letzten Betriebsversammlung wurden die schwierigen Fragen ehrlich beantwortet.,DE-HR-03
+W2-C00105,W2-00325,what_to_change,Ehrlich gesagt: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. So schwer sollte es nicht sein.,DE-HR-03
+W2-C00106,W2-00325,what_works,Wirklich: Mein Pate hat mir die ersten Wochen deutlich erleichtert.,DE-HR-03
+W2-C00107,W2-00331,what_works,Wirklich: Mein Team ist wirklich offen und die Leute achten aufeinander. Mein Pate hat mir die ersten Wochen deutlich erleichtert.,DE-HR-03
+W2-C00108,W2-00338,what_to_change,"Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts. Offen gesagt ist es zermürbend. Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt.",DE-HR-04
+W2-C00109,W2-00338,what_works,Wirklich: Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-HR-04
+W2-C00110,W2-00340,what_to_change,Ehrlich gesagt: Ich habe dasselbe Problem dreimal angesprochen und nichts ist passiert. So schwer sollte es nicht sein.,DE-HR-04
+W2-C00111,W2-00340,what_works,Wirklich: Mein Pate hat mir die ersten Wochen deutlich erleichtert. Das sollte überall Standard sein.,DE-HR-04
+W2-C00112,W2-00346,what_to_change,Ganz direkt: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. So schwer sollte es nicht sein.,DE-HR-04
+W2-C00113,W2-00346,what_works,"Eine Sache, die funktioniert: Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt. Das sollte überall Standard sein.",DE-HR-04
+W2-C00114,W2-00349,what_to_change,Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität.,DE-HR-05
+W2-C00115,W2-00350,what_to_change,To be direct: we hear about decisions that affect us from other teams first. The rest of my experience here is positive.,DE-HR-05
+W2-C00116,W2-00356,what_to_change,"Das Hauptproblem: Befördert werden die, die bei der Leitung sichtbar sind, nicht die, die liefern. So schwer sollte es nicht sein.",DE-HR-05
+W2-C00117,W2-00357,what_works,Mein Pate hat mir die ersten Wochen deutlich erleichtert. Bitte beibehalten.,DE-HR-05
+W2-C00118,W2-00358,what_to_change,"Ehrlich gesagt: Ich beantworte um 22 Uhr Nachrichten, weil es anders nicht zu schaffen ist. So schwer sollte es nicht sein. Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.",DE-HR-05
+W2-C00119,W2-00358,what_works,"Wirklich: Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt. Bitte beibehalten.",DE-HR-05
+W2-C00120,W2-00371,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-OPER-01
+W2-C00121,W2-00382,what_to_change,Ehrlich gesagt: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Ich sehe mich schon nach anderen Möglichkeiten um.,DE-OPER-02
+W2-C00122,W2-00388,what_to_change,"Feedback kommt nur, wenn etwas schiefläuft. Das ist der Hauptgrund, warum sich Leute anderswo umsehen.",DE-OPER-02
+W2-C00123,W2-00390,what_to_change,"My manager avoids difficult conversations, so problems in the team just continue. It should not be this hard.",DE-OPER-02
+W2-C00124,W2-00390,what_works,"Genuinely, the new scheduling tool has saved us hours every week. Please keep it.",DE-OPER-02
+W2-C00125,W2-00392,what_works,"Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-OPER-02
+W2-C00126,W2-00393,what_to_change,"In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend. So schwer sollte es nicht sein. Feedback kommt nur, wenn etwas schiefläuft.",DE-OPER-02
+W2-C00127,W2-00394,what_to_change,Das Hauptproblem: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Ich sehe mich schon nach anderen Möglichkeiten um.,DE-OPER-02
+W2-C00128,W2-00395,what_to_change,"Das Hauptproblem: In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend. Ansonsten arbeitet man hier gern.",DE-OPER-02
+W2-C00129,W2-00395,what_works,"Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen.",DE-OPER-02
+W2-C00130,W2-00400,what_to_change,"Honestly, my manager avoids difficult conversations, so problems in the team just continue. It should not be this hard.",DE-OPER-03
+W2-C00131,W2-00403,what_to_change,Das Hauptproblem: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt.,DE-OPER-03
+W2-C00132,W2-00403,what_works,Wirklich: Mein Team ist wirklich offen und die Leute achten aufeinander. Bitte beibehalten.,DE-OPER-03
+W2-C00133,W2-00413,what_to_change,Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts. So schwer sollte es nicht sein.,DE-OPER-03
+W2-C00134,W2-00417,what_works,"Eine Sache, die funktioniert: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback. Das hybride Arbeiten passt gut für mich und mein Team stimmt es vernünftig ab.",DE-OPER-04
+W2-C00135,W2-00420,what_to_change,"Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte.",DE-OPER-04
+W2-C00136,W2-00420,what_works,"Eine Sache, die funktioniert: Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-OPER-04
+W2-C00137,W2-00421,what_to_change,"Die Strategie ändert sich jedes Quartal und niemand erklärt, warum. Das ist der Hauptgrund, warum sich Leute anderswo umsehen.",DE-OPER-04
+W2-C00138,W2-00430,what_to_change,Ehrlich gesagt: Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität. Ansonsten arbeitet man hier gern.,DE-OPER-04
+W2-C00139,W2-00435,what_to_change,"Die Zusatzleistungen sind in Ordnung, aber das Grundgehalt liegt unter dem, was mir anderswo geboten wird. Offen gesagt ist es zermürbend.",DE-OPER-05
+W2-C00140,W2-00437,what_to_change,Das Hauptproblem: Von meiner Stelle ist kein Weg zur nächsten erkennbar. Das muss dieses Jahr gelöst werden.,DE-OPER-05
+W2-C00141,W2-00437,what_works,Wirklich: Auf der letzten Betriebsversammlung wurden die schwierigen Fragen ehrlich beantwortet. Das sollte überall Standard sein.,DE-OPER-05
+W2-C00142,W2-00439,what_to_change,Das Hauptproblem: Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität. Das muss dieses Jahr gelöst werden. Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.,DE-OPER-05
+W2-C00143,W2-00439,what_works,"Eine Sache, die funktioniert: Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen.",DE-OPER-05
+W2-C00144,W2-00441,what_to_change,"Ehrlich gesagt: Letztes Jahr haben zwei Leute mein Team verlassen und keiner wurde ersetzt, die Arbeit ist einfach bei uns gelandet. Offen gesagt ist es zermürbend. Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt.",DE-OPER-05
+W2-C00145,W2-00442,what_to_change,"Ganz direkt: Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte. Das ist das Einzige, was ich ändern würde.",DE-OPER-05
+W2-C00146,W2-00442,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander. Bitte beibehalten.,DE-OPER-05
+W2-C00147,W2-00445,what_to_change,"Befördert werden die, die bei der Leitung sichtbar sind, nicht die, die liefern. Das ist das Einzige, was ich ändern würde.",DE-OPER-05
+W2-C00148,W2-00445,what_works,"Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt. Bitte beibehalten.",DE-OPER-05
+W2-C00149,W2-00449,what_works,"Wirklich: Das Lob für das Team in unserer Monatsrunde ist eine Kleinigkeit, die wirkt.",DE-OPER-06
+W2-C00150,W2-00453,what_to_change,"Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt. Das ist das Einzige, was ich ändern würde.",DE-OPER-06
+W2-C00151,W2-00454,what_works,My team lead backs us up when things go wrong and that builds trust. Please keep it.,DE-OPER-06
+W2-C00152,W2-00470,what_to_change,"Ganz direkt: Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Ansonsten arbeitet man hier gern.",DE-OPER-07
+W2-C00153,W2-00470,what_works,"Mein Vorgesetzter legt Wert darauf, gute Arbeit öffentlich anzuerkennen.",DE-OPER-07
+W2-C00154,W2-00481,what_to_change,"In meiner ersten Woche hatte ich keinen Laptop, und das war bezeichnend. So schwer sollte es nicht sein.",DE-OPER-07
+W2-C00155,W2-00482,what_to_change,"Das Hauptproblem: Ich bin seit vier Jahren in derselben Stufe, ohne ein Gespräch darüber, wie es weitergeht.",DE-OPER-07
+W2-C00156,W2-00482,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander. Das sollte überall Standard sein.,DE-OPER-07
+W2-C00157,W2-00490,what_to_change,"The main issue is that two people left my team last year and neither was replaced, so the work just moved to us. The rest of my experience here is positive.",DE-OPER-08
+W2-C00158,W2-00493,what_to_change,"Die Gehaltsbänder sind geheim, da kann man dem Verfahren nicht vertrauen. So schwer sollte es nicht sein.",DE-OPER-08
+W2-C00159,W2-00495,what_to_change,Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt.,DE-OPER-08
+W2-C00160,W2-00501,what_to_change,"Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte. Das muss dieses Jahr gelöst werden.",DE-OPER-09
+W2-C00161,W2-00506,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander. Das sollte überall Standard sein.,DE-OPER-09
+W2-C00162,W2-00508,what_to_change,Der Genehmigungsprozess dauert länger als die Arbeit selbst.,DE-OPER-09
+W2-C00163,W2-00509,what_to_change,"Ganz direkt: Ich beantworte um 22 Uhr Nachrichten, weil es anders nicht zu schaffen ist. Ansonsten arbeitet man hier gern.",DE-OPER-09
+W2-C00164,W2-00509,what_works,"Eine Sache, die funktioniert: Mein Entwicklungsplan ist ernst gemeint und wir schauen ihn uns wirklich an. Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback.",DE-OPER-09
+W2-C00165,W2-00511,what_to_change,"Honestly, my first month was three days of induction and then nothing.",DE-OPER-09
+W2-C00166,W2-00512,what_to_change,"I did not have a laptop for my first week, which set the tone. The rest of my experience here is positive.",DE-OPER-09
+W2-C00167,W2-00517,what_to_change,Holiday requests get refused because we do not have the cover. It should not be this hard. The approval process takes longer than the work itself.,DE-OPER-10
+W2-C00168,W2-00517,what_works,"Genuinely, my onboarding buddy made the first weeks much easier. That should be the standard everywhere.",DE-OPER-10
+W2-C00169,W2-00519,what_to_change,"Ganz direkt: Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt. Das ist der Hauptgrund, warum sich Leute anderswo umsehen. Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.",DE-OPER-10
+W2-C00170,W2-00519,what_works,"Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt.",DE-OPER-10
+W2-C00171,W2-00521,what_to_change,My first month was three days of induction and then nothing. It is the one thing I would change.,DE-OPER-10
+W2-C00172,W2-00526,what_to_change,Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität.,DE-OPER-10
+W2-C00173,W2-00527,what_to_change,"Ehrlich gesagt: Urlaubsanträge werden abgelehnt, weil es keine Vertretung gibt. Ich sehe mich schon nach anderen Möglichkeiten um. Der Genehmigungsprozess dauert länger als die Arbeit selbst.",DE-OPER-10
+W2-C00174,W2-00529,what_to_change,"Ich pendle eine Stunde, um in Videocalls zu sitzen, die ich von zu Hause führen könnte.",DE-OPER-10
+W2-C00175,W2-00529,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-OPER-10
+W2-C00176,W2-00530,what_to_change,Das Hauptproblem: Der Zugang zu einem Tool dauert Wochen und niemand ist für den Prozess zuständig. Seit der letzten Umfrage hat sich nichts geändert.,DE-OPER-10
+W2-C00177,W2-00531,what_to_change,Der Zugang zu einem Tool dauert Wochen und niemand ist für den Prozess zuständig. Das muss dieses Jahr gelöst werden.,DE-OPER-10
+W2-C00178,W2-00537,what_to_change,"Feedback kommt nur, wenn etwas schiefläuft. Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.",DE-OPER-11
+W2-C00179,W2-00537,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-OPER-11
+W2-C00180,W2-00539,what_works,"Eine Sache, die funktioniert: Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt.",DE-OPER-11
+W2-C00181,W2-00540,what_to_change,"Neue werden über dem Gehalt derer eingestellt, die den Job schon machen. Die Schichtpläne kommen zu spät, um irgendetwas planen zu können.",DE-OPER-11
+W2-C00182,W2-00540,what_works,"Eine Sache, die funktioniert: Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen. Die Flexibilität rund um die Schulzeiten ist der Hauptgrund, warum ich bleibe.",DE-OPER-11
+W2-C00183,W2-00543,what_to_change,"Ganz direkt: Das Weiterbildungsbudget steht auf dem Papier, aber jeder Antrag wird verschoben. Das ist der Hauptgrund, warum sich Leute anderswo umsehen.",DE-OPER-11
+W2-C00184,W2-00543,what_works,"Wirklich: Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen.",DE-OPER-11
+W2-C00185,W2-00545,what_to_change,Ganz direkt: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Offen gesagt ist es zermürbend.,DE-OPER-11
+W2-C00186,W2-00554,what_works,One thing that works: i can raise a concern here without worrying about how it will be taken.,DE-SALE-01
+W2-C00187,W2-00561,what_to_change,Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt. So schwer sollte es nicht sein.,DE-SALE-01
+W2-C00188,W2-00561,what_works,"Eine Sache, die funktioniert: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback.",DE-SALE-01
+W2-C00189,W2-00565,what_to_change,Feedback only arrives when something goes wrong.,DE-SALE-01
+W2-C00190,W2-00565,what_works,The new scheduling tool has saved us hours every week. That should be the standard everywhere.,DE-SALE-01
+W2-C00191,W2-00566,what_works,Mein Pate hat mir die ersten Wochen deutlich erleichtert. Das sollte überall Standard sein.,DE-SALE-02
+W2-C00192,W2-00575,what_to_change,"Das Hauptproblem: Ich habe dasselbe Problem dreimal angesprochen und nichts ist passiert. So schwer sollte es nicht sein. Die Strategie ändert sich jedes Quartal und niemand erklärt, warum.",DE-SALE-02
+W2-C00193,W2-00575,what_works,"Wirklich: Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut. Mein Teamleiter steht hinter uns, wenn etwas schiefgeht, und das schafft Vertrauen.",DE-SALE-02
+W2-C00194,W2-00576,what_to_change,"Unsere Systeme sind nicht verbunden, also geben wir dieselben Daten zweimal ein. Die Zusatzleistungen sind in Ordnung, aber das Grundgehalt liegt unter dem, was mir anderswo geboten wird.",DE-SALE-02
+W2-C00195,W2-00576,what_works,"Wirklich: Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen. Das sollte überall Standard sein. Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback.",DE-SALE-02
+W2-C00196,W2-00578,what_to_change,"Ganz direkt: Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-SALE-02
+W2-C00197,W2-00590,what_to_change,"Das Hauptproblem: Die Zusatzleistungen sind in Ordnung, aber das Grundgehalt liegt unter dem, was mir anderswo geboten wird. Das muss dieses Jahr gelöst werden.",DE-SALE-03
+W2-C00198,W2-00590,what_works,"Eine Sache, die funktioniert: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback. Bitte beibehalten. Die Richtung für das Jahr ist klar und ich sehe, wie meine Arbeit dazu passt.",DE-SALE-03
+W2-C00199,W2-00600,what_works,Wirklich: Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-SALE-04
+W2-C00200,W2-00602,what_to_change,Ehrlich gesagt: Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität. Ich sehe mich schon nach anderen Möglichkeiten um.,DE-SALE-04
+W2-C00201,W2-00608,what_to_change,"Das Hauptproblem: Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Das ist der Hauptgrund, warum sich Leute anderswo umsehen. Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt.",DE-SALE-04
+W2-C00202,W2-00614,what_to_change,"Die Leitung redet von Transparenz und strukturiert dann ohne Vorwarnung um. Das ist der Hauptgrund, warum sich Leute anderswo umsehen. Die Zusatzleistungen sind in Ordnung, aber das Grundgehalt liegt unter dem, was mir anderswo geboten wird.",DE-SALE-05
+W2-C00203,W2-00615,what_to_change,"Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Die Schichtpläne kommen zu spät, um irgendetwas planen zu können.",DE-SALE-05
+W2-C00204,W2-00615,what_works,Wirklich: Mein Vorgesetzter unterstützt mich wirklich und gibt mir hilfreiches Feedback. Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-SALE-05
+W2-C00205,W2-00622,what_to_change,"Von meiner Stelle ist kein Weg zur nächsten erkennbar. So schwer sollte es nicht sein. Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-SALE-05
+W2-C00206,W2-00622,what_works,Das neue Planungstool spart uns jede Woche Stunden.,DE-SALE-05
+W2-C00207,W2-00628,what_to_change,Das Hauptproblem: Von meiner Stelle ist kein Weg zur nächsten erkennbar. So schwer sollte es nicht sein. Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.,DE-SALE-06
+W2-C00208,W2-00628,what_works,"Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen. Das sollte überall Standard sein.",DE-SALE-06
+W2-C00209,W2-00631,what_to_change,"Ich beantworte um 22 Uhr Nachrichten, weil es anders nicht zu schaffen ist. So schwer sollte es nicht sein. Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts.",DE-SALE-06
+W2-C00210,W2-00637,what_works,"Eine Sache, die funktioniert: Mein Team ist wirklich offen und die Leute achten aufeinander. Das sollte überall Standard sein.",DE-SALE-06
+W2-C00211,W2-00641,what_to_change,Ganz direkt: Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität. So schwer sollte es nicht sein.,DE-TECH-01
+W2-C00212,W2-00641,what_works,"Mein Teamleiter steht hinter uns, wenn etwas schiefgeht, und das schafft Vertrauen. Bitte beibehalten. Das neue Planungstool spart uns jede Woche Stunden.",DE-TECH-01
+W2-C00213,W2-00648,what_works,"Genuinely, i always know where I stand with my manager, which I value. Please keep it. Since we added two people the pressure has come down a lot.",DE-TECH-01
+W2-C00214,W2-00649,what_to_change,"Der Genehmigungsprozess dauert länger als die Arbeit selbst. Das ist das Einzige, was ich ändern würde.",DE-TECH-01
+W2-C00215,W2-00653,what_to_change,"Honestly, there is no visible route from my role to the next one. This needs fixing this year.",DE-TECH-01
+W2-C00216,W2-00653,what_works,"Genuinely, i always know where I stand with my manager, which I value.",DE-TECH-01
+W2-C00217,W2-00656,what_to_change,Ganz direkt: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.,DE-TECH-01
+W2-C00218,W2-00656,what_works,"Wirklich: Ich kann hier Bedenken äußern, ohne mir Sorgen zu machen, wie sie ankommen. Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-TECH-01
+W2-C00219,W2-00658,what_to_change,Die Leitung redet von Transparenz und strukturiert dann ohne Vorwarnung um. So schwer sollte es nicht sein.,DE-TECH-02
+W2-C00220,W2-00659,what_to_change,Das Hauptproblem: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt.,DE-TECH-02
+W2-C00221,W2-00661,what_works,Der Rentenzuschuss und die zusätzlichen Urlaubstage sind wirklich gut.,DE-TECH-02
+W2-C00222,W2-00663,what_to_change,Das Hauptproblem: Die Büroregeln haben sich dieses Jahr zweimal ohne Erklärung geändert. Der Rest meiner Erfahrung hier ist positiv.,DE-TECH-02
+W2-C00223,W2-00664,what_works,Wirklich: Mein Pate hat mir die ersten Wochen deutlich erleichtert. Mein Entwicklungsplan ist ernst gemeint und wir schauen ihn uns wirklich an.,DE-TECH-02
+W2-C00224,W2-00673,what_to_change,I commute an hour to sit on video calls I could take from home. It should not be this hard.,DE-TECH-02
+W2-C00225,W2-00673,what_works,"Genuinely, my team is genuinely welcoming and people look out for each other.",DE-TECH-02
+W2-C00226,W2-00674,what_to_change,"To be direct: my manager avoids difficult conversations, so problems in the team just continue. Otherwise this is a good place to work.",DE-TECH-03
+W2-C00227,W2-00679,what_to_change,Das Hauptproblem: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt. Das muss dieses Jahr gelöst werden.,DE-TECH-03
+W2-C00228,W2-00680,what_to_change,"Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Ansonsten arbeitet man hier gern. Die Gehaltsbänder sind geheim, da kann man dem Verfahren nicht vertrauen.",DE-TECH-03
+W2-C00229,W2-00680,what_works,Wirklich: Das neue Planungstool spart uns jede Woche Stunden. Bitte beibehalten.,DE-TECH-03
+W2-C00230,W2-00685,what_to_change,Das Team hat ein schwieriges Projekt abgeschlossen und außerhalb hat es niemand bemerkt. Das muss dieses Jahr gelöst werden.,DE-TECH-03
+W2-C00231,W2-00685,what_works,Wirklich: Mein Team ist wirklich offen und die Leute achten aufeinander.,DE-TECH-03
+W2-C00232,W2-00686,what_to_change,"Ganz direkt: Von Entscheidungen, die uns betreffen, hören wir zuerst aus anderen Teams.",DE-TECH-03
+W2-C00233,W2-00686,what_works,Mein Entwicklungsplan ist ernst gemeint und wir schauen ihn uns wirklich an. Das sollte überall Standard sein.,DE-TECH-03
+W2-C00234,W2-00689,what_to_change,"Das Hauptproblem: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Das ist das Einzige, was ich ändern würde.",DE-TECH-03
+W2-C00235,W2-00689,what_works,"Mein Teamleiter achtet auf unsere Arbeitsbelastung, und das macht einen echten Unterschied.",DE-TECH-03
+W2-C00236,W2-00691,what_to_change,New joiners are hired above people already doing the job. Shift patterns get published too late to plan anything around them.,DE-TECH-04
+W2-C00237,W2-00691,what_works,One thing that works: my onboarding buddy made the first weeks much easier. The direction for the year is clear and I can see how my work fits.,DE-TECH-04
+W2-C00238,W2-00694,what_to_change,"Das Hauptproblem: Mein Vorgesetzter sagt unsere Einzelgespräche öfter ab, als sie stattfinden. Die Betriebsversammlungen sind Durchsagen, keine Gespräche: Fragen werden gefiltert.",DE-TECH-04
+W2-C00239,W2-00694,what_works,Mein Team ist wirklich offen und die Leute achten aufeinander. Das sollte überall Standard sein.,DE-TECH-04
+W2-C00240,W2-00696,what_to_change,"Alles Wichtige wird auf Englisch entschieden, in einem Tempo, das den halben Raum ausschließt. Ansonsten arbeitet man hier gern.",DE-TECH-04
+W2-C00241,W2-00696,what_works,"Wirklich: Seit wir zwei Leute mehr sind, ist der Druck stark gesunken.",DE-TECH-04
+W2-C00242,W2-00697,what_to_change,Wir sind dauerhaft unterbesetzt und die Überstunden fühlen sich nicht mehr freiwillig an. Ansonsten arbeitet man hier gern.,DE-TECH-04
+W2-C00243,W2-00699,what_to_change,"Befördert werden die, die bei der Leitung sichtbar sind, nicht die, die liefern.",DE-TECH-04
+W2-C00244,W2-00701,what_to_change,"Ehrlich gesagt: Neue werden über dem Gehalt derer eingestellt, die den Job schon machen. Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an.",DE-TECH-04
+W2-C00245,W2-00701,what_works,"Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich.",DE-TECH-04
+W2-C00246,W2-00707,what_to_change,"Ganz direkt: Ich bin seit vier Jahren in derselben Stufe, ohne ein Gespräch darüber, wie es weitergeht. Das muss dieses Jahr gelöst werden.",DE-TECH-05
+W2-C00247,W2-00707,what_works,Das neue Planungstool spart uns jede Woche Stunden.,DE-TECH-05
+W2-C00248,W2-00711,what_to_change,"Das Hauptproblem: Die Betriebsversammlungen sind Durchsagen, keine Gespräche: Fragen werden gefiltert. Das muss dieses Jahr gelöst werden. Mein Vorgesetzter meidet schwierige Gespräche, deshalb gehen die Probleme im Team einfach weiter.",DE-TECH-05
+W2-C00249,W2-00712,what_to_change,"Ich bin seit vier Jahren in derselben Stufe, ohne ein Gespräch darüber, wie es weitergeht. So schwer sollte es nicht sein.",DE-TECH-05
+W2-C00250,W2-00718,what_to_change,"Ich beantworte um 22 Uhr Nachrichten, weil es anders nicht zu schaffen ist. Ansonsten arbeitet man hier gern. In jeder Besprechung dominieren dieselben Stimmen und der Rest gibt auf.",DE-TECH-05
+W2-C00251,W2-00719,what_works,"Das hybride Arbeiten passt gut für mich und mein Team stimmt es vernünftig ab. Mein Vorgesetzter legt Wert darauf, gute Arbeit öffentlich anzuerkennen.",DE-TECH-05
+W2-C00252,W2-00720,what_to_change,Gute Arbeit wird erwartet und nie erwähnt; Fehler werden sofort angesprochen. Das muss dieses Jahr gelöst werden.,DE-TECH-05
+W2-C00253,W2-00720,what_works,Das hybride Arbeiten passt gut für mich und mein Team stimmt es vernünftig ab. Bitte beibehalten.,DE-TECH-05
+W2-C00254,W2-00727,what_to_change,Das Hauptproblem: Die Anerkennung endet bei meinem Vorgesetzten und kommt nie weiter oben an. Ansonsten arbeitet man hier gern.,DE-TECH-06
+W2-C00255,W2-00727,what_works,"Eine Sache, die funktioniert: Bei meinem Vorgesetzten weiß ich immer, woran ich bin, und das schätze ich. Das sollte überall Standard sein.",DE-TECH-06
+W2-C00256,W2-00730,what_to_change,Ehrlich gesagt: Mein Gehalt hält seit zwei Jahren nicht mit der Inflation Schritt. Der Rest meiner Erfahrung hier ist positiv.,DE-TECH-06
+W2-C00257,W2-00730,what_works,"Eine Sache, die funktioniert: Mein Teamleiter achtet auf unsere Arbeitsbelastung, und das macht einen echten Unterschied.",DE-TECH-06
+W2-C00258,W2-00731,what_to_change,Ehrlich gesagt: Mein erster Monat bestand aus drei Tagen Einarbeitung und dann nichts. Jede Woche löschen wir Brände; für Geplantes bleibt keine Kapazität.,DE-TECH-06
+W2-C00259,W2-00731,what_works,"Wirklich: Mein Vorgesetzter legt Wert darauf, gute Arbeit öffentlich anzuerkennen. Bitte beibehalten.",DE-TECH-06
+W2-C00260,W2-00733,what_works,"Eine Sache, die funktioniert: Mein Teamleiter steht hinter uns, wenn etwas schiefgeht, und das schafft Vertrauen. Das sollte überall Standard sein.",DE-TECH-06
+W2-C00261,W2-00740,what_to_change,Das Hauptproblem: Der Genehmigungsprozess dauert länger als die Arbeit selbst. Das muss dieses Jahr gelöst werden.,DE-TECH-06
+W2-C00262,W2-00741,what_works,Wirklich: Auf der letzten Betriebsversammlung wurden die schwierigen Fragen ehrlich beantwortet. Das sollte überall Standard sein.,DE-TECH-06
+W2-C00263,W2-00749,what_to_change,"Para ser directo: El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. No debería ser tan difícil. Nuestros sistemas no se comunican, así que metemos los mismos datos dos veces.",ES-CUST-01
+W2-C00264,W2-00750,what_to_change,To be direct: feedback only arrives when something goes wrong. It should not be this hard. Strategy changes every quarter and nobody explains why.,ES-CUST-01
+W2-C00265,W2-00750,what_works,"Genuinely, my team is genuinely welcoming and people look out for each other.",ES-CUST-01
+W2-C00266,W2-00762,what_to_change,"Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran. Francamente, es agotador.",ES-CUST-02
+W2-C00267,W2-00773,what_works,"Mi responsable me apoya de verdad y me da un feedback útil. Que siga así, por favor.",ES-CUST-02
+W2-C00268,W2-00784,what_to_change,El reconocimiento se queda en mi responsable y nunca llega más arriba. Hay que arreglarlo este año. Nos enteramos de las decisiones que nos afectan por otros equipos.,ES-CUST-03
+W2-C00269,W2-00792,what_to_change,Sinceramente: Los turnos se publican demasiado tarde para poder organizarse.,ES-CUST-03
+W2-C00270,W2-00792,what_works,Una cosa que funciona: En la última reunión general respondieron con honestidad a las preguntas difíciles.,ES-CUST-03
+W2-C00271,W2-00794,what_to_change,Sinceramente: Tardo una hora en llegar para estar en videollamadas que podría hacer desde casa. Por lo demás es un buen sitio para trabajar. Mi salario lleva dos años por debajo de la inflación.,ES-CUST-03
+W2-C00272,W2-00794,what_works,"De verdad: Mi responsable me apoya de verdad y me da un feedback útil. Que siga así, por favor.",ES-CUST-03
+W2-C00273,W2-00797,what_works,En la última reunión general respondieron con honestidad a las preguntas difíciles. Debería ser la norma en todas partes.,ES-CUST-04
+W2-C00274,W2-00805,what_works,Una cosa que funciona: Mi equipo es muy acogedor y la gente se cuida entre sí.,ES-CUST-04
+W2-C00275,W2-00807,what_to_change,"El problema principal: El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. Es lo único que cambiaría.",ES-CUST-04
+W2-C00276,W2-00807,what_works,Los agradecimientos al equipo en la reunión mensual son un detalle que funciona.,ES-CUST-04
+W2-C00277,W2-00808,what_to_change,El problema principal: Las bandas salariales son secretas y así es imposible confiar en el proceso. Nada ha cambiado desde la última encuesta.,ES-CUST-04
+W2-C00278,W2-00809,what_to_change,El reconocimiento se queda en mi responsable y nunca llega más arriba.,ES-CUST-04
+W2-C00279,W2-00810,what_to_change,"El problema principal: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios. Por lo demás es un buen sitio para trabajar.",ES-CUST-04
+W2-C00280,W2-00810,what_works,"Con mi responsable siempre sé a qué atenerme, y lo valoro. Debería ser la norma en todas partes. Los agradecimientos al equipo en la reunión mensual son un detalle que funciona.",ES-CUST-04
+W2-C00281,W2-00811,what_to_change,"El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. No debería ser tan difícil.",ES-CUST-05
+W2-C00282,W2-00812,what_to_change,"El problema principal: Mi primera semana no tenía portátil, y eso marcó el tono. Nada ha cambiado desde la última encuesta. Todo lo importante se decide en inglés a una velocidad que excluye a media sala.",ES-CUST-05
+W2-C00283,W2-00814,what_to_change,Sinceramente: Llevo cuatro años en la misma categoría sin que nadie me hable del siguiente paso. El resto de mi experiencia aquí es positiva. Tardo una hora en llegar para estar en videollamadas que podría hacer desde casa.,ES-CUST-05
+W2-C00284,W2-00814,what_works,"De verdad: Con mi responsable siempre sé a qué atenerme, y lo valoro.",ES-CUST-05
+W2-C00285,W2-00828,what_to_change,Tardo una hora en llegar para estar en videollamadas que podría hacer desde casa. Hay que arreglarlo este año.,ES-CUST-06
+W2-C00286,W2-00833,what_works,"Una cosa que funciona: Mi compañero de acogida me hizo mucho más fáciles las primeras semanas. Que siga así, por favor. La nueva herramienta de planificación nos ahorra horas cada semana.",ES-CUST-06
+W2-C00287,W2-00839,what_to_change,Para ser directo: Las mismas voces dominan todas las reuniones y los demás dejamos de intentarlo. Hay que arreglarlo este año.,ES-CUST-06
+W2-C00288,W2-00839,what_works,Una cosa que funciona: La nueva herramienta de planificación nos ahorra horas cada semana.,ES-CUST-06
+W2-C00289,W2-00840,what_works,"De verdad: Con mi responsable siempre sé a qué atenerme, y lo valoro. Debería ser la norma en todas partes.",ES-CUST-06
+W2-C00290,W2-00849,what_to_change,Para ser directo: Los turnos se publican demasiado tarde para poder organizarse.,ES-CUST-07
+W2-C00291,W2-00852,what_to_change,El problema principal: Nos enteramos de las decisiones que nos afectan por otros equipos. Por lo demás es un buen sitio para trabajar.,ES-CUST-07
+W2-C00292,W2-00852,what_works,De verdad: Mi equipo es muy acogedor y la gente se cuida entre sí. Debería ser la norma en todas partes.,ES-CUST-07
+W2-C00293,W2-00854,what_to_change,A los nuevos los contratan con un sueldo más alto que a quienes ya hacen el trabajo.,ES-CUST-07
+W2-C00294,W2-00854,what_works,"Mi responsable se asegura de reconocer en público el buen trabajo. Debería ser la norma en todas partes. Desde que somos dos más, la presión ha bajado mucho.",ES-CUST-07
+W2-C00295,W2-00856,what_to_change,"Nuestros sistemas no se comunican, así que metemos los mismos datos dos veces. No debería ser tan difícil.",ES-CUST-07
+W2-C00296,W2-00856,what_works,Aquí puedo plantear una preocupación sin miedo a cómo se la tomen.,ES-CUST-07
+W2-C00297,W2-00857,what_to_change,Sinceramente: El reconocimiento se queda en mi responsable y nunca llega más arriba. Por lo demás es un buen sitio para trabajar.,ES-CUST-07
+W2-C00298,W2-00858,what_to_change,Las bandas salariales son secretas y así es imposible confiar en el proceso. Hay que arreglarlo este año.,ES-CUST-08
+W2-C00299,W2-00858,what_works,En la última reunión general respondieron con honestidad a las preguntas difíciles. Debería ser la norma en todas partes.,ES-CUST-08
+W2-C00300,W2-00859,what_to_change,Para ser directo: Rechazan las vacaciones porque no hay quien nos cubra. El feedback solo llega cuando algo sale mal.,ES-CUST-08
+W2-C00301,W2-00870,what_to_change,"The pay bands are a secret, which makes it impossible to trust the process. It is the one thing I would change.",ES-CUST-08
+W2-C00302,W2-00870,what_works,The new scheduling tool has saved us hours every week.,ES-CUST-08
+W2-C00303,W2-00871,what_to_change,Sinceramente: Las bandas salariales son secretas y así es imposible confiar en el proceso. Nada ha cambiado desde la última encuesta. No veo ningún camino de mi puesto al siguiente.,ES-CUST-08
+W2-C00304,W2-00873,what_to_change,"El problema principal: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios. Ya estoy mirando otras opciones.",ES-CUST-08
+W2-C00305,W2-00883,what_to_change,El reconocimiento se queda en mi responsable y nunca llega más arriba.,ES-CUST-09
+W2-C00306,W2-00883,what_works,"Una cosa que funciona: Con mi responsable siempre sé a qué atenerme, y lo valoro. Que siga así, por favor.",ES-CUST-09
+W2-C00307,W2-00894,what_to_change,"Sinceramente: El equipo sacó adelante un proyecto difícil y nadie de fuera se dio cuenta. Hay que arreglarlo este año. Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran.",ES-FINA-01
+W2-C00308,W2-00895,what_works,Mi responsable se asegura de reconocer en público el buen trabajo. Debería ser la norma en todas partes.,ES-FINA-01
+W2-C00309,W2-00902,what_to_change,"El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. Hay que arreglarlo este año.",ES-FINA-01
+W2-C00310,W2-00907,what_to_change,Para ser directo: Contratamos fuera para puestos a los que podría llegar gente de dentro. Por lo demás es un buen sitio para trabajar.,ES-FINA-02
+W2-C00311,W2-00907,what_works,"Mi responsable me apoya de verdad y me da un feedback útil. Que siga así, por favor. Los agradecimientos al equipo en la reunión mensual son un detalle que funciona.",ES-FINA-02
+W2-C00312,W2-00919,what_to_change,Para ser directo: No veo ningún camino de mi puesto al siguiente. Es lo único que cambiaría.,ES-FINA-02
+W2-C00313,W2-00920,what_to_change,"Para ser directo: Los ascensos son para quienes se dejan ver ante la dirección, no para quienes dan resultados. Hay que arreglarlo este año.",ES-FINA-03
+W2-C00314,W2-00920,what_works,De verdad: La aportación a la pensión y los días libres adicionales son realmente buenos.,ES-FINA-03
+W2-C00315,W2-00922,what_to_change,"El problema principal: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios. Hay que arreglarlo este año.",ES-FINA-03
+W2-C00316,W2-00922,what_works,"La nueva herramienta de planificación nos ahorra horas cada semana. Que siga así, por favor. Desde que somos dos más, la presión ha bajado mucho.",ES-FINA-03
+W2-C00317,W2-00924,what_to_change,El problema principal: Contratamos fuera para puestos a los que podría llegar gente de dentro. Contesto mensajes a las diez de la noche porque no hay otra forma de llegar a todo.,ES-FINA-03
+W2-C00318,W2-00929,what_to_change,"Los ascensos son para quienes se dejan ver ante la dirección, no para quienes dan resultados. No debería ser tan difícil.",ES-FINA-03
+W2-C00319,W2-00934,what_works,En la última reunión general respondieron con honestidad a las preguntas difíciles.,ES-FINA-03
+W2-C00320,W2-00937,what_to_change,Conseguir acceso a una herramienta lleva semanas y nadie se ocupa del proceso. Por lo demás es un buen sitio para trabajar.,ES-HR-01
+W2-C00321,W2-00937,what_works,La aportación a la pensión y los días libres adicionales son realmente buenos.,ES-HR-01
+W2-C00322,W2-00938,what_to_change,"Mi primera semana no tenía portátil, y eso marcó el tono.",ES-HR-01
+W2-C00323,W2-00938,what_works,"En la última reunión general respondieron con honestidad a las preguntas difíciles. Que siga así, por favor.",ES-HR-01
+W2-C00324,W2-00939,what_to_change,"Para ser directo: Mi primera semana no tenía portátil, y eso marcó el tono. Ya estoy mirando otras opciones. La estrategia cambia cada trimestre y nadie explica por qué.",ES-HR-01
+W2-C00325,W2-00940,what_to_change,El buen trabajo se da por hecho y nunca se menciona; los errores se mencionan enseguida. Por lo demás es un buen sitio para trabajar.,ES-HR-01
+W2-C00326,W2-00941,what_to_change,El problema principal: Mi salario lleva dos años por debajo de la inflación. Nada ha cambiado desde la última encuesta.,ES-HR-01
+W2-C00327,W2-00947,what_to_change,"Para ser directo: Mi primera semana no tenía portátil, y eso marcó el tono. El resto de mi experiencia aquí es positiva.",ES-HR-01
+W2-C00328,W2-00947,what_works,De verdad: Mi responsable se asegura de reconocer en público el buen trabajo.,ES-HR-01
+W2-C00329,W2-00949,what_to_change,"El año pasado se fueron dos personas de mi equipo y no se sustituyó a ninguna, así que el trabajo nos cayó a nosotros. Hay que arreglarlo este año.",ES-HR-01
+W2-C00330,W2-00956,what_to_change,"Sinceramente: Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran. El reconocimiento se queda en mi responsable y nunca llega más arriba.",ES-HR-02
+W2-C00331,W2-00956,what_works,"Una cosa que funciona: Aquí puedo plantear una preocupación sin miedo a cómo se la tomen. Que siga así, por favor.",ES-HR-02
+W2-C00332,W2-00958,what_to_change,The main issue is that shift patterns get published too late to plan anything around them. I am already looking at other options. There is no visible route from my role to the next one.,ES-HR-02
+W2-C00333,W2-00969,what_to_change,"Para ser directo: Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran. No debería ser tan difícil.",ES-HR-03
+W2-C00334,W2-00969,what_works,Mi responsable me apoya de verdad y me da un feedback útil. Debería ser la norma en todas partes.,ES-HR-03
+W2-C00335,W2-00970,what_to_change,Para ser directo: A los nuevos los contratan con un sueldo más alto que a quienes ya hacen el trabajo.,ES-HR-03
+W2-C00336,W2-00973,what_works,"Mi equipo es muy acogedor y la gente se cuida entre sí. Que siga así, por favor.",ES-HR-03
+W2-C00337,W2-00979,what_to_change,"Para ser directo: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios.",ES-OPER-01
+W2-C00338,W2-00979,what_works,De verdad: El rumbo del año está claro y veo cómo encaja mi trabajo.,ES-OPER-01
+W2-C00339,W2-00982,what_to_change,"Sinceramente: Mi primera semana no tenía portátil, y eso marcó el tono. No debería ser tan difícil.",ES-OPER-01
+W2-C00340,W2-00984,what_to_change,"Para ser directo: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios.",ES-OPER-01
+W2-C00341,W2-00987,what_to_change,He planteado el mismo problema tres veces y no he recibido respuesta. Nada ha cambiado desde la última encuesta.,ES-OPER-01
+W2-C00342,W2-00990,what_to_change,El buen trabajo se da por hecho y nunca se menciona; los errores se mencionan enseguida.,ES-OPER-01
+W2-C00343,W2-00990,what_works,El rumbo del año está claro y veo cómo encaja mi trabajo.,ES-OPER-01
+W2-C00344,W2-00991,what_works,"Mi responsable me apoya de verdad y me da un feedback útil. Que siga así, por favor.",ES-OPER-01
+W2-C00345,W2-00995,what_to_change,"Sinceramente: El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. Francamente, es agotador. Mi responsable evita las conversaciones difíciles y los problemas del equipo siguen ahí.",ES-OPER-01
+W2-C00346,W2-01003,what_to_change,"Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran. Es lo único que cambiaría.",ES-OPER-02
+W2-C00347,W2-01003,what_works,De verdad: Mi responsable me apoya de verdad y me da un feedback útil. Debería ser la norma en todas partes.,ES-OPER-02
+W2-C00348,W2-01005,what_to_change,Cada semana apagamos fuegos; no queda capacidad para nada planificado.,ES-OPER-02
+W2-C00349,W2-01005,what_works,De verdad: Mi compañero de acogida me hizo mucho más fáciles las primeras semanas.,ES-OPER-02
+W2-C00350,W2-01006,what_works,Una cosa que funciona: Mi responsable me apoya de verdad y me da un feedback útil. Debería ser la norma en todas partes.,ES-OPER-02
+W2-C00351,W2-01012,what_to_change,"Para ser directo: Mi primera semana no tenía portátil, y eso marcó el tono.",ES-OPER-03
+W2-C00352,W2-01012,what_works,"Una cosa que funciona: Con mi responsable siempre sé a qué atenerme, y lo valoro. Que siga así, por favor.",ES-OPER-03
+W2-C00353,W2-01030,what_to_change,Las normas de presencia en la oficina han cambiado dos veces este año sin explicación. Hay que arreglarlo este año.,ES-OPER-04
+W2-C00354,W2-01030,what_works,De verdad: Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza. Debería ser la norma en todas partes. Mi plan de desarrollo es real y lo revisamos de verdad.,ES-OPER-04
+W2-C00355,W2-01031,what_to_change,Sinceramente: Cada semana apagamos fuegos; no queda capacidad para nada planificado. No debería ser tan difícil.,ES-OPER-04
+W2-C00356,W2-01031,what_works,Una cosa que funciona: Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza. Debería ser la norma en todas partes.,ES-OPER-04
+W2-C00357,W2-01035,what_works,My onboarding buddy made the first weeks much easier.,ES-OPER-04
+W2-C00358,W2-01036,what_works,Una cosa que funciona: La nueva herramienta de planificación nos ahorra horas cada semana.,ES-OPER-04
+W2-C00359,W2-01040,what_to_change,El problema principal: Los turnos se publican demasiado tarde para poder organizarse. El resto de mi experiencia aquí es positiva. No veo ningún camino de mi puesto al siguiente.,ES-OPER-04
+W2-C00360,W2-01044,what_to_change,"Para ser directo: El equipo sacó adelante un proyecto difícil y nadie de fuera se dio cuenta. Es lo único que cambiaría. Nuestros sistemas no se comunican, así que metemos los mismos datos dos veces.",ES-OPER-05
+W2-C00361,W2-01044,what_works,Mi equipo es muy acogedor y la gente se cuida entre sí.,ES-OPER-05
+W2-C00362,W2-01050,what_to_change,"Sinceramente: El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza.",ES-OPER-05
+W2-C00363,W2-01050,what_works,Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza. Debería ser la norma en todas partes. La aportación a la pensión y los días libres adicionales son realmente buenos.,ES-OPER-05
+W2-C00364,W2-01073,what_to_change,I have been in the same grade for four years with no conversation about what comes next. It is the one thing I would change.,ES-OPER-06
+W2-C00365,W2-01073,what_works,One thing that works: i can raise a concern here without worrying about how it will be taken. Please keep it.,ES-OPER-06
+W2-C00366,W2-01076,what_to_change,Everything important is decided in English at a speed that excludes half the room. The rest of my experience here is positive.,ES-OPER-06
+W2-C00367,W2-01076,what_works,My manager is genuinely supportive and gives me feedback I can use. Please keep it.,ES-OPER-06
+W2-C00368,W2-01077,what_works,"Aquí puedo plantear una preocupación sin miedo a cómo se la tomen. Desde que somos dos más, la presión ha bajado mucho.",ES-OPER-06
+W2-C00369,W2-01079,what_works,Mi responsable me apoya de verdad y me da un feedback útil. Debería ser la norma en todas partes.,ES-OPER-07
+W2-C00370,W2-01095,what_works,"Una cosa que funciona: En la última reunión general respondieron con honestidad a las preguntas difíciles. Que siga así, por favor.",ES-SALE-01
+W2-C00371,W2-01096,what_works,"Con mi responsable siempre sé a qué atenerme, y lo valoro.",ES-SALE-01
+W2-C00372,W2-01100,what_works,"Una cosa que funciona: Mi equipo es muy acogedor y la gente se cuida entre sí. Que siga así, por favor.",ES-SALE-01
+W2-C00373,W2-01103,what_to_change,"Para ser directo: Los beneficios están bien, pero el salario base es inferior a lo que me ofrecen en otros sitios. Es lo único que cambiaría. El año pasado se fueron dos personas de mi equipo y no se sustituyó a ninguna, así que el trabajo nos cayó a nosotros.",ES-SALE-01
+W2-C00374,W2-01103,what_works,De verdad: La nueva herramienta de planificación nos ahorra horas cada semana. La aportación a la pensión y los días libres adicionales son realmente buenos.,ES-SALE-01
+W2-C00375,W2-01104,what_to_change,El equipo sacó adelante un proyecto difícil y nadie de fuera se dio cuenta. Es la razón principal por la que la gente busca en otros sitios.,ES-SALE-01
+W2-C00376,W2-01106,what_to_change,The office rules changed twice this year with no explanation. It is the one thing I would change.,ES-SALE-01
+W2-C00377,W2-01106,what_works,"Genuinely, my team lead backs us up when things go wrong and that builds trust. That should be the standard everywhere.",ES-SALE-01
+W2-C00378,W2-01123,what_to_change,Contratamos fuera para puestos a los que podría llegar gente de dentro. El resto de mi experiencia aquí es positiva. La dirección habla de transparencia y luego reorganiza sin avisar.,ES-SALE-03
+W2-C00379,W2-01123,what_works,"Una cosa que funciona: Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza. Que siga así, por favor.",ES-SALE-03
+W2-C00380,W2-01129,what_works,Una cosa que funciona: Los agradecimientos al equipo en la reunión mensual son un detalle que funciona. Debería ser la norma en todas partes. Mi equipo es muy acogedor y la gente se cuida entre sí.,ES-SALE-03
+W2-C00381,W2-01131,what_to_change,Every week is firefighting; there is no capacity left for anything planned. The rest of my experience here is positive.,ES-SALE-03
+W2-C00382,W2-01131,what_works,My team is genuinely welcoming and people look out for each other. Flexibility around school hours is the main reason I stay.,ES-SALE-03
+W2-C00383,W2-01140,what_to_change,"Para ser directo: El año pasado se fueron dos personas de mi equipo y no se sustituyó a ninguna, así que el trabajo nos cayó a nosotros. Es lo único que cambiaría.",ES-SALE-04
+W2-C00384,W2-01140,what_works,"De verdad: Mi equipo es muy acogedor y la gente se cuida entre sí. Que siga así, por favor.",ES-SALE-04
+W2-C00385,W2-01145,what_to_change,"Promotions here go to people who are visible to leadership, not to people who deliver.",ES-SALE-04
+W2-C00386,W2-01152,what_to_change,Para ser directo: Las normas de presencia en la oficina han cambiado dos veces este año sin explicación. No debería ser tan difícil.,ES-SALE-05
+W2-C00387,W2-01152,what_works,De verdad: El rumbo del año está claro y veo cómo encaja mi trabajo.,ES-SALE-05
+W2-C00388,W2-01153,what_works,"Con mi responsable siempre sé a qué atenerme, y lo valoro.",ES-SALE-05
+W2-C00389,W2-01156,what_to_change,Mi primer mes fueron tres días de acogida y luego nada. El resto de mi experiencia aquí es positiva.,ES-SALE-05
+W2-C00390,W2-01156,what_works,Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza.,ES-SALE-05
+W2-C00391,W2-01159,what_to_change,El problema principal: Las mismas voces dominan todas las reuniones y los demás dejamos de intentarlo.,ES-SALE-05
+W2-C00392,W2-01159,what_works,"Una cosa que funciona: Desde que somos dos más, la presión ha bajado mucho.",ES-SALE-05
+W2-C00393,W2-01162,what_to_change,Todo lo importante se decide en inglés a una velocidad que excluye a media sala. Nada ha cambiado desde la última encuesta.,ES-SALE-05
+W2-C00394,W2-01168,what_works,De verdad: La nueva herramienta de planificación nos ahorra horas cada semana.,ES-TECH-01
+W2-C00395,W2-01169,what_to_change,Para ser directo: La estrategia cambia cada trimestre y nadie explica por qué. Hay que arreglarlo este año.,ES-TECH-01
+W2-C00396,W2-01170,what_to_change,El proceso de aprobación dura más que el propio trabajo. Por lo demás es un buen sitio para trabajar.,ES-TECH-01
+W2-C00397,W2-01170,what_works,De verdad: El trabajo híbrido me va bien y mi equipo lo coordina con sensatez. Debería ser la norma en todas partes.,ES-TECH-01
+W2-C00398,W2-01171,what_to_change,"El problema principal: Las reuniones generales son monólogos, no conversaciones: las preguntas se filtran.",ES-TECH-01
+W2-C00399,W2-01177,what_to_change,Mi salario lleva dos años por debajo de la inflación.,ES-TECH-01
+W2-C00400,W2-01177,what_works,Una cosa que funciona: Los agradecimientos al equipo en la reunión mensual son un detalle que funciona. Debería ser la norma en todas partes. La nueva herramienta de planificación nos ahorra horas cada semana.,ES-TECH-01
+W2-C00401,W2-01178,what_to_change,Siempre estamos cortos de personal y las horas extra ya no son voluntarias. La dirección habla de transparencia y luego reorganiza sin avisar.,ES-TECH-01
+W2-C00402,W2-01179,what_to_change,El problema principal: Nos enteramos de las decisiones que nos afectan por otros equipos. Hay que arreglarlo este año.,ES-TECH-01
+W2-C00403,W2-01179,what_works,"Desde que somos dos más, la presión ha bajado mucho.",ES-TECH-01
+W2-C00404,W2-01192,what_to_change,El problema principal: Llevo cuatro años en la misma categoría sin que nadie me hable del siguiente paso. El resto de mi experiencia aquí es positiva.,ES-TECH-02
+W2-C00405,W2-01192,what_works,"Una cosa que funciona: Mi equipo es muy acogedor y la gente se cuida entre sí. Que siga así, por favor.",ES-TECH-02
+W2-C00406,W2-01196,what_to_change,"Los ascensos son para quienes se dejan ver ante la dirección, no para quienes dan resultados.",ES-TECH-02
+W2-C00407,W2-01199,what_to_change,Contratamos fuera para puestos a los que podría llegar gente de dentro. Nada ha cambiado desde la última encuesta.,ES-TECH-02
+W2-C00408,W2-01199,what_works,La nueva herramienta de planificación nos ahorra horas cada semana.,ES-TECH-02
+W2-C00409,W2-01201,what_works,Una cosa que funciona: Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza.,ES-TECH-02
+W2-C00410,W2-01204,what_to_change,He planteado el mismo problema tres veces y no he recibido respuesta. Ya estoy mirando otras opciones.,ES-TECH-03
+W2-C00411,W2-01204,what_works,Mi equipo es muy acogedor y la gente se cuida entre sí. Debería ser la norma en todas partes. En la última reunión general respondieron con honestidad a las preguntas difíciles.,ES-TECH-03
+W2-C00412,W2-01205,what_to_change,Mi responsable cancela las reuniones individuales más veces de las que las hacemos. Hay que arreglarlo este año. Las normas de presencia en la oficina han cambiado dos veces este año sin explicación.,ES-TECH-03
+W2-C00413,W2-01205,what_works,"De verdad: Los agradecimientos al equipo en la reunión mensual son un detalle que funciona. Que siga así, por favor. Mi equipo es muy acogedor y la gente se cuida entre sí.",ES-TECH-03
+W2-C00414,W2-01207,what_works,La nueva herramienta de planificación nos ahorra horas cada semana. Debería ser la norma en todas partes.,ES-TECH-03
+W2-C00415,W2-01212,what_to_change,El reconocimiento se queda en mi responsable y nunca llega más arriba.,ES-TECH-03
+W2-C00416,W2-01212,what_works,Mi jefe de equipo nos respalda cuando algo va mal y eso crea confianza.,ES-TECH-03
+W2-C00417,W2-01220,what_to_change,"El presupuesto de formación existe sobre el papel, pero cada solicitud se aplaza. El resto de mi experiencia aquí es positiva.",ES-TECH-03
+W2-C00418,W2-01221,what_to_change,Contratamos fuera para puestos a los que podría llegar gente de dentro. Por lo demás es un buen sitio para trabajar.,ES-TECH-03
+W2-C00419,W2-01221,what_works,La flexibilidad con los horarios del colegio es la razón principal por la que me quedo.,ES-TECH-03
+W2-C00420,W2-01233,what_to_change,Sinceramente: Contesto mensajes a las diez de la noche porque no hay otra forma de llegar a todo. No debería ser tan difícil.,ES-TECH-04
+W2-C00421,W2-01233,what_works,De verdad: La nueva herramienta de planificación nos ahorra horas cada semana.,ES-TECH-04
+W2-C00422,W2-01240,what_works,One thing that works: the pension contribution and the extra leave days are genuinely good. That should be the standard everywhere.,IT-CUST-01
+W2-C00423,W2-01251,what_to_change,Ogni settimana si corre dietro alle emergenze; non resta tempo per niente di programmato.,IT-CUST-01
+W2-C00424,W2-01251,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Dovrebbe essere la norma ovunque.,IT-CUST-01
+W2-C00425,W2-01253,what_to_change,Siamo sempre sotto organico e gli straordinari ormai non sono più facoltativi.,IT-CUST-01
+W2-C00426,W2-01256,what_to_change,"Honestly, my first month was three days of induction and then nothing.",IT-CUST-01
+W2-C00427,W2-01256,what_works,My team is genuinely welcoming and people look out for each other. Please keep it.,IT-CUST-01
+W2-C00428,W2-01261,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Va risolto quest'anno.,IT-CUST-02
+W2-C00429,W2-01262,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Continuate così.",IT-CUST-02
+W2-C00430,W2-01265,what_to_change,"Sinceramente: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. È l'unica cosa che cambierei.",IT-CUST-02
+W2-C00431,W2-01265,what_works,Il lavoro ibrido per me funziona bene e il team lo organizza con buon senso.,IT-CUST-02
+W2-C00432,W2-01267,what_to_change,Il problema principale: Il processo di approvazione dura più del lavoro stesso. Non dovrebbe essere così difficile.,IT-CUST-02
+W2-C00433,W2-01269,what_to_change,Sinceramente: La strategia cambia ogni trimestre e nessuno spiega perché. Dall'ultimo sondaggio non è cambiato nulla.,IT-CUST-02
+W2-C00434,W2-01275,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Va risolto quest'anno. I turni vengono pubblicati troppo tardi per organizzarsi.,IT-CUST-02
+W2-C00435,W2-01287,what_to_change,Per essere diretto: Ho segnalato lo stesso problema tre volte e non ho avuto risposta. Non dovrebbe essere così difficile.,IT-CUST-03
+W2-C00436,W2-01287,what_works,Davvero: Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-CUST-03
+W2-C00437,W2-01296,what_to_change,"Il problema principale: Il budget per la formazione esiste sulla carta, ma ogni richiesta viene rimandata.",IT-CUST-04
+W2-C00438,W2-01299,what_to_change,"Sinceramente: Il mio responsabile evita le conversazioni difficili, così i problemi nel team continuano. È il motivo principale per cui la gente si guarda intorno.",IT-CUST-04
+W2-C00439,W2-01302,what_to_change,Per essere diretto: Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Va risolto quest'anno.,IT-CUST-04
+W2-C00440,W2-01304,what_to_change,"Honestly, i answer messages at 10pm because there is no other way to keep up. It should not be this hard.",IT-CUST-04
+W2-C00441,W2-01304,what_works,"Genuinely, my onboarding buddy made the first weeks much easier. The internal move I made last year was handled really well.",IT-CUST-04
+W2-C00442,W2-01306,what_to_change,Il feedback arriva solo quando qualcosa va male. Francamente è estenuante. I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove.,IT-CUST-04
+W2-C00443,W2-01306,what_works,Davvero: Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così.,IT-CUST-04
+W2-C00444,W2-01311,what_to_change,Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui. Francamente è estenuante.,IT-CUST-04
+W2-C00445,W2-01314,what_to_change,Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Non dovrebbe essere così difficile.,IT-CUST-05
+W2-C00446,W2-01316,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Francamente è estenuante.,IT-CUST-05
+W2-C00447,W2-01317,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Francamente è estenuante.,IT-CUST-05
+W2-C00448,W2-01322,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-CUST-05
+W2-C00449,W2-01324,what_to_change,Il processo di approvazione dura più del lavoro stesso.,IT-CUST-05
+W2-C00450,W2-01324,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-CUST-05
+W2-C00451,W2-01332,what_to_change,Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui. Non dovrebbe essere così difficile.,IT-CUST-06
+W2-C00452,W2-01334,what_to_change,"Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo. Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito.",IT-CUST-06
+W2-C00453,W2-01334,what_works,Qui posso sollevare un problema senza temere come verrà preso. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-CUST-06
+W2-C00454,W2-01335,what_works,My manager makes a point of recognising good work publicly.,IT-CUST-06
+W2-C00455,W2-01338,what_to_change,"Promotions here go to people who are visible to leadership, not to people who deliver. The rest of my experience here is positive.",IT-CUST-06
+W2-C00456,W2-01338,what_works,"I always know where I stand with my manager, which I value. That should be the standard everywhere.",IT-CUST-06
+W2-C00457,W2-01339,what_to_change,Ho segnalato lo stesso problema tre volte e non ho avuto risposta. Sto già guardando altre opzioni.,IT-CUST-06
+W2-C00458,W2-01339,what_works,Una cosa che funziona: Da quando siamo due in più la pressione è scesa molto. Dovrebbe essere la norma ovunque.,IT-CUST-06
+W2-C00459,W2-01340,what_works,Una cosa che funziona: Qui posso sollevare un problema senza temere come verrà preso. Continuate così. La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro.,IT-CUST-06
+W2-C00460,W2-01342,what_to_change,Per essere diretto: Le fasce retributive sono segrete e così è impossibile fidarsi del processo. Non dovrebbe essere così difficile.,IT-CUST-06
+W2-C00461,W2-01342,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Continuate così.,IT-CUST-06
+W2-C00462,W2-01343,what_to_change,I turni vengono pubblicati troppo tardi per organizzarsi. È il motivo principale per cui la gente si guarda intorno.,IT-CUST-06
+W2-C00463,W2-01345,what_to_change,Il feedback arriva solo quando qualcosa va male.,IT-CUST-06
+W2-C00464,W2-01347,what_works,Una cosa che funziona: Il collega che mi ha affiancato ha reso molto più facili le prime settimane. Il lavoro ibrido per me funziona bene e il team lo organizza con buon senso.,IT-CUST-07
+W2-C00465,W2-01351,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda.,IT-CUST-07
+W2-C00466,W2-01363,what_to_change,Per essere diretto: Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui.,IT-CUST-07
+W2-C00467,W2-01363,what_works,All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Dovrebbe essere la norma ovunque.,IT-CUST-07
+W2-C00468,W2-01365,what_to_change,In ogni riunione parlano sempre le stesse voci e gli altri rinunciano. Va risolto quest'anno.,IT-CUST-08
+W2-C00469,W2-01367,what_to_change,The main issue is that holiday requests get refused because we do not have the cover. Frankly it is exhausting.,IT-CUST-08
+W2-C00470,W2-01370,what_works,Davvero: Il collega che mi ha affiancato ha reso molto più facili le prime settimane. Continuate così. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-CUST-08
+W2-C00471,W2-01374,what_works,Il collega che mi ha affiancato ha reso molto più facili le prime settimane. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-CUST-08
+W2-C00472,W2-01381,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Dall'ultimo sondaggio non è cambiato nulla.,IT-CUST-08
+W2-C00473,W2-01382,what_to_change,Sinceramente: I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove. Non dovrebbe essere così difficile.,IT-CUST-09
+W2-C00474,W2-01384,what_to_change,Per essere diretto: In ogni riunione parlano sempre le stesse voci e gli altri rinunciano. Va risolto quest'anno.,IT-CUST-09
+W2-C00475,W2-01384,what_works,Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-CUST-09
+W2-C00476,W2-01387,what_to_change,"Per essere diretto: I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte. Per il resto la mia esperienza qui è positiva. Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-CUST-09
+W2-C00477,W2-01387,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Dovrebbe essere la norma ovunque. Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-CUST-09
+W2-C00478,W2-01394,what_works,Una cosa che funziona: Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni. Dovrebbe essere la norma ovunque. Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-CUST-09
+W2-C00479,W2-01396,what_to_change,"Le riunioni plenarie sono monologhi, non conversazioni: le domande vengono filtrate. Va risolto quest'anno.",IT-CUST-09
+W2-C00480,W2-01396,what_works,Davvero: Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così.,IT-CUST-09
+W2-C00481,W2-01399,what_works,One thing that works: my team lead backs us up when things go wrong and that builds trust. Please keep it.,IT-CUST-09
+W2-C00482,W2-01402,what_to_change,Non vedo nessun percorso dal mio ruolo a quello successivo. Va risolto quest'anno.,IT-CUST-10
+W2-C00483,W2-01402,what_works,Una cosa che funziona: Il mio team è davvero accogliente e ci si aiuta a vicenda.,IT-CUST-10
+W2-C00484,W2-01407,what_to_change,Sinceramente: Le decisioni che ci riguardano le sappiamo prima dagli altri team. Per il resto la mia esperienza qui è positiva.,IT-CUST-10
+W2-C00485,W2-01407,what_works,"Davvero: Il mio responsabile ci tiene a riconoscere in pubblico il lavoro ben fatto. Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-CUST-10
+W2-C00486,W2-01423,what_to_change,Da due anni il mio stipendio non sta al passo con l'inflazione. Sto già guardando altre opzioni.,IT-CUST-11
+W2-C00487,W2-01427,what_to_change,Recognition stops at my manager and never travels further up.,IT-CUST-11
+W2-C00488,W2-01429,what_to_change,Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. È l'unica cosa che cambierei.,IT-CUST-11
+W2-C00489,W2-01429,what_works,Una cosa che funziona: Il passaggio interno che ho fatto l'anno scorso è stato gestito molto bene. Qui posso sollevare un problema senza temere come verrà preso.,IT-CUST-11
+W2-C00490,W2-01432,what_to_change,I commute an hour to sit on video calls I could take from home. It is the one thing I would change.,IT-CUST-11
+W2-C00491,W2-01432,what_works,I can raise a concern here without worrying about how it will be taken. Please keep it. Since we added two people the pressure has come down a lot.,IT-CUST-11
+W2-C00492,W2-01441,what_to_change,Il problema principale: Le regole sulla presenza in ufficio sono cambiate due volte quest'anno senza spiegazioni. Non dovrebbe essere così difficile.,IT-CUST-12
+W2-C00493,W2-01441,what_works,Una cosa che funziona: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro.,IT-CUST-12
+W2-C00494,W2-01442,what_to_change,Sinceramente: In ogni riunione parlano sempre le stesse voci e gli altri rinunciano. Va risolto quest'anno.,IT-CUST-12
+W2-C00495,W2-01444,what_to_change,Il problema principale: Le regole sulla presenza in ufficio sono cambiate due volte quest'anno senza spiegazioni. Dall'ultimo sondaggio non è cambiato nulla.,IT-CUST-12
+W2-C00496,W2-01445,what_to_change,"Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-CUST-12
+W2-C00497,W2-01451,what_to_change,Per essere diretto: Da due anni il mio stipendio non sta al passo con l'inflazione. Non dovrebbe essere così difficile.,IT-CUST-12
+W2-C00498,W2-01451,what_works,Il mio team leader protegge il nostro carico di lavoro e si sente la differenza. Dovrebbe essere la norma ovunque. Qui posso sollevare un problema senza temere come verrà preso.,IT-CUST-12
+W2-C00499,W2-01452,what_to_change,Il problema principale: Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito. Sto già guardando altre opzioni.,IT-CUST-12
+W2-C00500,W2-01453,what_to_change,Sinceramente: Le richieste di ferie vengono rifiutate perché non c'è chi ci sostituisca. Va risolto quest'anno.,IT-CUST-13
+W2-C00501,W2-01453,what_works,Il mio team leader ci difende quando le cose vanno male e questo crea fiducia. All'ultima riunione plenaria hanno risposto con onestà alle domande difficili.,IT-CUST-13
+W2-C00502,W2-01454,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-CUST-13
+W2-C00503,W2-01457,what_to_change,I turni vengono pubblicati troppo tardi per organizzarsi. Non dovrebbe essere così difficile.,IT-CUST-13
+W2-C00504,W2-01457,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-CUST-13
+W2-C00505,W2-01460,what_to_change,"L'anno scorso due persone hanno lasciato il mio team e nessuna è stata sostituita, quindi il lavoro è passato a noi.",IT-CUST-13
+W2-C00506,W2-01464,what_to_change,"Honestly, my manager avoids difficult conversations, so problems in the team just continue. Nothing has changed since the last survey.",IT-CUST-13
+W2-C00507,W2-01467,what_to_change,"Per essere diretto: Tutto ciò che conta si decide in inglese, a una velocità che esclude mezza sala. Le regole sulla presenza in ufficio sono cambiate due volte quest'anno senza spiegazioni.",IT-CUST-13
+W2-C00508,W2-01471,what_to_change,Ogni settimana si corre dietro alle emergenze; non resta tempo per niente di programmato. Francamente è estenuante. In ogni riunione parlano sempre le stesse voci e gli altri rinunciano.,IT-CUST-14
+W2-C00509,W2-01475,what_works,Una cosa che funziona: Il mio team è davvero accogliente e ci si aiuta a vicenda. Dovrebbe essere la norma ovunque.,IT-CUST-14
+W2-C00510,W2-01476,what_to_change,"Honestly, we hire externally for roles that people inside could grow into. The rest of my experience here is positive.",IT-CUST-14
+W2-C00511,W2-01477,what_to_change,Il problema principale: Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Non dovrebbe essere così difficile.,IT-CUST-14
+W2-C00512,W2-01477,what_works,Davvero: Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-CUST-14
+W2-C00513,W2-01480,what_to_change,Per essere diretto: Rispondo ai messaggi alle dieci di sera perché non c'è altro modo di stare al passo. Non dovrebbe essere così difficile.,IT-CUST-14
+W2-C00514,W2-01480,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Dovrebbe essere la norma ovunque.,IT-CUST-14
+W2-C00515,W2-01481,what_to_change,Per essere diretto: I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove.,IT-CUST-14
+W2-C00516,W2-01482,what_to_change,La strategia cambia ogni trimestre e nessuno spiega perché.,IT-CUST-14
+W2-C00517,W2-01485,what_to_change,Da due anni il mio stipendio non sta al passo con l'inflazione. È il motivo principale per cui la gente si guarda intorno.,IT-CUST-14
+W2-C00518,W2-01488,what_to_change,"Honestly, i answer messages at 10pm because there is no other way to keep up. It is the main reason people are looking elsewhere.",IT-CUST-15
+W2-C00519,W2-01488,what_works,One thing that works: my manager is genuinely supportive and gives me feedback I can use. That should be the standard everywhere. The pension contribution and the extra leave days are genuinely good.,IT-CUST-15
+W2-C00520,W2-01489,what_to_change,"Le riunioni plenarie sono monologhi, non conversazioni: le domande vengono filtrate. È il motivo principale per cui la gente si guarda intorno. Il processo di approvazione dura più del lavoro stesso.",IT-CUST-15
+W2-C00521,W2-01491,what_to_change,Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui.,IT-CUST-15
+W2-C00522,W2-01491,what_works,"Davvero: Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque.",IT-CUST-15
+W2-C00523,W2-01493,what_works,"Davvero: Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Il lavoro ibrido per me funziona bene e il team lo organizza con buon senso.",IT-CUST-15
+W2-C00524,W2-01498,what_to_change,Per essere diretto: Il mio primo mese è stato tre giorni di inserimento e poi nulla. Per il resto è un buon posto dove lavorare.,IT-CUST-15
+W2-C00525,W2-01498,what_works,All'ultima riunione plenaria hanno risposto con onestà alle domande difficili.,IT-CUST-15
+W2-C00526,W2-01502,what_to_change,Per essere diretto: Le fasce retributive sono segrete e così è impossibile fidarsi del processo. Non dovrebbe essere così difficile.,IT-CUST-15
+W2-C00527,W2-01502,what_works,Una cosa che funziona: Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-CUST-15
+W2-C00528,W2-01504,what_to_change,Sinceramente: In ogni riunione parlano sempre le stesse voci e gli altri rinunciano. È l'unica cosa che cambierei. Ho segnalato lo stesso problema tre volte e non ho avuto risposta.,IT-CUST-15
+W2-C00529,W2-01504,what_works,"Una cosa che funziona: Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Continuate così.",IT-CUST-15
+W2-C00530,W2-01519,what_works,Una cosa che funziona: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro.,IT-CUST-16
+W2-C00531,W2-01520,what_to_change,Per essere diretto: Le richieste di ferie vengono rifiutate perché non c'è chi ci sostituisca. Va risolto quest'anno.,IT-CUST-16
+W2-C00532,W2-01532,what_to_change,Everything important is decided in English at a speed that excludes half the room. This needs fixing this year.,IT-CUST-17
+W2-C00533,W2-01532,what_works,One thing that works: the new scheduling tool has saved us hours every week. That should be the standard everywhere.,IT-CUST-17
+W2-C00534,W2-01534,what_to_change,Per essere diretto: Le regole sulla presenza in ufficio sono cambiate due volte quest'anno senza spiegazioni. Sto già guardando altre opzioni.,IT-CUST-17
+W2-C00535,W2-01542,what_to_change,"Per essere diretto: I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte.",IT-CUST-18
+W2-C00536,W2-01543,what_to_change,"Siamo sempre sotto organico e gli straordinari ormai non sono più facoltativi. Va risolto quest'anno. Il mio responsabile evita le conversazioni difficili, così i problemi nel team continuano.",IT-CUST-18
+W2-C00537,W2-01543,what_works,Qui posso sollevare un problema senza temere come verrà preso.,IT-CUST-18
+W2-C00538,W2-01548,what_to_change,"The pay bands are a secret, which makes it impossible to trust the process. It is the one thing I would change.",IT-CUST-18
+W2-C00539,W2-01548,what_works,My manager makes a point of recognising good work publicly.,IT-CUST-18
+W2-C00540,W2-01549,what_to_change,"Il problema principale: Le richieste di ferie vengono rifiutate perché non c'è chi ci sostituisca. Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-CUST-18
+W2-C00541,W2-01549,what_works,Il mio team leader ci difende quando le cose vanno male e questo crea fiducia.,IT-CUST-18
+W2-C00542,W2-01551,what_to_change,To be direct: getting access to a tool takes weeks and nobody owns the process.,IT-CUST-18
+W2-C00543,W2-01551,what_works,The team shout-outs in our monthly meeting are a small thing that works.,IT-CUST-18
+W2-C00544,W2-01556,what_to_change,Il problema principale: Siamo sempre sotto organico e gli straordinari ormai non sono più facoltativi.,IT-CUST-18
+W2-C00545,W2-01558,what_works,My team lead backs us up when things go wrong and that builds trust.,IT-CUST-18
+W2-C00546,W2-01559,what_to_change,Il problema principale: Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito.,IT-FINA-01
+W2-C00547,W2-01559,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque. Il mio piano di sviluppo è concreto e lo rivediamo davvero.",IT-FINA-01
+W2-C00548,W2-01563,what_to_change,Per essere diretto: I turni vengono pubblicati troppo tardi per organizzarsi. Per il resto la mia esperienza qui è positiva.,IT-FINA-01
+W2-C00549,W2-01563,what_works,Davvero: I ringraziamenti al team nella riunione mensile sono una piccola cosa che funziona. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-FINA-01
+W2-C00550,W2-01570,what_to_change,"Town halls are broadcasts, not conversations - questions get filtered. Otherwise this is a good place to work.",IT-FINA-01
+W2-C00551,W2-01570,what_works,The new scheduling tool has saved us hours every week. Please keep it.,IT-FINA-01
+W2-C00552,W2-01571,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Per il resto è un buon posto dove lavorare.,IT-FINA-01
+W2-C00553,W2-01571,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-FINA-01
+W2-C00554,W2-01576,what_to_change,"Honestly, new joiners are hired above people already doing the job. Nothing has changed since the last survey.",IT-FINA-02
+W2-C00555,W2-01576,what_works,"Genuinely, i always know where I stand with my manager, which I value. The new scheduling tool has saved us hours every week.",IT-FINA-02
+W2-C00556,W2-01577,what_to_change,Non vedo nessun percorso dal mio ruolo a quello successivo. È l'unica cosa che cambierei. Da due anni il mio stipendio non sta al passo con l'inflazione.,IT-FINA-02
+W2-C00557,W2-01577,what_works,Davvero: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro.,IT-FINA-02
+W2-C00558,W2-01579,what_works,Davvero: Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-FINA-02
+W2-C00559,W2-01588,what_works,Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana. Dovrebbe essere la norma ovunque.,IT-FINA-02
+W2-C00560,W2-01590,what_works,Qui posso sollevare un problema senza temere come verrà preso. Dovrebbe essere la norma ovunque.,IT-FINA-02
+W2-C00561,W2-01592,what_to_change,Sinceramente: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Non dovrebbe essere così difficile.,IT-FINA-03
+W2-C00562,W2-01592,what_works,Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni. Continuate così.,IT-FINA-03
+W2-C00563,W2-01603,what_to_change,I nuovi vengono assunti con una paga più alta di chi fa già quel lavoro. È l'unica cosa che cambierei.,IT-FINA-03
+W2-C00564,W2-01604,what_to_change,The main issue is that there is no visible route from my role to the next one. Frankly it is exhausting.,IT-FINA-03
+W2-C00565,W2-01607,what_to_change,"Il problema principale: Il budget per la formazione esiste sulla carta, ma ogni richiesta viene rimandata.",IT-FINA-04
+W2-C00566,W2-01611,what_to_change,Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito. Sto già guardando altre opzioni.,IT-FINA-04
+W2-C00567,W2-01611,what_works,Davvero: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro.,IT-FINA-04
+W2-C00568,W2-01612,what_to_change,Il problema principale: Non vedo nessun percorso dal mio ruolo a quello successivo. Francamente è estenuante. I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove.,IT-FINA-04
+W2-C00569,W2-01620,what_to_change,Per essere diretto: Il feedback arriva solo quando qualcosa va male. È l'unica cosa che cambierei.,IT-FINA-04
+W2-C00570,W2-01620,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così. Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-FINA-04
+W2-C00571,W2-01633,what_works,Davvero: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro. Dovrebbe essere la norma ovunque. La flessibilità sugli orari di scuola è il motivo principale per cui resto.,IT-FINA-05
+W2-C00572,W2-01636,what_to_change,Il problema principale: Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui. Va risolto quest'anno.,IT-FINA-05
+W2-C00573,W2-01638,what_to_change,"Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati.",IT-FINA-06
+W2-C00574,W2-01641,what_to_change,"Il problema principale: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. Il processo di approvazione dura più del lavoro stesso.",IT-FINA-06
+W2-C00575,W2-01642,what_to_change,Sinceramente: In ogni riunione parlano sempre le stesse voci e gli altri rinunciano. Va risolto quest'anno.,IT-FINA-06
+W2-C00576,W2-01642,what_works,Davvero: Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-FINA-06
+W2-C00577,W2-01649,what_to_change,Per essere diretto: Siamo sempre sotto organico e gli straordinari ormai non sono più facoltativi.,IT-FINA-06
+W2-C00578,W2-01649,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Il mio team leader protegge il nostro carico di lavoro e si sente la differenza.,IT-FINA-06
+W2-C00579,W2-01652,what_to_change,Il problema principale: La strategia cambia ogni trimestre e nessuno spiega perché.,IT-FINA-07
+W2-C00580,W2-01652,what_works,Davvero: I ringraziamenti al team nella riunione mensile sono una piccola cosa che funziona.,IT-FINA-07
+W2-C00581,W2-01664,what_to_change,"Sinceramente: I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte. Non dovrebbe essere così difficile.",IT-FINA-07
+W2-C00582,W2-01664,what_works,Il mio responsabile ci tiene a riconoscere in pubblico il lavoro ben fatto. Dovrebbe essere la norma ovunque. Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-FINA-07
+W2-C00583,W2-01666,what_to_change,Il problema principale: Le decisioni che ci riguardano le sappiamo prima dagli altri team.,IT-FINA-07
+W2-C00584,W2-01666,what_works,"Una cosa che funziona: Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-FINA-07
+W2-C00585,W2-01675,what_to_change,"Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. Va risolto quest'anno. Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto.",IT-HR-01
+W2-C00586,W2-01675,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque.",IT-HR-01
+W2-C00587,W2-01677,what_works,"Una cosa che funziona: Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-HR-01
+W2-C00588,W2-01678,what_works,"Genuinely, my manager is genuinely supportive and gives me feedback I can use.",IT-HR-01
+W2-C00589,W2-01683,what_works,Una cosa che funziona: Il mio team è davvero accogliente e ci si aiuta a vicenda. Il mio team leader protegge il nostro carico di lavoro e si sente la differenza.,IT-HR-02
+W2-C00590,W2-01684,what_to_change,Sinceramente: Il mio primo mese è stato tre giorni di inserimento e poi nulla.,IT-HR-02
+W2-C00591,W2-01684,what_works,Una cosa che funziona: La flessibilità sugli orari di scuola è il motivo principale per cui resto. Dovrebbe essere la norma ovunque.,IT-HR-02
+W2-C00592,W2-01685,what_to_change,"Honestly, shift patterns get published too late to plan anything around them. The rest of my experience here is positive.",IT-HR-02
+W2-C00593,W2-01685,what_works,One thing that works: the pension contribution and the extra leave days are genuinely good.,IT-HR-02
+W2-C00594,W2-01686,what_to_change,Sinceramente: I turni vengono pubblicati troppo tardi per organizzarsi. Va risolto quest'anno. Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura.,IT-HR-02
+W2-C00595,W2-01695,what_to_change,Le decisioni che ci riguardano le sappiamo prima dagli altri team.,IT-HR-02
+W2-C00596,W2-01704,what_to_change,"Honestly, training budget exists on paper but every request gets postponed. The rest of my experience here is positive.",IT-HR-03
+W2-C00597,W2-01704,what_works,"Genuinely, my manager is genuinely supportive and gives me feedback I can use.",IT-HR-03
+W2-C00598,W2-01712,what_to_change,"To be direct: i did not have a laptop for my first week, which set the tone. It is the one thing I would change.",IT-HR-03
+W2-C00599,W2-01712,what_works,One thing that works: the last town hall actually answered the hard questions honestly. That should be the standard everywhere.,IT-HR-03
+W2-C00600,W2-01715,what_to_change,Per essere diretto: Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Per il resto la mia esperienza qui è positiva.,IT-HR-04
+W2-C00601,W2-01715,what_works,La flessibilità sugli orari di scuola è il motivo principale per cui resto. Continuate così. Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-HR-04
+W2-C00602,W2-01722,what_to_change,Recognition stops at my manager and never travels further up.,IT-HR-04
+W2-C00603,W2-01729,what_works,Una cosa che funziona: Il mio piano di sviluppo è concreto e lo rivediamo davvero. Dovrebbe essere la norma ovunque.,IT-HR-05
+W2-C00604,W2-01730,what_to_change,"Sinceramente: I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte. Non dovrebbe essere così difficile.",IT-HR-05
+W2-C00605,W2-01733,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così.,IT-HR-05
+W2-C00606,W2-01734,what_to_change,Getting access to a tool takes weeks and nobody owns the process.,IT-HR-05
+W2-C00607,W2-01734,what_works,The team shout-outs in our monthly meeting are a small thing that works.,IT-HR-05
+W2-C00608,W2-01735,what_works,Davvero: Da quando siamo due in più la pressione è scesa molto. Continuate così. Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-HR-05
+W2-C00609,W2-01749,what_to_change,Il problema principale: Il mio primo mese è stato tre giorni di inserimento e poi nulla.,IT-OPER-01
+W2-C00610,W2-01750,what_to_change,The team delivered a difficult project and nobody outside noticed. It is the one thing I would change.,IT-OPER-01
+W2-C00611,W2-01750,what_works,One thing that works: the new scheduling tool has saved us hours every week.,IT-OPER-01
+W2-C00612,W2-01752,what_to_change,Il problema principale: Non vedo nessun percorso dal mio ruolo a quello successivo. Le fasce retributive sono segrete e così è impossibile fidarsi del processo.,IT-OPER-01
+W2-C00613,W2-01752,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Dovrebbe essere la norma ovunque.,IT-OPER-01
+W2-C00614,W2-01759,what_to_change,To be direct: the team delivered a difficult project and nobody outside noticed.,IT-OPER-01
+W2-C00615,W2-01759,what_works,My team is genuinely welcoming and people look out for each other. Please keep it.,IT-OPER-01
+W2-C00616,W2-01772,what_works,Una cosa che funziona: Qui posso sollevare un problema senza temere come verrà preso. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-OPER-02
+W2-C00617,W2-01774,what_to_change,Per essere diretto: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Non dovrebbe essere così difficile.,IT-OPER-02
+W2-C00618,W2-01775,what_to_change,"Per essere diretto: I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte. Non dovrebbe essere così difficile.",IT-OPER-02
+W2-C00619,W2-01778,what_to_change,Le decisioni che ci riguardano le sappiamo prima dagli altri team. Non dovrebbe essere così difficile.,IT-OPER-02
+W2-C00620,W2-01778,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-OPER-02
+W2-C00621,W2-01779,what_to_change,"Per essere diretto: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati.",IT-OPER-02
+W2-C00622,W2-01782,what_to_change,Le fasce retributive sono segrete e così è impossibile fidarsi del processo.,IT-OPER-03
+W2-C00623,W2-01785,what_to_change,Le fasce retributive sono segrete e così è impossibile fidarsi del processo.,IT-OPER-03
+W2-C00624,W2-01785,what_works,La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro. Dovrebbe essere la norma ovunque.,IT-OPER-03
+W2-C00625,W2-01788,what_to_change,In ogni riunione parlano sempre le stesse voci e gli altri rinunciano.,IT-OPER-03
+W2-C00626,W2-01791,what_works,Davvero: Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Continuate così.,IT-OPER-03
+W2-C00627,W2-01803,what_works,My manager is genuinely supportive and gives me feedback I can use.,IT-OPER-04
+W2-C00628,W2-01821,what_works,Una cosa che funziona: Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-OPER-05
+W2-C00629,W2-01822,what_works,"One thing that works: i always know where I stand with my manager, which I value. Please keep it.",IT-OPER-05
+W2-C00630,W2-01831,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Va risolto quest'anno.,IT-OPER-05
+W2-C00631,W2-01831,what_works,Davvero: Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così.,IT-OPER-05
+W2-C00632,W2-01834,what_to_change,I turni vengono pubblicati troppo tardi per organizzarsi. Per il resto è un buon posto dove lavorare.,IT-OPER-06
+W2-C00633,W2-01834,what_works,Davvero: All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Continuate così.,IT-OPER-06
+W2-C00634,W2-01837,what_to_change,"Sinceramente: Da due anni il mio stipendio non sta al passo con l'inflazione. Per il resto la mia esperienza qui è positiva. Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-OPER-06
+W2-C00635,W2-01837,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque.",IT-OPER-06
+W2-C00636,W2-01839,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo.",IT-OPER-06
+W2-C00637,W2-01853,what_works,Una cosa che funziona: All'ultima riunione plenaria hanno risposto con onestà alle domande difficili.,IT-OPER-07
+W2-C00638,W2-01856,what_to_change,Il problema principale: Il processo di approvazione dura più del lavoro stesso. Per il resto è un buon posto dove lavorare.,IT-OPER-07
+W2-C00639,W2-01856,what_works,Una cosa che funziona: All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Continuate così.,IT-OPER-07
+W2-C00640,W2-01857,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Va risolto quest'anno.,IT-OPER-07
+W2-C00641,W2-01862,what_to_change,Da due anni il mio stipendio non sta al passo con l'inflazione.,IT-OPER-07
+W2-C00642,W2-01862,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque.",IT-OPER-07
+W2-C00643,W2-01864,what_to_change,Il problema principale: I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove. Per il resto la mia esperienza qui è positiva.,IT-OPER-07
+W2-C00644,W2-01877,what_works,Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni. Continuate così.,IT-OPER-08
+W2-C00645,W2-01878,what_to_change,Il problema principale: Ogni settimana si corre dietro alle emergenze; non resta tempo per niente di programmato.,IT-OPER-08
+W2-C00646,W2-01891,what_to_change,Per essere diretto: Faccio un'ora di strada per stare in videochiamate che potrei fare da casa. Francamente è estenuante.,IT-OPER-09
+W2-C00647,W2-01900,what_to_change,Il problema principale: Faccio un'ora di strada per stare in videochiamate che potrei fare da casa.,IT-OPER-10
+W2-C00648,W2-01902,what_to_change,Training budget exists on paper but every request gets postponed.,IT-OPER-10
+W2-C00649,W2-01915,what_works,Since we added two people the pressure has come down a lot. My team lead backs us up when things go wrong and that builds trust.,IT-OPER-10
+W2-C00650,W2-01923,what_works,Since we added two people the pressure has come down a lot.,IT-OPER-11
+W2-C00651,W2-01928,what_to_change,Sinceramente: Sono allo stesso inquadramento da quattro anni e nessuno mi ha parlato del prossimo passo.,IT-OPER-11
+W2-C00652,W2-01928,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda.,IT-OPER-11
+W2-C00653,W2-01943,what_to_change,"Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-OPER-12
+W2-C00654,W2-01946,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-OPER-12
+W2-C00655,W2-01951,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura.,IT-OPER-13
+W2-C00656,W2-01952,what_works,Davvero: I ringraziamenti al team nella riunione mensile sono una piccola cosa che funziona. Continuate così.,IT-OPER-13
+W2-C00657,W2-01958,what_works,Il mio responsabile ci tiene a riconoscere in pubblico il lavoro ben fatto.,IT-OPER-13
+W2-C00658,W2-01965,what_to_change,Leadership talks about transparency and then reorganises without warning. It is the one thing I would change.,IT-OPER-13
+W2-C00659,W2-01965,what_works,My manager is genuinely supportive and gives me feedback I can use.,IT-OPER-13
+W2-C00660,W2-01968,what_to_change,Sinceramente: Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Per il resto è un buon posto dove lavorare.,IT-OPER-14
+W2-C00661,W2-01968,what_works,All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Continuate così.,IT-OPER-14
+W2-C00662,W2-01973,what_to_change,Sinceramente: Non vedo nessun percorso dal mio ruolo a quello successivo. Per il resto è un buon posto dove lavorare.,IT-OPER-14
+W2-C00663,W2-01973,what_works,Davvero: Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni. Il mio team leader protegge il nostro carico di lavoro e si sente la differenza.,IT-OPER-14
+W2-C00664,W2-01974,what_to_change,"I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte. Per il resto è un buon posto dove lavorare.",IT-OPER-14
+W2-C00665,W2-01974,what_works,I ringraziamenti al team nella riunione mensile sono una piccola cosa che funziona.,IT-OPER-14
+W2-C00666,W2-01980,what_to_change,Sinceramente: Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura.,IT-OPER-14
+W2-C00667,W2-01987,what_to_change,To be direct: i answer messages at 10pm because there is no other way to keep up. It is the one thing I would change. We hear about decisions that affect us from other teams first.,IT-OPER-15
+W2-C00668,W2-01987,what_works,One thing that works: i can raise a concern here without worrying about how it will be taken. Please keep it.,IT-OPER-15
+W2-C00669,W2-01996,what_to_change,Il problema principale: Il mio primo mese è stato tre giorni di inserimento e poi nulla.,IT-OPER-15
+W2-C00670,W2-02007,what_to_change,Il problema principale: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. È l'unica cosa che cambierei.,IT-SALE-01
+W2-C00671,W2-02007,what_works,Una cosa che funziona: Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Continuate così.,IT-SALE-01
+W2-C00672,W2-02015,what_to_change,Ogni settimana si corre dietro alle emergenze; non resta tempo per niente di programmato.,IT-SALE-01
+W2-C00673,W2-02015,what_works,Il mio responsabile mi sostiene davvero e mi dà un feedback utile.,IT-SALE-01
+W2-C00674,W2-02016,what_works,The team shout-outs in our monthly meeting are a small thing that works. That should be the standard everywhere.,IT-SALE-01
+W2-C00675,W2-02022,what_works,Qui posso sollevare un problema senza temere come verrà preso.,IT-SALE-02
+W2-C00676,W2-02023,what_to_change,"Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. È l'unica cosa che cambierei.",IT-SALE-02
+W2-C00677,W2-02023,what_works,Da quando siamo due in più la pressione è scesa molto. Dovrebbe essere la norma ovunque.,IT-SALE-02
+W2-C00678,W2-02025,what_works,"Genuinely, since we added two people the pressure has come down a lot. That should be the standard everywhere.",IT-SALE-02
+W2-C00679,W2-02036,what_to_change,The main issue is that my manager cancels our one to ones more often than we hold them. This needs fixing this year.,IT-SALE-03
+W2-C00680,W2-02036,what_works,"Genuinely, my team is genuinely welcoming and people look out for each other. That should be the standard everywhere.",IT-SALE-03
+W2-C00681,W2-02037,what_to_change,"My manager avoids difficult conversations, so problems in the team just continue. My first month was three days of induction and then nothing.",IT-SALE-03
+W2-C00682,W2-02041,what_to_change,Sono allo stesso inquadramento da quattro anni e nessuno mi ha parlato del prossimo passo.,IT-SALE-03
+W2-C00683,W2-02049,what_to_change,Assumiamo da fuori per ruoli in cui potrebbe crescere chi è già qui. Da due anni il mio stipendio non sta al passo con l'inflazione.,IT-SALE-03
+W2-C00684,W2-02053,what_to_change,Per essere diretto: Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito.,IT-SALE-04
+W2-C00685,W2-02053,what_works,Una cosa che funziona: Il collega che mi ha affiancato ha reso molto più facili le prime settimane. Continuate così.,IT-SALE-04
+W2-C00686,W2-02054,what_to_change,Sinceramente: Sono allo stesso inquadramento da quattro anni e nessuno mi ha parlato del prossimo passo. È l'unica cosa che cambierei.,IT-SALE-04
+W2-C00687,W2-02054,what_works,Davvero: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro. Continuate così.,IT-SALE-04
+W2-C00688,W2-02060,what_to_change,"Il budget per la formazione esiste sulla carta, ma ogni richiesta viene rimandata. Sto già guardando altre opzioni.",IT-SALE-04
+W2-C00689,W2-02061,what_to_change,"L'anno scorso due persone hanno lasciato il mio team e nessuna è stata sostituita, quindi il lavoro è passato a noi. Non dovrebbe essere così difficile. Il mio responsabile annulla i colloqui individuali più spesso di quanto li facciamo.",IT-SALE-04
+W2-C00690,W2-02077,what_to_change,"Il problema principale: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. Va risolto quest'anno.",IT-SALE-05
+W2-C00691,W2-02077,what_works,All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Continuate così.,IT-SALE-05
+W2-C00692,W2-02079,what_to_change,Good work is expected and never mentioned; mistakes are mentioned immediately.,IT-SALE-05
+W2-C00693,W2-02083,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così. All'ultima riunione plenaria hanno risposto con onestà alle domande difficili.,IT-SALE-06
+W2-C00694,W2-02089,what_to_change,Il problema principale: Sono allo stesso inquadramento da quattro anni e nessuno mi ha parlato del prossimo passo.,IT-SALE-06
+W2-C00695,W2-02090,what_to_change,"L'anno scorso due persone hanno lasciato il mio team e nessuna è stata sostituita, quindi il lavoro è passato a noi. Faccio un'ora di strada per stare in videochiamate che potrei fare da casa.",IT-SALE-06
+W2-C00696,W2-02093,what_to_change,"Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Per il resto è un buon posto dove lavorare. Tutto ciò che conta si decide in inglese, a una velocità che esclude mezza sala.",IT-SALE-06
+W2-C00697,W2-02093,what_works,Qui posso sollevare un problema senza temere come verrà preso. Continuate così. Il mio responsabile ci tiene a riconoscere in pubblico il lavoro ben fatto.,IT-SALE-06
+W2-C00698,W2-02099,what_works,"Davvero: Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Continuate così.",IT-SALE-07
+W2-C00699,W2-02103,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Sto già guardando altre opzioni.,IT-SALE-07
+W2-C00700,W2-02106,what_works,Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-SALE-07
+W2-C00701,W2-02115,what_to_change,Sinceramente: I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove.,IT-SALE-08
+W2-C00702,W2-02117,what_works,Il lavoro ibrido per me funziona bene e il team lo organizza con buon senso.,IT-SALE-08
+W2-C00703,W2-02118,what_to_change,Sinceramente: Il lavoro fatto bene è dato per scontato e mai nominato; gli errori si notano subito.,IT-SALE-08
+W2-C00704,W2-02118,what_works,Una cosa che funziona: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro. Dovrebbe essere la norma ovunque.,IT-SALE-08
+W2-C00705,W2-02120,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura.,IT-SALE-08
+W2-C00706,W2-02122,what_to_change,Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Per il resto la mia esperienza qui è positiva.,IT-SALE-08
+W2-C00707,W2-02122,what_works,Una cosa che funziona: Da quando siamo due in più la pressione è scesa molto. Continuate così.,IT-SALE-08
+W2-C00708,W2-02125,what_to_change,"Il problema principale: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. Non dovrebbe essere così difficile. Il mio responsabile evita le conversazioni difficili, così i problemi nel team continuano.",IT-SALE-08
+W2-C00709,W2-02125,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Continuate così.",IT-SALE-08
+W2-C00710,W2-02129,what_to_change,The team delivered a difficult project and nobody outside noticed. It should not be this hard.,IT-TECH-01
+W2-C00711,W2-02129,what_works,My team is genuinely welcoming and people look out for each other. That should be the standard everywhere. My manager is genuinely supportive and gives me feedback I can use.,IT-TECH-01
+W2-C00712,W2-02152,what_to_change,I turni vengono pubblicati troppo tardi per organizzarsi.,IT-TECH-02
+W2-C00713,W2-02156,what_works,Davvero: Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Continuate così.,IT-TECH-02
+W2-C00714,W2-02158,what_to_change,Il riconoscimento si ferma al mio responsabile e non arriva mai più in alto. Non dovrebbe essere così difficile.,IT-TECH-02
+W2-C00715,W2-02158,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda.,IT-TECH-02
+W2-C00716,W2-02160,what_to_change,Da due anni il mio stipendio non sta al passo con l'inflazione. Non dovrebbe essere così difficile.,IT-TECH-02
+W2-C00717,W2-02164,what_to_change,Il feedback arriva solo quando qualcosa va male. Per il resto la mia esperienza qui è positiva.,IT-TECH-03
+W2-C00718,W2-02164,what_works,Davvero: Il mio team è davvero accogliente e ci si aiuta a vicenda. Continuate così. Il mio team leader protegge il nostro carico di lavoro e si sente la differenza.,IT-TECH-03
+W2-C00719,W2-02165,what_to_change,"Per essere diretto: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. Non dovrebbe essere così difficile. Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto.",IT-TECH-03
+W2-C00720,W2-02167,what_to_change,Il problema principale: Il mio responsabile annulla i colloqui individuali più spesso di quanto li facciamo.,IT-TECH-03
+W2-C00721,W2-02171,what_to_change,Per essere diretto: Da due anni il mio stipendio non sta al passo con l'inflazione. Per il resto la mia esperienza qui è positiva.,IT-TECH-03
+W2-C00722,W2-02171,what_works,Davvero: Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-TECH-03
+W2-C00723,W2-02176,what_works,Il mio team è davvero accogliente e ci si aiuta a vicenda. Dovrebbe essere la norma ovunque.,IT-TECH-03
+W2-C00724,W2-02178,what_to_change,Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Per il resto la mia esperienza qui è positiva.,IT-TECH-03
+W2-C00725,W2-02178,what_works,Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni. Dovrebbe essere la norma ovunque.,IT-TECH-03
+W2-C00726,W2-02188,what_to_change,Per essere diretto: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Per il resto la mia esperienza qui è positiva.,IT-TECH-04
+W2-C00727,W2-02191,what_to_change,Il problema principale: Le decisioni che ci riguardano le sappiamo prima dagli altri team. È il motivo principale per cui la gente si guarda intorno.,IT-TECH-04
+W2-C00728,W2-02191,what_works,Davvero: La flessibilità sugli orari di scuola è il motivo principale per cui resto. Dovrebbe essere la norma ovunque.,IT-TECH-04
+W2-C00729,W2-02196,what_to_change,Sinceramente: Il processo di approvazione dura più del lavoro stesso.,IT-TECH-04
+W2-C00730,W2-02205,what_to_change,"Per essere diretto: Il budget per la formazione esiste sulla carta, ma ogni richiesta viene rimandata.",IT-TECH-05
+W2-C00731,W2-02210,what_to_change,"Non vedo nessun percorso dal mio ruolo a quello successivo. Va risolto quest'anno. Tutto ciò che conta si decide in inglese, a una velocità che esclude mezza sala.",IT-TECH-05
+W2-C00732,W2-02217,what_to_change,Ogni settimana si corre dietro alle emergenze; non resta tempo per niente di programmato.,IT-TECH-05
+W2-C00733,W2-02217,what_works,"Con il mio responsabile so sempre a che punto sono, e lo apprezzo. Dovrebbe essere la norma ovunque.",IT-TECH-05
+W2-C00734,W2-02221,what_to_change,Sinceramente: Per avere accesso a uno strumento ci vogliono settimane e nessuno segue la procedura. Per il resto la mia esperienza qui è positiva.,IT-TECH-06
+W2-C00735,W2-02221,what_works,Il mio team leader protegge il nostro carico di lavoro e si sente la differenza. Dovrebbe essere la norma ovunque. Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-TECH-06
+W2-C00736,W2-02225,what_works,Davvero: Il mio responsabile mi sostiene davvero e mi dà un feedback utile. Continuate così. Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-TECH-06
+W2-C00737,W2-02236,what_to_change,Non vedo nessun percorso dal mio ruolo a quello successivo. Sto già guardando altre opzioni.,IT-TECH-07
+W2-C00738,W2-02238,what_to_change,Il problema principale: Non vedo nessun percorso dal mio ruolo a quello successivo. Il mio primo mese è stato tre giorni di inserimento e poi nulla.,IT-TECH-07
+W2-C00739,W2-02238,what_works,Il collega che mi ha affiancato ha reso molto più facili le prime settimane. Il contributo alla pensione integrativa e i giorni di ferie in più sono davvero buoni.,IT-TECH-07
+W2-C00740,W2-02240,what_to_change,"Nella mia prima settimana non avevo un portatile, e si è capito l'andazzo.",IT-TECH-07
+W2-C00741,W2-02240,what_works,Davvero: Il mio team leader protegge il nostro carico di lavoro e si sente la differenza. Dovrebbe essere la norma ovunque.,IT-TECH-07
+W2-C00742,W2-02250,what_to_change,To be direct: holiday requests get refused because we do not have the cover.,IT-TECH-07
+W2-C00743,W2-02250,what_works,One thing that works: the new scheduling tool has saved us hours every week. That should be the standard everywhere.,IT-TECH-07
+W2-C00744,W2-02251,what_to_change,"Il problema principale: Le promozioni vanno a chi si fa vedere dalla dirigenza, non a chi porta risultati. È il motivo principale per cui la gente si guarda intorno. La dirigenza parla di trasparenza e poi riorganizza senza preavviso.",IT-TECH-07
+W2-C00745,W2-02251,what_works,Il collega che mi ha affiancato ha reso molto più facili le prime settimane.,IT-TECH-07
+W2-C00746,W2-02253,what_to_change,Il problema principale: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto.,IT-TECH-08
+W2-C00747,W2-02255,what_to_change,Il problema principale: Le fasce retributive sono segrete e così è impossibile fidarsi del processo. Siamo sempre sotto organico e gli straordinari ormai non sono più facoltativi.,IT-TECH-08
+W2-C00748,W2-02255,what_works,Il nuovo strumento di pianificazione ci fa risparmiare ore ogni settimana.,IT-TECH-08
+W2-C00749,W2-02258,what_to_change,Sinceramente: Sono allo stesso inquadramento da quattro anni e nessuno mi ha parlato del prossimo passo. È il motivo principale per cui la gente si guarda intorno.,IT-TECH-08
+W2-C00750,W2-02260,what_to_change,Per essere diretto: Le decisioni che ci riguardano le sappiamo prima dagli altri team. Va risolto quest'anno.,IT-TECH-08
+W2-C00751,W2-02260,what_works,Davvero: Il mio team è davvero accogliente e ci si aiuta a vicenda. Dovrebbe essere la norma ovunque.,IT-TECH-08
+W2-C00752,W2-02265,what_to_change,Per essere diretto: Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Non dovrebbe essere così difficile.,IT-TECH-08
+W2-C00753,W2-02266,what_to_change,Il problema principale: Le decisioni che ci riguardano le sappiamo prima dagli altri team.,IT-TECH-08
+W2-C00754,W2-02266,what_works,Qui posso sollevare un problema senza temere come verrà preso.,IT-TECH-08
+W2-C00755,W2-02267,what_to_change,Il problema principale: La strategia cambia ogni trimestre e nessuno spiega perché. È il motivo principale per cui la gente si guarda intorno.,IT-TECH-08
+W2-C00756,W2-02268,what_to_change,Il team ha portato a termine un progetto difficile e fuori nessuno se n'è accorto. Non dovrebbe essere così difficile.,IT-TECH-08
+W2-C00757,W2-02274,what_to_change,Non vedo nessun percorso dal mio ruolo a quello successivo. Non dovrebbe essere così difficile.,IT-TECH-09
+W2-C00758,W2-02275,what_to_change,I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove. Va risolto quest'anno.,IT-TECH-09
+W2-C00759,W2-02275,what_works,Una cosa che funziona: La direzione per l'anno è chiara e capisco dove si inserisce il mio lavoro. Dovrebbe essere la norma ovunque.,IT-TECH-09
+W2-C00760,W2-02278,what_to_change,"Honestly, recognition stops at my manager and never travels further up. This needs fixing this year. The approval process takes longer than the work itself.",IT-TECH-09
+W2-C00761,W2-02278,what_works,I can raise a concern here without worrying about how it will be taken. Please keep it.,IT-TECH-09
+W2-C00762,W2-02288,what_to_change,Per essere diretto: La strategia cambia ogni trimestre e nessuno spiega perché. Va risolto quest'anno.,IT-TECH-10
+W2-C00763,W2-02291,what_works,La flessibilità sugli orari di scuola è il motivo principale per cui resto. Dovrebbe essere la norma ovunque.,IT-TECH-10
+W2-C00764,W2-02292,what_to_change,Strategy changes every quarter and nobody explains why. The rest of my experience here is positive.,IT-TECH-10
+W2-C00765,W2-02296,what_works,Il lavoro ibrido per me funziona bene e il team lo organizza con buon senso.,IT-TECH-10
+W2-C00766,W2-02297,what_to_change,I benefit vanno bene ma lo stipendio base è sotto quello che mi offrono altrove. Francamente è estenuante.,IT-TECH-10
+W2-C00767,W2-02298,what_to_change,"Sinceramente: La strategia cambia ogni trimestre e nessuno spiega perché. I nostri sistemi non si parlano, così inseriamo gli stessi dati due volte.",IT-TECH-10
+W2-C00768,W2-02300,what_to_change,"Il mio responsabile evita le conversazioni difficili, così i problemi nel team continuano. È il motivo principale per cui la gente si guarda intorno. Tutto ciò che conta si decide in inglese, a una velocità che esclude mezza sala.",IT-TECH-10
+W2-C00769,W2-02302,what_works,All'ultima riunione plenaria hanno risposto con onestà alle domande difficili. Dovrebbe essere la norma ovunque.,IT-TECH-10
+W2-C00770,W2-02307,what_to_change,"To be direct: recognition stops at my manager and never travels further up. The rest of my experience here is positive. Town halls are broadcasts, not conversations - questions get filtered.",PL-CUST-01
+W2-C00771,W2-02307,what_works,"Genuinely, my development plan is real and we actually review it. Please keep it.",PL-CUST-01
+W2-C00772,W2-02311,what_to_change,My manager cancels our one to ones more often than we hold them. The rest of my experience here is positive.,PL-CUST-01
+W2-C00773,W2-02315,what_to_change,Główny problem: Nie widać żadnej ścieżki z mojego stanowiska na kolejne.,PL-CUST-01
+W2-C00774,W2-02321,what_to_change,Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. Trzeba to naprawić w tym roku.,PL-CUST-01
+W2-C00775,W2-02326,what_to_change,"Szczerze: Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane. Od ostatniej ankiety nic się nie zmieniło.",PL-CUST-02
+W2-C00776,W2-02327,what_works,"Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje.",PL-CUST-02
+W2-C00777,W2-02329,what_to_change,Główny problem: Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.,PL-CUST-02
+W2-C00778,W2-02335,what_to_change,Główny problem: Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło. To nie powinno być aż tak trudne.,PL-CUST-02
+W2-C00779,W2-02335,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Proszę to zachować.,PL-CUST-02
+W2-C00780,W2-02341,what_to_change,"Honestly, recognition stops at my manager and never travels further up. This needs fixing this year.",PL-CUST-03
+W2-C00781,W2-02341,what_works,One thing that works: my onboarding buddy made the first weeks much easier.,PL-CUST-03
+W2-C00782,W2-02349,what_to_change,Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło. Trzeba to naprawić w tym roku.,PL-CUST-03
+W2-C00783,W2-02349,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Proszę to zachować. Nowe narzędzie do planowania oszczędza nam godziny co tydzień.,PL-CUST-03
+W2-C00784,W2-02351,what_works,My team is genuinely welcoming and people look out for each other. That should be the standard everywhere.,PL-CUST-03
+W2-C00785,W2-02352,what_works,"Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Tak powinno być wszędzie.",PL-CUST-03
+W2-C00786,W2-02353,what_works,"Jedno, co działa: Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Tak powinno być wszędzie.",PL-CUST-03
+W2-C00787,W2-02360,what_to_change,"Nasze systemy nie są połączone, więc te same dane wpisujemy dwa razy. Trzeba to naprawić w tym roku. Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło.",PL-CUST-04
+W2-C00788,W2-02362,what_to_change,"Szczerze: Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. To nie powinno być aż tak trudne. Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo.",PL-CUST-04
+W2-C00789,W2-02362,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-CUST-04
+W2-C00790,W2-02363,what_to_change,"Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. Od ostatniej ankiety nic się nie zmieniło. Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować.",PL-CUST-04
+W2-C00791,W2-02367,what_to_change,"Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. To nie powinno być aż tak trudne.",PL-CUST-04
+W2-C00792,W2-02371,what_to_change,"Główny problem: Wszystko, co ważne, ustala się po angielsku w tempie, które wyklucza połowę sali. Trzeba to naprawić w tym roku.",PL-CUST-04
+W2-C00793,W2-02371,what_works,"Naprawdę: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-CUST-04
+W2-C00794,W2-02372,what_to_change,"Szczerze: Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo. To nie powinno być aż tak trudne.",PL-CUST-04
+W2-C00795,W2-02375,what_to_change,Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej. Rozglądam się już za innymi opcjami.,PL-CUST-04
+W2-C00796,W2-02384,what_to_change,"Budżet szkoleniowy istnieje na papierze, ale każdy wniosek jest odkładany.",PL-CUST-05
+W2-C00797,W2-02384,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować.",PL-CUST-05
+W2-C00798,W2-02388,what_to_change,"W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas. Poza tym to dobre miejsce do pracy.",PL-CUST-05
+W2-C00799,W2-02388,what_works,Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.,PL-CUST-05
+W2-C00800,W2-02390,what_to_change,"Główny problem: Ciągle brakuje nam ludzi, a nadgodziny przestały być dobrowolne. Poza tym to dobre miejsce do pracy.",PL-CUST-05
+W2-C00801,W2-02390,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.",PL-CUST-05
+W2-C00802,W2-02392,what_to_change,"Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Reszta moich doświadczeń jest pozytywna.",PL-CUST-05
+W2-C00803,W2-02392,what_works,Naprawdę: Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Tak powinno być wszędzie.,PL-CUST-05
+W2-C00804,W2-02399,what_to_change,"Główny problem: Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle. To nie powinno być aż tak trudne.",PL-CUST-06
+W2-C00805,W2-02400,what_to_change,"Główny problem: Co tydzień gasimy pożary; nie ma mocy przerobowych na nic zaplanowanego. To jedyna rzecz, którą bym zmienił.",PL-CUST-06
+W2-C00806,W2-02400,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-CUST-06
+W2-C00807,W2-02402,what_to_change,"Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle. Szczerze mówiąc, to wyczerpujące.",PL-CUST-06
+W2-C00808,W2-02402,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować.",PL-CUST-06
+W2-C00809,W2-02408,what_to_change,"Główny problem: Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia. Rozglądam się już za innymi opcjami.",PL-CUST-06
+W2-C00810,W2-02409,what_to_change,"Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia.",PL-CUST-06
+W2-C00811,W2-02409,what_works,"Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę. Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne.",PL-CUST-06
+W2-C00812,W2-02413,what_to_change,Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło. Od ostatniej ankiety nic się nie zmieniło.,PL-CUST-06
+W2-C00813,W2-02413,what_works,"Jedno, co działa: Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-CUST-06
+W2-C00814,W2-02417,what_to_change,Główny problem: Na dostęp do narzędzia czeka się tygodniami i nikt nie odpowiada za ten proces. Reszta moich doświadczeń jest pozytywna.,PL-CUST-07
+W2-C00815,W2-02420,what_to_change,Proces zatwierdzania trwa dłużej niż sama praca. Rozglądam się już za innymi opcjami.,PL-CUST-07
+W2-C00816,W2-02425,what_to_change,"Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane. Poza tym to dobre miejsce do pracy.",PL-CUST-07
+W2-C00817,W2-02425,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-CUST-07
+W2-C00818,W2-02427,what_to_change,"Szczerze: Dojeżdżam godzinę, żeby siedzieć na wideorozmowach, które mógłbym mieć z domu. Trzeba to naprawić w tym roku. Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane.",PL-CUST-07
+W2-C00819,W2-02438,what_to_change,"Wszystko, co ważne, ustala się po angielsku w tempie, które wyklucza połowę sali. Trzeba to naprawić w tym roku.",PL-CUST-08
+W2-C00820,W2-02441,what_to_change,Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Reszta moich doświadczeń jest pozytywna.,PL-CUST-08
+W2-C00821,W2-02441,what_works,"Naprawdę: Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca.",PL-CUST-08
+W2-C00822,W2-02447,what_to_change,To be direct: leadership talks about transparency and then reorganises without warning. The rest of my experience here is positive. I raised the same issue three times and nothing came back.,PL-CUST-08
+W2-C00823,W2-02447,what_works,"Genuinely, i can raise a concern here without worrying about how it will be taken. That should be the standard everywhere. My onboarding buddy made the first weeks much easier.",PL-CUST-08
+W2-C00824,W2-02463,what_to_change,"Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. Poza tym to dobre miejsce do pracy. Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować.",PL-CUST-09
+W2-C00825,W2-02463,what_works,Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania. Tak powinno być wszędzie.,PL-CUST-09
+W2-C00826,W2-02466,what_to_change,"Kierownictwo mówi o przejrzystości, a potem robi reorganizację bez ostrzeżenia.",PL-CUST-10
+W2-C00827,W2-02481,what_to_change,I answer messages at 10pm because there is no other way to keep up. Otherwise this is a good place to work.,PL-CUST-11
+W2-C00828,W2-02481,what_works,"Genuinely, the new scheduling tool has saved us hours every week.",PL-CUST-11
+W2-C00829,W2-02486,what_works,Flexibility around school hours is the main reason I stay.,PL-CUST-11
+W2-C00830,W2-02487,what_works,"One thing that works: i always know where I stand with my manager, which I value. Please keep it.",PL-CUST-11
+W2-C00831,W2-02513,what_to_change,"Honestly, recognition stops at my manager and never travels further up.",PL-CUST-12
+W2-C00832,W2-02513,what_works,My team lead backs us up when things go wrong and that builds trust. My onboarding buddy made the first weeks much easier.,PL-CUST-12
+W2-C00833,W2-02517,what_works,Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne. Tak powinno być wszędzie.,PL-CUST-13
+W2-C00834,W2-02521,what_to_change,Na dostęp do narzędzia czeka się tygodniami i nikt nie odpowiada za ten proces. To nie powinno być aż tak trudne.,PL-CUST-13
+W2-C00835,W2-02521,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.",PL-CUST-13
+W2-C00836,W2-02524,what_works,"Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę.",PL-CUST-13
+W2-C00837,W2-02526,what_to_change,"Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie. Trzeba to naprawić w tym roku.",PL-CUST-13
+W2-C00838,W2-02526,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Tak powinno być wszędzie.,PL-CUST-13
+W2-C00839,W2-02532,what_to_change,"The pay bands are a secret, which makes it impossible to trust the process. Otherwise this is a good place to work.",PL-CUST-13
+W2-C00840,W2-02535,what_works,"Genuinely, the pension contribution and the extra leave days are genuinely good. Please keep it.",PL-CUST-14
+W2-C00841,W2-02536,what_to_change,"Honestly, i answer messages at 10pm because there is no other way to keep up. It is the one thing I would change. The team delivered a difficult project and nobody outside noticed.",PL-CUST-14
+W2-C00842,W2-02536,what_works,My manager is genuinely supportive and gives me feedback I can use.,PL-CUST-14
+W2-C00843,W2-02543,what_to_change,"Powiem wprost: Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane. Poza tym to dobre miejsce do pracy.",PL-CUST-14
+W2-C00844,W2-02546,what_to_change,Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył.,PL-CUST-14
+W2-C00845,W2-02547,what_to_change,"Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu. Rozglądam się już za innymi opcjami. Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle.",PL-CUST-14
+W2-C00846,W2-02547,what_works,"Jedno, co działa: Nowe narzędzie do planowania oszczędza nam godziny co tydzień.",PL-CUST-14
+W2-C00847,W2-02548,what_to_change,"Główny problem: Kierownictwo mówi o przejrzystości, a potem robi reorganizację bez ostrzeżenia. Poza tym to dobre miejsce do pracy. Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył.",PL-CUST-14
+W2-C00848,W2-02548,what_works,"Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Proszę to zachować.",PL-CUST-14
+W2-C00849,W2-02549,what_to_change,"Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej.",PL-CUST-14
+W2-C00850,W2-02554,what_to_change,"Ciągle brakuje nam ludzi, a nadgodziny przestały być dobrowolne.",PL-CUST-15
+W2-C00851,W2-02554,what_works,Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania. Proszę to zachować.,PL-CUST-15
+W2-C00852,W2-02555,what_to_change,The main issue is that my salary has not kept up with inflation for two years running. Otherwise this is a good place to work.,PL-CUST-15
+W2-C00853,W2-02555,what_works,I can raise a concern here without worrying about how it will be taken. Please keep it.,PL-CUST-15
+W2-C00854,W2-02556,what_to_change,"Główny problem: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Reszta moich doświadczeń jest pozytywna.",PL-CUST-15
+W2-C00855,W2-02556,what_works,"Naprawdę: Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje. Proszę to zachować.",PL-CUST-15
+W2-C00856,W2-02559,what_to_change,"Powiem wprost: Co tydzień gasimy pożary; nie ma mocy przerobowych na nic zaplanowanego. To jedyna rzecz, którą bym zmienił.",PL-CUST-15
+W2-C00857,W2-02559,what_works,Naprawdę: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-CUST-15
+W2-C00858,W2-02570,what_to_change,"Główny problem: Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować. To jedyna rzecz, którą bym zmienił.",PL-CUST-15
+W2-C00859,W2-02570,what_works,"Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Tak powinno być wszędzie. Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje.",PL-CUST-15
+W2-C00860,W2-02574,what_works,"Odkąd doszły dwie osoby, presja bardzo zmalała.",PL-CUST-16
+W2-C00861,W2-02584,what_works,"Jedno, co działa: Nowe narzędzie do planowania oszczędza nam godziny co tydzień.",PL-CUST-16
+W2-C00862,W2-02586,what_to_change,"Szczerze: Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle.",PL-CUST-16
+W2-C00863,W2-02586,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-CUST-16
+W2-C00864,W2-02595,what_to_change,"Kierownictwo mówi o przejrzystości, a potem robi reorganizację bez ostrzeżenia. Budżet szkoleniowy istnieje na papierze, ale każdy wniosek jest odkładany.",PL-CUST-17
+W2-C00865,W2-02603,what_to_change,Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu.,PL-CUST-17
+W2-C00866,W2-02603,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Tak powinno być wszędzie.",PL-CUST-17
+W2-C00867,W2-02607,what_works,Naprawdę: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Tak powinno być wszędzie. Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.,PL-CUST-18
+W2-C00868,W2-02619,what_works,"Jedno, co działa: Mój plan rozwoju jest prawdziwy i naprawdę do niego wracamy. Proszę to zachować.",PL-CUST-18
+W2-C00869,W2-02620,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-CUST-18
+W2-C00870,W2-02624,what_to_change,"Główny problem: Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki.",PL-CUST-19
+W2-C00871,W2-02626,what_works,"Jedno, co działa: Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.",PL-CUST-19
+W2-C00872,W2-02632,what_works,Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie. Proszę to zachować.,PL-CUST-19
+W2-C00873,W2-02634,what_to_change,"Powiem wprost: Nasze systemy nie są połączone, więc te same dane wpisujemy dwa razy.",PL-CUST-19
+W2-C00874,W2-02634,what_works,"Naprawdę: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-CUST-19
+W2-C00875,W2-02638,what_works,"Genuinely, my team is genuinely welcoming and people look out for each other. Please keep it.",PL-CUST-19
+W2-C00876,W2-02640,what_to_change,"Główny problem: Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Rozglądam się już za innymi opcjami.",PL-CUST-19
+W2-C00877,W2-02642,what_to_change,"Szczerze: Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane. To nie powinno być aż tak trudne.",PL-CUST-19
+W2-C00878,W2-02642,what_works,Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.,PL-CUST-19
+W2-C00879,W2-02643,what_to_change,"Proces zatwierdzania trwa dłużej niż sama praca. Szczerze mówiąc, to wyczerpujące.",PL-FINA-01
+W2-C00880,W2-02650,what_to_change,"Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie. To jedyna rzecz, którą bym zmienił.",PL-FINA-01
+W2-C00881,W2-02650,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana.",PL-FINA-01
+W2-C00882,W2-02655,what_to_change,My first month was three days of induction and then nothing. Otherwise this is a good place to work.,PL-FINA-01
+W2-C00883,W2-02655,what_works,"Genuinely, my team is genuinely welcoming and people look out for each other. That should be the standard everywhere. My onboarding buddy made the first weeks much easier.",PL-FINA-01
+W2-C00884,W2-02660,what_works,"Naprawdę: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie. Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie.",PL-FINA-01
+W2-C00885,W2-02664,what_to_change,"Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki. Szczerze mówiąc, to wyczerpujące.",PL-FINA-02
+W2-C00886,W2-02664,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować.",PL-FINA-02
+W2-C00887,W2-02665,what_to_change,Powiem wprost: Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic. Trzeba to naprawić w tym roku.,PL-FINA-02
+W2-C00888,W2-02669,what_to_change,To be direct: i raised the same issue three times and nothing came back. Our systems do not talk to each other so we rekey the same data twice.,PL-FINA-02
+W2-C00889,W2-02669,what_works,Since we added two people the pressure has come down a lot. My onboarding buddy made the first weeks much easier.,PL-FINA-02
+W2-C00890,W2-02681,what_to_change,"Powiem wprost: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Poza tym to dobre miejsce do pracy.",PL-FINA-02
+W2-C00891,W2-02681,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować.",PL-FINA-02
+W2-C00892,W2-02682,what_to_change,Strategia zmienia się co kwartał i nikt nie wyjaśnia dlaczego. To nie powinno być aż tak trudne.,PL-FINA-03
+W2-C00893,W2-02682,what_works,Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie. Proszę to zachować.,PL-FINA-03
+W2-C00894,W2-02688,what_to_change,"Powiem wprost: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. To nie powinno być aż tak trudne.",PL-FINA-03
+W2-C00895,W2-02689,what_to_change,Przez pierwszy tydzień nie miałem laptopa i to nadało ton. To nie powinno być aż tak trudne.,PL-FINA-03
+W2-C00896,W2-02689,what_works,"Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne.",PL-FINA-03
+W2-C00897,W2-02690,what_works,"Jedno, co działa: Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana.",PL-FINA-03
+W2-C00898,W2-02695,what_to_change,"Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej. Rozglądam się już za innymi opcjami. W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas.",PL-FINA-03
+W2-C00899,W2-02695,what_works,"Jedno, co działa: Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-FINA-03
+W2-C00900,W2-02701,what_works,"Genuinely, i can raise a concern here without worrying about how it will be taken. The pension contribution and the extra leave days are genuinely good.",PL-FINA-04
+W2-C00901,W2-02714,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-FINA-04
+W2-C00902,W2-02720,what_to_change,"Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej. To nie powinno być aż tak trudne.",PL-FINA-05
+W2-C00903,W2-02722,what_to_change,"Główny problem: Odpisuję na wiadomości o dziesiątej wieczorem, bo inaczej nie da się nadążyć. Trzeba to naprawić w tym roku.",PL-FINA-05
+W2-C00904,W2-02723,what_works,Naprawdę: Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne. Proszę to zachować. Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.,PL-FINA-05
+W2-C00905,W2-02725,what_to_change,"Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle. To jedyna rzecz, którą bym zmienił.",PL-FINA-05
+W2-C00906,W2-02732,what_to_change,"Budżet szkoleniowy istnieje na papierze, ale każdy wniosek jest odkładany. Poza tym to dobre miejsce do pracy.",PL-FINA-05
+W2-C00907,W2-02732,what_works,"Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa. Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.",PL-FINA-05
+W2-C00908,W2-02733,what_to_change,Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.,PL-FINA-05
+W2-C00909,W2-02736,what_to_change,"W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas.",PL-FINA-06
+W2-C00910,W2-02736,what_works,"Jedno, co działa: Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-FINA-06
+W2-C00911,W2-02757,what_to_change,"Szczerze: Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej. To główny powód, dla którego ludzie rozglądają się za czymś innym. Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył.",PL-HR-01
+W2-C00912,W2-02767,what_to_change,The main issue is that my first month was three days of induction and then nothing. The team delivered a difficult project and nobody outside noticed.,PL-HR-01
+W2-C00913,W2-02767,what_works,I can raise a concern here without worrying about how it will be taken. Please keep it.,PL-HR-01
+W2-C00914,W2-02769,what_to_change,Szczerze: Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu. To nie powinno być aż tak trudne.,PL-HR-01
+W2-C00915,W2-02770,what_to_change,The team delivered a difficult project and nobody outside noticed.,PL-HR-01
+W2-C00916,W2-02770,what_works,My team lead backs us up when things go wrong and that builds trust.,PL-HR-01
+W2-C00917,W2-02772,what_to_change,"Szczerze: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. To jedyna rzecz, którą bym zmienił.",PL-HR-01
+W2-C00918,W2-02772,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana.",PL-HR-01
+W2-C00919,W2-02779,what_to_change,"Główny problem: Widełki płacowe są tajne, więc nie da się ufać temu procesowi.",PL-HR-02
+W2-C00920,W2-02782,what_to_change,"Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Reszta moich doświadczeń jest pozytywna. Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył.",PL-HR-02
+W2-C00921,W2-02798,what_to_change,"Powiem wprost: Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Trzeba to naprawić w tym roku.",PL-HR-03
+W2-C00922,W2-02798,what_works,Naprawdę: Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania. Tak powinno być wszędzie.,PL-HR-03
+W2-C00923,W2-02804,what_works,My team is genuinely welcoming and people look out for each other.,PL-HR-03
+W2-C00924,W2-02814,what_to_change,Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia. Reszta moich doświadczeń jest pozytywna.,PL-HR-04
+W2-C00925,W2-02814,what_works,"Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Mój plan rozwoju jest prawdziwy i naprawdę do niego wracamy.",PL-HR-04
+W2-C00926,W2-02815,what_to_change,Szczerze: Nie widać żadnej ścieżki z mojego stanowiska na kolejne. Od ostatniej ankiety nic się nie zmieniło.,PL-HR-04
+W2-C00927,W2-02819,what_to_change,"Powiem wprost: Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane. Trzeba to naprawić w tym roku.",PL-HR-04
+W2-C00928,W2-02823,what_to_change,Szczerze: Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic. Reszta moich doświadczeń jest pozytywna.,PL-HR-04
+W2-C00929,W2-02823,what_works,"Odkąd doszły dwie osoby, presja bardzo zmalała.",PL-HR-04
+W2-C00930,W2-02827,what_to_change,"Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia. Trzeba to naprawić w tym roku.",PL-HR-05
+W2-C00931,W2-02827,what_works,Mój opiekun wdrożenia bardzo ułatwił mi pierwsze tygodnie. Proszę to zachować.,PL-HR-05
+W2-C00932,W2-02833,what_to_change,"Główny problem: Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Trzeba to naprawić w tym roku. Budżet szkoleniowy istnieje na papierze, ale każdy wniosek jest odkładany.",PL-HR-05
+W2-C00933,W2-02834,what_to_change,Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją.,PL-HR-05
+W2-C00934,W2-02836,what_to_change,Szczerze: Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło. Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu.,PL-HR-05
+W2-C00935,W2-02839,what_to_change,Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. Trzeba to naprawić w tym roku.,PL-HR-05
+W2-C00936,W2-02840,what_to_change,"Budżet szkoleniowy istnieje na papierze, ale każdy wniosek jest odkładany. To jedyna rzecz, którą bym zmienił. W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas.",PL-HR-05
+W2-C00937,W2-02840,what_works,"Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę. Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje.",PL-HR-05
+W2-C00938,W2-02841,what_to_change,"Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie. To nie powinno być aż tak trudne.",PL-HR-05
+W2-C00939,W2-02843,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Tak powinno być wszędzie.,PL-OPER-01
+W2-C00940,W2-02846,what_to_change,Główny problem: Przez pierwszy tydzień nie miałem laptopa i to nadało ton.,PL-OPER-01
+W2-C00941,W2-02849,what_to_change,"Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. To jedyna rzecz, którą bym zmienił.",PL-OPER-01
+W2-C00942,W2-02861,what_to_change,Proces zatwierdzania trwa dłużej niż sama praca.,PL-OPER-01
+W2-C00943,W2-02869,what_works,Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania.,PL-OPER-02
+W2-C00944,W2-02872,what_works,"Jedno, co działa: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-OPER-02
+W2-C00945,W2-02882,what_to_change,Shift patterns get published too late to plan anything around them.,PL-OPER-02
+W2-C00946,W2-02882,what_works,"Genuinely, my team lead backs us up when things go wrong and that builds trust.",PL-OPER-02
+W2-C00947,W2-02886,what_to_change,Główny problem: Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej. Poza tym to dobre miejsce do pracy.,PL-OPER-03
+W2-C00948,W2-02886,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-OPER-03
+W2-C00949,W2-02903,what_to_change,Przez pierwszy tydzień nie miałem laptopa i to nadało ton. Reszta moich doświadczeń jest pozytywna.,PL-OPER-04
+W2-C00950,W2-02903,what_works,"Jedno, co działa: Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Odkąd doszły dwie osoby, presja bardzo zmalała.",PL-OPER-04
+W2-C00951,W2-02904,what_to_change,"Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic. To jedyna rzecz, którą bym zmienił.",PL-OPER-04
+W2-C00952,W2-02904,what_works,"Jedno, co działa: Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Tak powinno być wszędzie.",PL-OPER-04
+W2-C00953,W2-02905,what_to_change,"Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej.",PL-OPER-04
+W2-C00954,W2-02906,what_to_change,"Szczerze: Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo. To jedyna rzecz, którą bym zmienił.",PL-OPER-04
+W2-C00955,W2-02906,what_works,"Jedno, co działa: Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca.",PL-OPER-04
+W2-C00956,W2-02913,what_to_change,"Główny problem: Ciągle brakuje nam ludzi, a nadgodziny przestały być dobrowolne. Trzeba to naprawić w tym roku. Proces zatwierdzania trwa dłużej niż sama praca.",PL-OPER-04
+W2-C00957,W2-02918,what_to_change,Powiem wprost: Nie widać żadnej ścieżki z mojego stanowiska na kolejne.,PL-OPER-05
+W2-C00958,W2-02923,what_to_change,"Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować. To nie powinno być aż tak trudne.",PL-OPER-05
+W2-C00959,W2-02924,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Proszę to zachować. Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania.",PL-OPER-05
+W2-C00960,W2-02937,what_to_change,"Szczerze: Dojeżdżam godzinę, żeby siedzieć na wideorozmowach, które mógłbym mieć z domu. Ciągle brakuje nam ludzi, a nadgodziny przestały być dobrowolne.",PL-OPER-06
+W2-C00961,W2-02937,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-OPER-06
+W2-C00962,W2-02949,what_works,The last town hall actually answered the hard questions honestly. Please keep it.,PL-OPER-06
+W2-C00963,W2-02953,what_to_change,"Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej. Wszystko, co ważne, ustala się po angielsku w tempie, które wyklucza połowę sali.",PL-OPER-07
+W2-C00964,W2-02956,what_to_change,"Szczerze: Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej. Poza tym to dobre miejsce do pracy.",PL-OPER-07
+W2-C00965,W2-02956,what_works,"Naprawdę: Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-OPER-07
+W2-C00966,W2-02957,what_to_change,"Szczerze: Mój przełożony unika trudnych rozmów, więc problemy w zespole trwają. To główny powód, dla którego ludzie rozglądają się za czymś innym.",PL-OPER-07
+W2-C00967,W2-02957,what_works,"Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje. Tak powinno być wszędzie. Nowe narzędzie do planowania oszczędza nam godziny co tydzień.",PL-OPER-07
+W2-C00968,W2-02959,what_to_change,Our systems do not talk to each other so we rekey the same data twice. Nothing has changed since the last survey.,PL-OPER-07
+W2-C00969,W2-02960,what_to_change,"Powiem wprost: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. Trzeba to naprawić w tym roku. Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia.",PL-OPER-07
+W2-C00970,W2-02960,what_works,Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Tak powinno być wszędzie.,PL-OPER-07
+W2-C00971,W2-02969,what_to_change,"Przez pierwszy tydzień nie miałem laptopa i to nadało ton. To jedyna rzecz, którą bym zmienił. Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją.",PL-OPER-07
+W2-C00972,W2-02975,what_works,One thing that works: i can raise a concern here without worrying about how it will be taken. That should be the standard everywhere.,PL-OPER-08
+W2-C00973,W2-02990,what_works,Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania. Tak powinno być wszędzie.,PL-OPER-09
+W2-C00974,W2-02997,what_works,"Mój przełożony dba o to, by publicznie doceniać dobrą pracę.",PL-OPER-09
+W2-C00975,W2-03008,what_to_change,"Szczerze: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę.",PL-OPER-10
+W2-C00976,W2-03008,what_works,"Naprawdę: Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Tak powinno być wszędzie. Mój plan rozwoju jest prawdziwy i naprawdę do niego wracamy.",PL-OPER-10
+W2-C00977,W2-03015,what_to_change,"Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej.",PL-OPER-10
+W2-C00978,W2-03033,what_to_change,"Powiem wprost: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę.",PL-OPER-11
+W2-C00979,W2-03033,what_works,"Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Tak powinno być wszędzie.",PL-OPER-11
+W2-C00980,W2-03036,what_to_change,"Powiem wprost: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. Szczerze mówiąc, to wyczerpujące. Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.",PL-OPER-11
+W2-C00981,W2-03045,what_to_change,Główny problem: Nie widać żadnej ścieżki z mojego stanowiska na kolejne.,PL-OPER-12
+W2-C00982,W2-03045,what_works,"Jedno, co działa: Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować.",PL-OPER-12
+W2-C00983,W2-03049,what_works,Naprawdę: Nowe narzędzie do planowania oszczędza nam godziny co tydzień.,PL-OPER-12
+W2-C00984,W2-03054,what_works,"Jedno, co działa: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-OPER-12
+W2-C00985,W2-03056,what_to_change,"Mój przełożony unika trudnych rozmów, więc problemy w zespole trwają.",PL-OPER-13
+W2-C00986,W2-03056,what_works,"Jedno, co działa: Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.",PL-OPER-13
+W2-C00987,W2-03067,what_to_change,"Główny problem: Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Szczerze mówiąc, to wyczerpujące.",PL-OPER-13
+W2-C00988,W2-03067,what_works,"Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa.",PL-OPER-13
+W2-C00989,W2-03068,what_to_change,"Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia.",PL-OPER-13
+W2-C00990,W2-03068,what_works,"Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa.",PL-OPER-13
+W2-C00991,W2-03079,what_works,Naprawdę: Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne. Tak powinno być wszędzie.,PL-OPER-14
+W2-C00992,W2-03080,what_works,"Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-OPER-14
+W2-C00993,W2-03094,what_works,Naprawdę: Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne. Tak powinno być wszędzie.,PL-OPER-15
+W2-C00994,W2-03096,what_works,"Naprawdę: Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Proszę to zachować.",PL-OPER-15
+W2-C00995,W2-03104,what_to_change,"Widełki płacowe są tajne, więc nie da się ufać temu procesowi. To jedyna rzecz, którą bym zmienił.",PL-OPER-15
+W2-C00996,W2-03104,what_works,"Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa.",PL-OPER-15
+W2-C00997,W2-03111,what_to_change,Recognition stops at my manager and never travels further up. It is the one thing I would change.,PL-OPER-16
+W2-C00998,W2-03111,what_works,My team lead backs us up when things go wrong and that builds trust. Please keep it.,PL-OPER-16
+W2-C00999,W2-03115,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Proszę to zachować. Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa.",PL-OPER-16
+W2-C01000,W2-03117,what_to_change,Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej.,PL-OPER-16
+W2-C01001,W2-03123,what_to_change,Główny problem: Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Poza tym to dobre miejsce do pracy.,PL-OPER-16
+W2-C01002,W2-03124,what_works,Naprawdę: Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne.,PL-OPER-16
+W2-C01003,W2-03128,what_to_change,"Główny problem: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Trzeba to naprawić w tym roku.",PL-OPER-17
+W2-C01004,W2-03134,what_to_change,"Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować. To nie powinno być aż tak trudne. Nasze systemy nie są połączone, więc te same dane wpisujemy dwa razy.",PL-OPER-17
+W2-C01005,W2-03134,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Proszę to zachować.",PL-OPER-17
+W2-C01006,W2-03140,what_to_change,"Honestly, we are permanently short-staffed and the overtime has stopped feeling optional. It should not be this hard.",PL-OPER-17
+W2-C01007,W2-03140,what_works,I can raise a concern here without worrying about how it will be taken.,PL-OPER-17
+W2-C01008,W2-03141,what_to_change,Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia.,PL-OPER-17
+W2-C01009,W2-03142,what_to_change,Recognition stops at my manager and never travels further up. Otherwise this is a good place to work. Shift patterns get published too late to plan anything around them.,PL-OPER-17
+W2-C01010,W2-03142,what_works,My team lead backs us up when things go wrong and that builds trust. Please keep it.,PL-OPER-17
+W2-C01011,W2-03145,what_works,Mój przełożony naprawdę mnie wspiera i daje mi przydatne informacje zwrotne.,PL-SALE-01
+W2-C01012,W2-03146,what_works,"Naprawdę: Elastyczność w godzinach szkolnych to główny powód, dla którego zostaję. Tak powinno być wszędzie.",PL-SALE-01
+W2-C01013,W2-03153,what_to_change,My manager cancels our one to ones more often than we hold them. This needs fixing this year.,PL-SALE-01
+W2-C01014,W2-03153,what_works,"Genuinely, the new scheduling tool has saved us hours every week.",PL-SALE-01
+W2-C01015,W2-03166,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Proszę to zachować.",PL-SALE-02
+W2-C01016,W2-03172,what_to_change,"Powiem wprost: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Poza tym to dobre miejsce do pracy.",PL-SALE-02
+W2-C01017,W2-03172,what_works,Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.,PL-SALE-02
+W2-C01018,W2-03174,what_works,"Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie. Tak powinno być wszędzie.",PL-SALE-03
+W2-C01019,W2-03180,what_to_change,"Powiem wprost: Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. Trzeba to naprawić w tym roku.",PL-SALE-03
+W2-C01020,W2-03180,what_works,"Jedno, co działa: Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Tak powinno być wszędzie.",PL-SALE-03
+W2-C01021,W2-03181,what_to_change,"Widełki płacowe są tajne, więc nie da się ufać temu procesowi.",PL-SALE-03
+W2-C01022,W2-03182,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Proszę to zachować. Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania.",PL-SALE-03
+W2-C01023,W2-03187,what_works,"Naprawdę: Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa. Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.",PL-SALE-03
+W2-C01024,W2-03188,what_to_change,"Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę.",PL-SALE-03
+W2-C01025,W2-03188,what_works,"Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Mój plan rozwoju jest prawdziwy i naprawdę do niego wracamy.",PL-SALE-03
+W2-C01026,W2-03191,what_to_change,"Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Szczerze mówiąc, to wyczerpujące.",PL-SALE-04
+W2-C01027,W2-03191,what_works,"Naprawdę: Odkąd doszły dwie osoby, presja bardzo zmalała.",PL-SALE-04
+W2-C01028,W2-03195,what_to_change,Powiem wprost: Nie widać żadnej ścieżki z mojego stanowiska na kolejne.,PL-SALE-04
+W2-C01029,W2-03197,what_to_change,"Główny problem: Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki. Szczerze mówiąc, to wyczerpujące. W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas.",PL-SALE-04
+W2-C01030,W2-03207,what_to_change,"Szczerze: W zeszłym roku z zespołu odeszły dwie osoby i nikt ich nie zastąpił, więc praca spadła na nas.",PL-SALE-05
+W2-C01031,W2-03210,what_to_change,Powiem wprost: Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia. To nie powinno być aż tak trudne. Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej.,PL-SALE-05
+W2-C01032,W2-03211,what_to_change,Szczerze: Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.,PL-SALE-05
+W2-C01033,W2-03211,what_works,"Jedno, co działa: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-SALE-05
+W2-C01034,W2-03213,what_to_change,"Na dostęp do narzędzia czeka się tygodniami i nikt nie odpowiada za ten proces. To jedyna rzecz, którą bym zmienił.",PL-SALE-05
+W2-C01035,W2-03213,what_works,"Naprawdę: Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-SALE-05
+W2-C01036,W2-03214,what_to_change,Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu. Trzeba to naprawić w tym roku.,PL-SALE-05
+W2-C01037,W2-03217,what_to_change,"Szczerze: Mój przełożony unika trudnych rozmów, więc problemy w zespole trwają. Reszta moich doświadczeń jest pozytywna.",PL-SALE-05
+W2-C01038,W2-03217,what_works,"Naprawdę: Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Proszę to zachować.",PL-SALE-05
+W2-C01039,W2-03221,what_to_change,"O decyzjach, które nas dotyczą, dowiadujemy się najpierw od innych zespołów. Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej.",PL-SALE-06
+W2-C01040,W2-03221,what_works,"Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-SALE-06
+W2-C01041,W2-03230,what_to_change,Szczerze: Przez pierwszy tydzień nie miałem laptopa i to nadało ton. To nie powinno być aż tak trudne.,PL-SALE-06
+W2-C01042,W2-03230,what_works,Naprawdę: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-SALE-06
+W2-C01043,W2-03231,what_to_change,"Szczerze: Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie. Trzeba to naprawić w tym roku.",PL-SALE-06
+W2-C01044,W2-03231,what_works,"Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-SALE-06
+W2-C01045,W2-03238,what_to_change,"Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej. To nie powinno być aż tak trudne.",PL-SALE-07
+W2-C01046,W2-03238,what_works,"Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-SALE-07
+W2-C01047,W2-03239,what_to_change,"Powiem wprost: Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Poza tym to dobre miejsce do pracy.",PL-SALE-07
+W2-C01048,W2-03240,what_to_change,"Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. To nie powinno być aż tak trudne. Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej.",PL-SALE-07
+W2-C01049,W2-03245,what_to_change,"Główny problem: O decyzjach, które nas dotyczą, dowiadujemy się najpierw od innych zespołów.",PL-SALE-07
+W2-C01050,W2-03248,what_to_change,"Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. Szczerze mówiąc, to wyczerpujące.",PL-SALE-08
+W2-C01051,W2-03248,what_works,"Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Tak powinno być wszędzie. Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca.",PL-SALE-08
+W2-C01052,W2-03253,what_to_change,Główny problem: Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej. Poza tym to dobre miejsce do pracy.,PL-SALE-08
+W2-C01053,W2-03253,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana.",PL-SALE-08
+W2-C01054,W2-03254,what_to_change,Przez pierwszy tydzień nie miałem laptopa i to nadało ton. Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją.,PL-SALE-08
+W2-C01055,W2-03254,what_works,"Jedno, co działa: Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania.",PL-SALE-08
+W2-C01056,W2-03258,what_to_change,"Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo. Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki.",PL-SALE-08
+W2-C01057,W2-03258,what_works,Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.,PL-SALE-08
+W2-C01058,W2-03262,what_to_change,"Szczerze: Nie widać żadnej ścieżki z mojego stanowiska na kolejne. Wszystko, co ważne, ustala się po angielsku w tempie, które wyklucza połowę sali.",PL-SALE-09
+W2-C01059,W2-03262,what_works,"Naprawdę: Z moim przełożonym zawsze wiem, na czym stoję, i to cenię. Proszę to zachować. Mój plan rozwoju jest prawdziwy i naprawdę do niego wracamy.",PL-SALE-09
+W2-C01060,W2-03263,what_to_change,"O decyzjach, które nas dotyczą, dowiadujemy się najpierw od innych zespołów. Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia.",PL-SALE-09
+W2-C01061,W2-03264,what_to_change,Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.,PL-SALE-09
+W2-C01062,W2-03265,what_to_change,Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. Od ostatniej ankiety nic się nie zmieniło.,PL-SALE-09
+W2-C01063,W2-03265,what_works,"Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę. Tak powinno być wszędzie.",PL-SALE-09
+W2-C01064,W2-03268,what_to_change,Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic.,PL-SALE-09
+W2-C01065,W2-03272,what_works,"Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre. Z moim przełożonym zawsze wiem, na czym stoję, i to cenię.",PL-SALE-09
+W2-C01066,W2-03274,what_to_change,"Kierownictwo mówi o przejrzystości, a potem robi reorganizację bez ostrzeżenia. Trzeba to naprawić w tym roku.",PL-SALE-09
+W2-C01067,W2-03279,what_to_change,"Nie widać żadnej ścieżki z mojego stanowiska na kolejne. Trzeba to naprawić w tym roku. Odpisuję na wiadomości o dziesiątej wieczorem, bo inaczej nie da się nadążyć.",PL-SALE-10
+W2-C01068,W2-03279,what_works,"Jedno, co działa: Nowe narzędzie do planowania oszczędza nam godziny co tydzień.",PL-SALE-10
+W2-C01069,W2-03283,what_to_change,Szczerze: Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Rozglądam się już za innymi opcjami.,PL-SALE-10
+W2-C01070,W2-03284,what_to_change,"Dojeżdżam godzinę, żeby siedzieć na wideorozmowach, które mógłbym mieć z domu. Szczerze mówiąc, to wyczerpujące.",PL-SALE-10
+W2-C01071,W2-03286,what_to_change,"Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia. Trzeba to naprawić w tym roku.",PL-SALE-10
+W2-C01072,W2-03286,what_works,"Naprawdę: Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę. Tak powinno być wszędzie.",PL-SALE-10
+W2-C01073,W2-03287,what_to_change,"Szczerze: Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie.",PL-SALE-10
+W2-C01074,W2-03287,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie.",PL-SALE-10
+W2-C01075,W2-03290,what_works,"Jedno, co działa: Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Proszę to zachować. Elastyczność w godzinach szkolnych to główny powód, dla którego zostaję.",PL-SALE-10
+W2-C01076,W2-03292,what_to_change,"Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować. To główny powód, dla którego ludzie rozglądają się za czymś innym.",PL-TECH-01
+W2-C01077,W2-03292,what_works,"Jedno, co działa: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.",PL-TECH-01
+W2-C01078,W2-03293,what_to_change,Training budget exists on paper but every request gets postponed. It is the one thing I would change.,PL-TECH-01
+W2-C01079,W2-03293,what_works,The new scheduling tool has saved us hours every week. That should be the standard everywhere. The hybrid arrangement works well for me and my team coordinates it sensibly.,PL-TECH-01
+W2-C01080,W2-03299,what_to_change,"Nie widać żadnej ścieżki z mojego stanowiska na kolejne. Mój przełożony częściej odwołuje spotkania jeden na jeden, niż się na nich pojawia.",PL-TECH-01
+W2-C01081,W2-03299,what_works,Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre. Proszę to zachować.,PL-TECH-01
+W2-C01082,W2-03300,what_to_change,Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył.,PL-TECH-01
+W2-C01083,W2-03306,what_to_change,Nie widać żadnej ścieżki z mojego stanowiska na kolejne.,PL-TECH-01
+W2-C01084,W2-03306,what_works,"Naprawdę: Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca. Tak powinno być wszędzie.",PL-TECH-01
+W2-C01085,W2-03309,what_to_change,Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej.,PL-TECH-02
+W2-C01086,W2-03309,what_works,Nowe narzędzie do planowania oszczędza nam godziny co tydzień. Tak powinno być wszędzie.,PL-TECH-02
+W2-C01087,W2-03311,what_to_change,Moje wynagrodzenie drugi rok z rzędu nie nadąża za inflacją. Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło.,PL-TECH-02
+W2-C01088,W2-03314,what_to_change,Good work is expected and never mentioned; mistakes are mentioned immediately.,PL-TECH-02
+W2-C01089,W2-03318,what_works,Nowe narzędzie do planowania oszczędza nam godziny co tydzień.,PL-TECH-02
+W2-C01090,W2-03320,what_to_change,"Trzy razy zgłaszałem ten sam problem i nic z tego nie wynikło. To jedyna rzecz, którą bym zmienił.",PL-TECH-02
+W2-C01091,W2-03320,what_works,Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania.,PL-TECH-02
+W2-C01092,W2-03321,what_to_change,"O decyzjach, które nas dotyczą, dowiadujemy się najpierw od innych zespołów. To nie powinno być aż tak trudne.",PL-TECH-02
+W2-C01093,W2-03321,what_works,"Jedno, co działa: Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie.",PL-TECH-02
+W2-C01094,W2-03324,what_to_change,"Co tydzień gasimy pożary; nie ma mocy przerobowych na nic zaplanowanego. Reszta moich doświadczeń jest pozytywna. Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej.",PL-TECH-02
+W2-C01095,W2-03324,what_works,Naprawdę: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-TECH-02
+W2-C01096,W2-03325,what_to_change,Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic. Reszta moich doświadczeń jest pozytywna.,PL-TECH-03
+W2-C01097,W2-03325,what_works,"Jedno, co działa: Na ostatnim spotkaniu ogólnofirmowym uczciwie odpowiedziano na trudne pytania. Proszę to zachować.",PL-TECH-03
+W2-C01098,W2-03329,what_works,"Jedno, co działa: Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje. Proszę to zachować.",PL-TECH-03
+W2-C01099,W2-03331,what_works,One thing that works: my team lead protects our workload and it makes a real difference.,PL-TECH-03
+W2-C01100,W2-03333,what_to_change,Powiem wprost: Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu. To nie powinno być aż tak trudne.,PL-TECH-03
+W2-C01101,W2-03335,what_works,One thing that works: the pension contribution and the extra leave days are genuinely good. That should be the standard everywhere.,PL-TECH-03
+W2-C01102,W2-03337,what_to_change,"Nowe osoby dostają wyższą stawkę niż ci, którzy już wykonują tę pracę. Od ostatniej ankiety nic się nie zmieniło.",PL-TECH-03
+W2-C01103,W2-03342,what_to_change,"Kierownictwo mówi o przejrzystości, a potem robi reorganizację bez ostrzeżenia. Poza tym to dobre miejsce do pracy.",PL-TECH-03
+W2-C01104,W2-03353,what_to_change,"Główny problem: Zespół dowiózł trudny projekt i nikt z zewnątrz tego nie zauważył. To jedyna rzecz, którą bym zmienił.",PL-TECH-04
+W2-C01105,W2-03354,what_to_change,Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu. Reszta moich doświadczeń jest pozytywna.,PL-TECH-04
+W2-C01106,W2-03362,what_to_change,"Powiem wprost: Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo. Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle.",PL-TECH-04
+W2-C01107,W2-03372,what_works,Moje wewnętrzne przeniesienie w zeszłym roku zostało świetnie przeprowadzone.,PL-TECH-05
+W2-C01108,W2-03374,what_to_change,"Główny problem: Proces zatwierdzania trwa dłużej niż sama praca. Trzeba to naprawić w tym roku. Wszystko, co ważne, ustala się po angielsku w tempie, które wyklucza połowę sali.",PL-TECH-05
+W2-C01109,W2-03378,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Tak powinno być wszędzie.,PL-TECH-05
+W2-C01110,W2-03391,what_works,One thing that works: the pension contribution and the extra leave days are genuinely good. That should be the standard everywhere.,PL-TECH-06
+W2-C01111,W2-03392,what_to_change,"Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki.",PL-TECH-06
+W2-C01112,W2-03392,what_works,"Kierunek na ten rok jest jasny i widzę, jak wpisuje się w niego moja praca.",PL-TECH-06
+W2-C01113,W2-03396,what_to_change,"Informację zwrotną dostajemy tylko wtedy, gdy coś pójdzie źle. To jedyna rzecz, którą bym zmienił.",PL-TECH-06
+W2-C01114,W2-03396,what_works,"Mój lider pilnuje, żebyśmy nie byli przeciążeni, i to naprawdę robi różnicę. Tak powinno być wszędzie.",PL-TECH-06
+W2-C01115,W2-03397,what_works,"Praca hybrydowa dobrze się u mnie sprawdza, a zespół rozsądnie ją organizuje. Proszę to zachować.",PL-TECH-06
+W2-C01116,W2-03400,what_to_change,Zasady pracy z biura zmieniły się w tym roku dwa razy bez wyjaśnienia.,PL-TECH-07
+W2-C01117,W2-03400,what_works,"Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Tak powinno być wszędzie.",PL-TECH-07
+W2-C01118,W2-03404,what_to_change,"Wnioski urlopowe są odrzucane, bo nie ma nikogo na zastępstwo. Poza tym to dobre miejsce do pracy.",PL-TECH-07
+W2-C01119,W2-03404,what_works,"Mój przełożony dba o to, by publicznie doceniać dobrą pracę. Proszę to zachować.",PL-TECH-07
+W2-C01120,W2-03409,what_works,"Mój lider staje za nami, gdy coś idzie źle, i to buduje zaufanie. Tak powinno być wszędzie.",PL-TECH-07
+W2-C01121,W2-03413,what_works,Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.,PL-TECH-07
+W2-C01122,W2-03415,what_to_change,"Powiem wprost: Widełki płacowe są tajne, więc nie da się ufać temu procesowi. Poza tym to dobre miejsce do pracy. Strategia zmienia się co kwartał i nikt nie wyjaśnia dlaczego.",PL-TECH-07
+W2-C01123,W2-03415,what_works,Naprawdę: Nowe narzędzie do planowania oszczędza nam godziny co tydzień.,PL-TECH-07
+W2-C01124,W2-03416,what_works,"Jedno, co działa: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem. Proszę to zachować.",PL-TECH-07
+W2-C01125,W2-03427,what_to_change,"Grafiki zmian są publikowane zbyt późno, żeby cokolwiek zaplanować. Reszta moich doświadczeń jest pozytywna.",PL-TECH-08
+W2-C01126,W2-03427,what_works,"Mogę tu zgłosić obawę bez strachu, jak zostanie odebrana. Tak powinno być wszędzie. Nowe narzędzie do planowania oszczędza nam godziny co tydzień.",PL-TECH-08
+W2-C01127,W2-03431,what_to_change,Benefits are fine but the base salary is below what I am offered elsewhere. Otherwise this is a good place to work.,PL-TECH-08
+W2-C01128,W2-03433,what_to_change,Everything important is decided in English at a speed that excludes half the room. The rest of my experience here is positive.,PL-TECH-08
+W2-C01129,W2-03433,what_works,One thing that works: since we added two people the pressure has come down a lot. Please keep it.,PL-TECH-08
+W2-C01130,W2-03434,what_to_change,"Szczerze: Spotkania ogólnofirmowe to monologi, a nie rozmowy: pytania są filtrowane.",PL-TECH-09
+W2-C01131,W2-03434,what_works,Moje wewnętrzne przeniesienie w zeszłym roku zostało świetnie przeprowadzone.,PL-TECH-09
+W2-C01132,W2-03441,what_to_change,Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu.,PL-TECH-09
+W2-C01133,W2-03441,what_works,Naprawdę: Dopłata do emerytury i dodatkowe dni wolne są naprawdę dobre.,PL-TECH-09
+W2-C01134,W2-03443,what_to_change,"Główny problem: Zatrudniamy z zewnątrz na stanowiska, do których mogliby dorosnąć nasi ludzie. Poza tym to dobre miejsce do pracy.",PL-TECH-09
+W2-C01135,W2-03453,what_to_change,"Główny problem: Mój pierwszy miesiąc to trzy dni wdrożenia i potem nic. To jedyna rzecz, którą bym zmienił.",PL-TECH-10
+W2-C01136,W2-03453,what_works,"Naprawdę: Podziękowania dla zespołu na comiesięcznym spotkaniu to drobiazg, który działa. Proszę to zachować.",PL-TECH-10
+W2-C01137,W2-03457,what_works,"Jedno, co działa: Odkąd doszły dwie osoby, presja bardzo zmalała. Proszę to zachować.",PL-TECH-10
+W2-C01138,W2-03460,what_to_change,Główny problem: Uznanie kończy się na moim przełożonym i nigdy nie dociera wyżej.,PL-TECH-10
+W2-C01139,W2-03466,what_to_change,"Główny problem: Awanse dostają ci, których widzi kierownictwo, a nie ci, którzy dowożą wyniki. Reszta moich doświadczeń jest pozytywna. Dobra praca jest oczywista i nikt o niej nie wspomina; o błędach słyszymy od razu.",PL-TECH-10
+W2-C01140,W2-03471,what_to_change,"Powiem wprost: Od czterech lat jestem na tym samym szczeblu i nikt nie rozmawiał ze mną o tym, co dalej. To nie powinno być aż tak trudne.",PL-TECH-11
+W2-C01141,W2-03478,what_to_change,Szczerze: Strategia zmienia się co kwartał i nikt nie wyjaśnia dlaczego. Trzeba to naprawić w tym roku.,PL-TECH-11
+W2-C01142,W2-03479,what_works,"Jedno, co działa: Odkąd doszły dwie osoby, presja bardzo zmalała. Tak powinno być wszędzie.",PL-TECH-11
+W2-C01143,W2-03483,what_to_change,"Powiem wprost: Benefity są w porządku, ale pensja zasadnicza jest niższa niż to, co proponują mi gdzie indziej.",PL-TECH-11
+W2-C01144,W2-03483,what_works,"Jedno, co działa: Mój zespół jest naprawdę otwarty i ludzie dbają o siebie nawzajem.",PL-TECH-11

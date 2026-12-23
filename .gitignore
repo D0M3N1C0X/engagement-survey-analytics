@@ -6,3 +6,6 @@ venv/
 .DS_Store
 .preview.html
 dashboard.fragment.html
+node_modules/
+site/
+test-results/

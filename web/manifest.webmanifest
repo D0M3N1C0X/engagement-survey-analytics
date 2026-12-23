@@ -1,0 +1,11 @@
+{
+  "name": "Employee survey",
+  "short_name": "Employee survey",
+  "description": "What a survey says, what changed since the last one and whether the action plans worked, without uploading the file.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5fa",
+  "theme_color": "#2440c8",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

@@ -1,0 +1,1145 @@
+comment_id,true_language,true_themes,true_tone
+W2-C00001,de,recognition; onboarding,negative
+W2-C00002,de,workload,negative
+W2-C00003,en,leadership,negative
+W2-C00004,de,career; manager,negative
+W2-C00005,de,tools,positive
+W2-C00006,de,recognition; workload,negative
+W2-C00007,de,hybrid,negative
+W2-C00008,de,manager,positive
+W2-C00009,en,workload; onboarding,negative
+W2-C00010,en,manager,positive
+W2-C00011,de,career,negative
+W2-C00012,de,manager,positive
+W2-C00013,en,leadership; recognition,negative
+W2-C00014,en,inclusion,positive
+W2-C00015,de,pay,negative
+W2-C00016,de,manager,positive
+W2-C00017,de,recognition,negative
+W2-C00018,de,recognition,negative
+W2-C00019,de,tools,positive
+W2-C00020,de,recognition,negative
+W2-C00021,de,recognition; manager,negative
+W2-C00022,de,career; onboarding,positive
+W2-C00023,en,manager,negative
+W2-C00024,de,tools,negative
+W2-C00025,de,manager,positive
+W2-C00026,de,recognition,negative
+W2-C00027,de,inclusion,positive
+W2-C00028,de,leadership,negative
+W2-C00029,de,onboarding,negative
+W2-C00030,de,leadership,positive
+W2-C00031,de,tools,positive
+W2-C00032,en,career,negative
+W2-C00033,en,leadership; inclusion,positive
+W2-C00034,de,hybrid; pay,negative
+W2-C00035,de,inclusion,negative
+W2-C00036,en,pay,negative
+W2-C00037,de,hybrid,negative
+W2-C00038,de,manager,positive
+W2-C00039,de,leadership,negative
+W2-C00040,de,recognition,negative
+W2-C00041,de,pay,positive
+W2-C00042,de,recognition; hybrid,negative
+W2-C00043,de,manager,positive
+W2-C00044,en,manager,positive
+W2-C00045,de,workload,negative
+W2-C00046,de,career,negative
+W2-C00047,de,pay,negative
+W2-C00048,de,career; manager,positive
+W2-C00049,de,career,negative
+W2-C00050,de,tools,negative
+W2-C00051,de,manager; recognition,negative
+W2-C00052,de,pay; inclusion,positive
+W2-C00053,de,tools,negative
+W2-C00054,de,pay,positive
+W2-C00055,de,recognition,negative
+W2-C00056,de,onboarding,positive
+W2-C00057,de,onboarding,negative
+W2-C00058,de,leadership,negative
+W2-C00059,de,pay,negative
+W2-C00060,de,tools,negative
+W2-C00061,de,pay,positive
+W2-C00062,de,onboarding,negative
+W2-C00063,de,tools,negative
+W2-C00064,de,inclusion; recognition,negative
+W2-C00065,de,manager,positive
+W2-C00066,de,hybrid,negative
+W2-C00067,de,inclusion,positive
+W2-C00068,de,recognition,negative
+W2-C00069,de,pay,positive
+W2-C00070,de,pay; leadership,negative
+W2-C00071,de,manager; career,positive
+W2-C00072,de,recognition,negative
+W2-C00073,de,recognition,negative
+W2-C00074,de,workload,positive
+W2-C00075,de,pay,negative
+W2-C00076,de,hybrid,positive
+W2-C00077,de,tools; leadership,negative
+W2-C00078,de,pay,positive
+W2-C00079,en,pay,negative
+W2-C00080,de,pay,negative
+W2-C00081,de,onboarding,positive
+W2-C00082,de,leadership,positive
+W2-C00083,de,onboarding,negative
+W2-C00084,de,onboarding,negative
+W2-C00085,de,pay,negative
+W2-C00086,de,workload; pay,positive
+W2-C00087,de,career,negative
+W2-C00088,de,career,positive
+W2-C00089,de,career; onboarding,negative
+W2-C00090,de,pay,negative
+W2-C00091,de,pay,negative
+W2-C00092,de,onboarding,positive
+W2-C00093,de,hybrid,positive
+W2-C00094,de,career,negative
+W2-C00095,de,career,negative
+W2-C00096,de,inclusion,negative
+W2-C00097,de,manager,positive
+W2-C00098,de,manager,positive
+W2-C00099,de,onboarding; manager,negative
+W2-C00100,de,workload,positive
+W2-C00101,de,career,negative
+W2-C00102,de,career; tools,negative
+W2-C00103,de,pay,negative
+W2-C00104,de,leadership,positive
+W2-C00105,de,recognition,negative
+W2-C00106,de,onboarding,positive
+W2-C00107,de,inclusion; onboarding,positive
+W2-C00108,de,onboarding; inclusion,negative
+W2-C00109,de,inclusion,positive
+W2-C00110,de,manager,negative
+W2-C00111,de,onboarding,positive
+W2-C00112,de,recognition,negative
+W2-C00113,de,leadership,positive
+W2-C00114,de,workload,negative
+W2-C00115,en,leadership,negative
+W2-C00116,de,career,negative
+W2-C00117,de,onboarding,positive
+W2-C00118,de,workload; pay,negative
+W2-C00119,de,leadership,positive
+W2-C00120,de,inclusion,positive
+W2-C00121,de,recognition,negative
+W2-C00122,de,manager,negative
+W2-C00123,en,manager,negative
+W2-C00124,en,tools,positive
+W2-C00125,de,manager,positive
+W2-C00126,de,onboarding; manager,negative
+W2-C00127,de,recognition,negative
+W2-C00128,de,onboarding,negative
+W2-C00129,de,inclusion,positive
+W2-C00130,en,manager,negative
+W2-C00131,de,recognition,negative
+W2-C00132,de,inclusion,positive
+W2-C00133,de,onboarding,negative
+W2-C00134,de,manager; hybrid,positive
+W2-C00135,de,hybrid,negative
+W2-C00136,de,manager,positive
+W2-C00137,de,leadership,negative
+W2-C00138,de,workload,negative
+W2-C00139,de,pay,negative
+W2-C00140,de,career,negative
+W2-C00141,de,leadership,positive
+W2-C00142,de,workload; pay,negative
+W2-C00143,de,inclusion,positive
+W2-C00144,de,workload; recognition,negative
+W2-C00145,de,hybrid,negative
+W2-C00146,de,inclusion,positive
+W2-C00147,de,career,negative
+W2-C00148,de,leadership,positive
+W2-C00149,de,recognition,positive
+W2-C00150,de,inclusion,negative
+W2-C00151,en,manager,positive
+W2-C00152,de,tools,negative
+W2-C00153,de,recognition,positive
+W2-C00154,de,onboarding,negative
+W2-C00155,de,career,negative
+W2-C00156,de,inclusion,positive
+W2-C00157,en,workload,negative
+W2-C00158,de,pay,negative
+W2-C00159,de,recognition,negative
+W2-C00160,de,hybrid,negative
+W2-C00161,de,inclusion,positive
+W2-C00162,de,tools,negative
+W2-C00163,de,workload,negative
+W2-C00164,de,career; manager,positive
+W2-C00165,en,onboarding,negative
+W2-C00166,en,onboarding,negative
+W2-C00167,en,workload; tools,negative
+W2-C00168,en,onboarding,positive
+W2-C00169,de,inclusion; pay,negative
+W2-C00170,de,leadership,positive
+W2-C00171,en,onboarding,negative
+W2-C00172,de,workload,negative
+W2-C00173,de,workload; tools,negative
+W2-C00174,de,hybrid,negative
+W2-C00175,de,pay,positive
+W2-C00176,de,tools,negative
+W2-C00177,de,tools,negative
+W2-C00178,de,manager; onboarding,negative
+W2-C00179,de,inclusion,positive
+W2-C00180,de,leadership,positive
+W2-C00181,de,pay; hybrid,negative
+W2-C00182,de,inclusion; hybrid,positive
+W2-C00183,de,career,negative
+W2-C00184,de,inclusion,positive
+W2-C00185,de,recognition,negative
+W2-C00186,en,inclusion,positive
+W2-C00187,de,pay,negative
+W2-C00188,de,manager,positive
+W2-C00189,en,manager,negative
+W2-C00190,en,tools,positive
+W2-C00191,de,onboarding,positive
+W2-C00192,de,manager; leadership,negative
+W2-C00193,de,pay; manager,positive
+W2-C00194,de,tools; pay,negative
+W2-C00195,de,inclusion; manager,positive
+W2-C00196,de,manager,negative
+W2-C00197,de,pay,negative
+W2-C00198,de,manager; leadership,positive
+W2-C00199,de,inclusion,positive
+W2-C00200,de,workload,negative
+W2-C00201,de,recognition; inclusion,negative
+W2-C00202,de,leadership; pay,negative
+W2-C00203,de,recognition; hybrid,negative
+W2-C00204,de,manager; pay,positive
+W2-C00205,de,career; manager,negative
+W2-C00206,de,tools,positive
+W2-C00207,de,career; onboarding,negative
+W2-C00208,de,inclusion,positive
+W2-C00209,de,workload; onboarding,negative
+W2-C00210,de,inclusion,positive
+W2-C00211,de,workload,negative
+W2-C00212,de,manager; tools,positive
+W2-C00213,en,manager; workload,positive
+W2-C00214,de,tools,negative
+W2-C00215,en,career,negative
+W2-C00216,en,manager,positive
+W2-C00217,de,pay,negative
+W2-C00218,de,inclusion; manager,positive
+W2-C00219,de,leadership,negative
+W2-C00220,de,pay,negative
+W2-C00221,de,pay,positive
+W2-C00222,de,hybrid,negative
+W2-C00223,de,onboarding; career,positive
+W2-C00224,en,hybrid,negative
+W2-C00225,en,inclusion,positive
+W2-C00226,en,manager,negative
+W2-C00227,de,pay,negative
+W2-C00228,de,recognition; pay,negative
+W2-C00229,de,tools,positive
+W2-C00230,de,recognition,negative
+W2-C00231,de,inclusion,positive
+W2-C00232,de,leadership,negative
+W2-C00233,de,career,positive
+W2-C00234,de,recognition,negative
+W2-C00235,de,workload,positive
+W2-C00236,en,pay; hybrid,negative
+W2-C00237,en,onboarding; leadership,positive
+W2-C00238,de,manager; leadership,negative
+W2-C00239,de,inclusion,positive
+W2-C00240,de,inclusion,negative
+W2-C00241,de,workload,positive
+W2-C00242,de,workload,negative
+W2-C00243,de,career,negative
+W2-C00244,de,pay; recognition,negative
+W2-C00245,de,manager,positive
+W2-C00246,de,career,negative
+W2-C00247,de,tools,positive
+W2-C00248,de,leadership; manager,negative
+W2-C00249,de,career,negative
+W2-C00250,de,workload; inclusion,negative
+W2-C00251,de,hybrid; recognition,positive
+W2-C00252,de,recognition,negative
+W2-C00253,de,hybrid,positive
+W2-C00254,de,recognition,negative
+W2-C00255,de,manager,positive
+W2-C00256,de,pay,negative
+W2-C00257,de,workload,positive
+W2-C00258,de,onboarding; workload,negative
+W2-C00259,de,recognition,positive
+W2-C00260,de,manager,positive
+W2-C00261,de,tools,negative
+W2-C00262,de,leadership,positive
+W2-C00263,es,career; tools,negative
+W2-C00264,en,manager; leadership,negative
+W2-C00265,en,inclusion,positive
+W2-C00266,es,leadership,negative
+W2-C00267,es,manager,positive
+W2-C00268,es,recognition; leadership,negative
+W2-C00269,es,hybrid,negative
+W2-C00270,es,leadership,positive
+W2-C00271,es,hybrid; pay,negative
+W2-C00272,es,manager,positive
+W2-C00273,es,leadership,positive
+W2-C00274,es,inclusion,positive
+W2-C00275,es,career,negative
+W2-C00276,es,recognition,positive
+W2-C00277,es,pay,negative
+W2-C00278,es,recognition,negative
+W2-C00279,es,pay,negative
+W2-C00280,es,manager; recognition,positive
+W2-C00281,es,career,negative
+W2-C00282,es,onboarding; inclusion,negative
+W2-C00283,es,career; hybrid,negative
+W2-C00284,es,manager,positive
+W2-C00285,es,hybrid,negative
+W2-C00286,es,onboarding; tools,positive
+W2-C00287,es,inclusion,negative
+W2-C00288,es,tools,positive
+W2-C00289,es,manager,positive
+W2-C00290,es,hybrid,negative
+W2-C00291,es,leadership,negative
+W2-C00292,es,inclusion,positive
+W2-C00293,es,pay,negative
+W2-C00294,es,recognition; workload,positive
+W2-C00295,es,tools,negative
+W2-C00296,es,inclusion,positive
+W2-C00297,es,recognition,negative
+W2-C00298,es,pay,negative
+W2-C00299,es,leadership,positive
+W2-C00300,es,workload; manager,negative
+W2-C00301,en,pay,negative
+W2-C00302,en,tools,positive
+W2-C00303,es,pay; career,negative
+W2-C00304,es,pay,negative
+W2-C00305,es,recognition,negative
+W2-C00306,es,manager,positive
+W2-C00307,es,recognition; leadership,negative
+W2-C00308,es,recognition,positive
+W2-C00309,es,career,negative
+W2-C00310,es,career,negative
+W2-C00311,es,manager; recognition,positive
+W2-C00312,es,career,negative
+W2-C00313,es,career,negative
+W2-C00314,es,pay,positive
+W2-C00315,es,pay,negative
+W2-C00316,es,tools; workload,positive
+W2-C00317,es,career; workload,negative
+W2-C00318,es,career,negative
+W2-C00319,es,leadership,positive
+W2-C00320,es,tools,negative
+W2-C00321,es,pay,positive
+W2-C00322,es,onboarding,negative
+W2-C00323,es,leadership,positive
+W2-C00324,es,onboarding; leadership,negative
+W2-C00325,es,recognition,negative
+W2-C00326,es,pay,negative
+W2-C00327,es,onboarding,negative
+W2-C00328,es,recognition,positive
+W2-C00329,es,workload,negative
+W2-C00330,es,leadership; recognition,negative
+W2-C00331,es,inclusion,positive
+W2-C00332,en,hybrid; career,negative
+W2-C00333,es,leadership,negative
+W2-C00334,es,manager,positive
+W2-C00335,es,pay,negative
+W2-C00336,es,inclusion,positive
+W2-C00337,es,pay,negative
+W2-C00338,es,leadership,positive
+W2-C00339,es,onboarding,negative
+W2-C00340,es,pay,negative
+W2-C00341,es,manager,negative
+W2-C00342,es,recognition,negative
+W2-C00343,es,leadership,positive
+W2-C00344,es,manager,positive
+W2-C00345,es,career; manager,negative
+W2-C00346,es,leadership,negative
+W2-C00347,es,manager,positive
+W2-C00348,es,workload,negative
+W2-C00349,es,onboarding,positive
+W2-C00350,es,manager,positive
+W2-C00351,es,onboarding,negative
+W2-C00352,es,manager,positive
+W2-C00353,es,hybrid,negative
+W2-C00354,es,manager; career,positive
+W2-C00355,es,workload,negative
+W2-C00356,es,manager,positive
+W2-C00357,en,onboarding,positive
+W2-C00358,es,tools,positive
+W2-C00359,es,hybrid; career,negative
+W2-C00360,es,recognition; tools,negative
+W2-C00361,es,inclusion,positive
+W2-C00362,es,career,negative
+W2-C00363,es,manager; pay,positive
+W2-C00364,en,career,negative
+W2-C00365,en,inclusion,positive
+W2-C00366,en,inclusion,negative
+W2-C00367,en,manager,positive
+W2-C00368,es,inclusion; workload,positive
+W2-C00369,es,manager,positive
+W2-C00370,es,leadership,positive
+W2-C00371,es,manager,positive
+W2-C00372,es,inclusion,positive
+W2-C00373,es,pay; workload,negative
+W2-C00374,es,tools; pay,positive
+W2-C00375,es,recognition,negative
+W2-C00376,en,hybrid,negative
+W2-C00377,en,manager,positive
+W2-C00378,es,career; leadership,negative
+W2-C00379,es,manager,positive
+W2-C00380,es,recognition; inclusion,positive
+W2-C00381,en,workload,negative
+W2-C00382,en,inclusion; hybrid,positive
+W2-C00383,es,workload,negative
+W2-C00384,es,inclusion,positive
+W2-C00385,en,career,negative
+W2-C00386,es,hybrid,negative
+W2-C00387,es,leadership,positive
+W2-C00388,es,manager,positive
+W2-C00389,es,onboarding,negative
+W2-C00390,es,manager,positive
+W2-C00391,es,inclusion,negative
+W2-C00392,es,workload,positive
+W2-C00393,es,inclusion,negative
+W2-C00394,es,tools,positive
+W2-C00395,es,leadership,negative
+W2-C00396,es,tools,negative
+W2-C00397,es,hybrid,positive
+W2-C00398,es,leadership,negative
+W2-C00399,es,pay,negative
+W2-C00400,es,recognition; tools,positive
+W2-C00401,es,workload; leadership,negative
+W2-C00402,es,leadership,negative
+W2-C00403,es,workload,positive
+W2-C00404,es,career,negative
+W2-C00405,es,inclusion,positive
+W2-C00406,es,career,negative
+W2-C00407,es,career,negative
+W2-C00408,es,tools,positive
+W2-C00409,es,manager,positive
+W2-C00410,es,manager,negative
+W2-C00411,es,inclusion; leadership,positive
+W2-C00412,es,manager; hybrid,negative
+W2-C00413,es,recognition; inclusion,positive
+W2-C00414,es,tools,positive
+W2-C00415,es,recognition,negative
+W2-C00416,es,manager,positive
+W2-C00417,es,career,negative
+W2-C00418,es,career,negative
+W2-C00419,es,hybrid,positive
+W2-C00420,es,workload,negative
+W2-C00421,es,tools,positive
+W2-C00422,en,pay,positive
+W2-C00423,it,workload,negative
+W2-C00424,it,manager,positive
+W2-C00425,it,workload,negative
+W2-C00426,en,onboarding,negative
+W2-C00427,en,inclusion,positive
+W2-C00428,it,recognition,negative
+W2-C00429,it,manager,positive
+W2-C00430,it,career,negative
+W2-C00431,it,hybrid,positive
+W2-C00432,it,tools,negative
+W2-C00433,it,leadership,negative
+W2-C00434,it,recognition; hybrid,negative
+W2-C00435,it,manager,negative
+W2-C00436,it,onboarding,positive
+W2-C00437,it,career,negative
+W2-C00438,it,manager,negative
+W2-C00439,it,recognition,negative
+W2-C00440,en,workload,negative
+W2-C00441,en,onboarding; career,positive
+W2-C00442,it,manager; pay,negative
+W2-C00443,it,inclusion,positive
+W2-C00444,it,career,negative
+W2-C00445,it,recognition,negative
+W2-C00446,it,tools,negative
+W2-C00447,it,recognition,negative
+W2-C00448,it,manager,positive
+W2-C00449,it,tools,negative
+W2-C00450,it,manager,positive
+W2-C00451,it,career,negative
+W2-C00452,it,onboarding; recognition,negative
+W2-C00453,it,inclusion; pay,positive
+W2-C00454,en,recognition,positive
+W2-C00455,en,career,negative
+W2-C00456,en,manager,positive
+W2-C00457,it,manager,negative
+W2-C00458,it,workload,positive
+W2-C00459,it,inclusion; leadership,positive
+W2-C00460,it,pay,negative
+W2-C00461,it,manager,positive
+W2-C00462,it,hybrid,negative
+W2-C00463,it,manager,negative
+W2-C00464,it,onboarding; hybrid,positive
+W2-C00465,it,inclusion,positive
+W2-C00466,it,career,negative
+W2-C00467,it,leadership,positive
+W2-C00468,it,inclusion,negative
+W2-C00469,en,workload,negative
+W2-C00470,it,onboarding; pay,positive
+W2-C00471,it,onboarding; pay,positive
+W2-C00472,it,recognition,negative
+W2-C00473,it,pay,negative
+W2-C00474,it,inclusion,negative
+W2-C00475,it,tools,positive
+W2-C00476,it,tools; onboarding,negative
+W2-C00477,it,inclusion; onboarding,positive
+W2-C00478,it,pay; manager,positive
+W2-C00479,it,leadership,negative
+W2-C00480,it,inclusion,positive
+W2-C00481,en,manager,positive
+W2-C00482,it,career,negative
+W2-C00483,it,inclusion,positive
+W2-C00484,it,leadership,negative
+W2-C00485,it,recognition; manager,positive
+W2-C00486,it,pay,negative
+W2-C00487,en,recognition,negative
+W2-C00488,it,recognition,negative
+W2-C00489,it,career; inclusion,positive
+W2-C00490,en,hybrid,negative
+W2-C00491,en,inclusion; workload,positive
+W2-C00492,it,hybrid,negative
+W2-C00493,it,leadership,positive
+W2-C00494,it,inclusion,negative
+W2-C00495,it,hybrid,negative
+W2-C00496,it,onboarding,negative
+W2-C00497,it,pay,negative
+W2-C00498,it,workload; inclusion,positive
+W2-C00499,it,recognition,negative
+W2-C00500,it,workload,negative
+W2-C00501,it,manager; leadership,positive
+W2-C00502,it,manager,positive
+W2-C00503,it,hybrid,negative
+W2-C00504,it,manager,positive
+W2-C00505,it,workload,negative
+W2-C00506,en,manager,negative
+W2-C00507,it,inclusion; hybrid,negative
+W2-C00508,it,workload; inclusion,negative
+W2-C00509,it,inclusion,positive
+W2-C00510,en,career,negative
+W2-C00511,it,recognition,negative
+W2-C00512,it,tools,positive
+W2-C00513,it,workload,negative
+W2-C00514,it,manager,positive
+W2-C00515,it,pay,negative
+W2-C00516,it,leadership,negative
+W2-C00517,it,pay,negative
+W2-C00518,en,workload,negative
+W2-C00519,en,manager; pay,positive
+W2-C00520,it,leadership; tools,negative
+W2-C00521,it,career,negative
+W2-C00522,it,manager,positive
+W2-C00523,it,manager; hybrid,positive
+W2-C00524,it,onboarding,negative
+W2-C00525,it,leadership,positive
+W2-C00526,it,pay,negative
+W2-C00527,it,tools,positive
+W2-C00528,it,inclusion; manager,negative
+W2-C00529,it,manager,positive
+W2-C00530,it,leadership,positive
+W2-C00531,it,workload,negative
+W2-C00532,en,inclusion,negative
+W2-C00533,en,tools,positive
+W2-C00534,it,hybrid,negative
+W2-C00535,it,tools,negative
+W2-C00536,it,workload; manager,negative
+W2-C00537,it,inclusion,positive
+W2-C00538,en,pay,negative
+W2-C00539,en,recognition,positive
+W2-C00540,it,workload; onboarding,negative
+W2-C00541,it,manager,positive
+W2-C00542,en,tools,negative
+W2-C00543,en,recognition,positive
+W2-C00544,it,workload,negative
+W2-C00545,en,manager,positive
+W2-C00546,it,recognition,negative
+W2-C00547,it,manager; career,positive
+W2-C00548,it,hybrid,negative
+W2-C00549,it,recognition; pay,positive
+W2-C00550,en,leadership,negative
+W2-C00551,en,tools,positive
+W2-C00552,it,tools,negative
+W2-C00553,it,manager,positive
+W2-C00554,en,pay,negative
+W2-C00555,en,manager; tools,positive
+W2-C00556,it,career; pay,negative
+W2-C00557,it,leadership,positive
+W2-C00558,it,manager,positive
+W2-C00559,it,tools,positive
+W2-C00560,it,inclusion,positive
+W2-C00561,it,recognition,negative
+W2-C00562,it,pay,positive
+W2-C00563,it,pay,negative
+W2-C00564,en,career,negative
+W2-C00565,it,career,negative
+W2-C00566,it,recognition,negative
+W2-C00567,it,leadership,positive
+W2-C00568,it,career; pay,negative
+W2-C00569,it,manager,negative
+W2-C00570,it,inclusion; tools,positive
+W2-C00571,it,leadership; hybrid,positive
+W2-C00572,it,career,negative
+W2-C00573,it,career,negative
+W2-C00574,it,career; tools,negative
+W2-C00575,it,inclusion,negative
+W2-C00576,it,tools,positive
+W2-C00577,it,workload,negative
+W2-C00578,it,inclusion; workload,positive
+W2-C00579,it,leadership,negative
+W2-C00580,it,recognition,positive
+W2-C00581,it,tools,negative
+W2-C00582,it,recognition; manager,positive
+W2-C00583,it,leadership,negative
+W2-C00584,it,manager,positive
+W2-C00585,it,career; recognition,negative
+W2-C00586,it,manager,positive
+W2-C00587,it,manager,positive
+W2-C00588,en,manager,positive
+W2-C00589,it,inclusion; workload,positive
+W2-C00590,it,onboarding,negative
+W2-C00591,it,hybrid,positive
+W2-C00592,en,hybrid,negative
+W2-C00593,en,pay,positive
+W2-C00594,it,hybrid; tools,negative
+W2-C00595,it,leadership,negative
+W2-C00596,en,career,negative
+W2-C00597,en,manager,positive
+W2-C00598,en,onboarding,negative
+W2-C00599,en,leadership,positive
+W2-C00600,it,tools,negative
+W2-C00601,it,hybrid; onboarding,positive
+W2-C00602,en,recognition,negative
+W2-C00603,it,career,positive
+W2-C00604,it,tools,negative
+W2-C00605,it,inclusion,positive
+W2-C00606,en,tools,negative
+W2-C00607,en,recognition,positive
+W2-C00608,it,workload; onboarding,positive
+W2-C00609,it,onboarding,negative
+W2-C00610,en,recognition,negative
+W2-C00611,en,tools,positive
+W2-C00612,it,career; pay,negative
+W2-C00613,it,inclusion,positive
+W2-C00614,en,recognition,negative
+W2-C00615,en,inclusion,positive
+W2-C00616,it,inclusion; pay,positive
+W2-C00617,it,recognition,negative
+W2-C00618,it,tools,negative
+W2-C00619,it,leadership,negative
+W2-C00620,it,manager,positive
+W2-C00621,it,career,negative
+W2-C00622,it,pay,negative
+W2-C00623,it,pay,negative
+W2-C00624,it,leadership,positive
+W2-C00625,it,inclusion,negative
+W2-C00626,it,manager,positive
+W2-C00627,en,manager,positive
+W2-C00628,it,manager,positive
+W2-C00629,en,manager,positive
+W2-C00630,it,recognition,negative
+W2-C00631,it,inclusion,positive
+W2-C00632,it,hybrid,negative
+W2-C00633,it,leadership,positive
+W2-C00634,it,pay; onboarding,negative
+W2-C00635,it,manager,positive
+W2-C00636,it,manager,positive
+W2-C00637,it,leadership,positive
+W2-C00638,it,tools,negative
+W2-C00639,it,leadership,positive
+W2-C00640,it,tools,negative
+W2-C00641,it,pay,negative
+W2-C00642,it,manager,positive
+W2-C00643,it,pay,negative
+W2-C00644,it,pay,positive
+W2-C00645,it,workload,negative
+W2-C00646,it,hybrid,negative
+W2-C00647,it,hybrid,negative
+W2-C00648,en,career,negative
+W2-C00649,en,workload; manager,positive
+W2-C00650,en,workload,positive
+W2-C00651,it,career,negative
+W2-C00652,it,inclusion,positive
+W2-C00653,it,onboarding,negative
+W2-C00654,it,manager,positive
+W2-C00655,it,tools,negative
+W2-C00656,it,recognition,positive
+W2-C00657,it,recognition,positive
+W2-C00658,en,leadership,negative
+W2-C00659,en,manager,positive
+W2-C00660,it,recognition,negative
+W2-C00661,it,leadership,positive
+W2-C00662,it,career,negative
+W2-C00663,it,pay; workload,positive
+W2-C00664,it,tools,negative
+W2-C00665,it,recognition,positive
+W2-C00666,it,tools,negative
+W2-C00667,en,workload; leadership,negative
+W2-C00668,en,inclusion,positive
+W2-C00669,it,onboarding,negative
+W2-C00670,it,recognition,negative
+W2-C00671,it,manager,positive
+W2-C00672,it,workload,negative
+W2-C00673,it,manager,positive
+W2-C00674,en,recognition,positive
+W2-C00675,it,inclusion,positive
+W2-C00676,it,career,negative
+W2-C00677,it,workload,positive
+W2-C00678,en,workload,positive
+W2-C00679,en,manager,negative
+W2-C00680,en,inclusion,positive
+W2-C00681,en,manager; onboarding,negative
+W2-C00682,it,career,negative
+W2-C00683,it,career; pay,negative
+W2-C00684,it,recognition,negative
+W2-C00685,it,onboarding,positive
+W2-C00686,it,career,negative
+W2-C00687,it,leadership,positive
+W2-C00688,it,career,negative
+W2-C00689,it,workload; manager,negative
+W2-C00690,it,career,negative
+W2-C00691,it,leadership,positive
+W2-C00692,en,recognition,negative
+W2-C00693,it,inclusion; leadership,positive
+W2-C00694,it,career,negative
+W2-C00695,it,workload; hybrid,negative
+W2-C00696,it,recognition; inclusion,negative
+W2-C00697,it,inclusion; recognition,positive
+W2-C00698,it,manager,positive
+W2-C00699,it,recognition,negative
+W2-C00700,it,tools,positive
+W2-C00701,it,pay,negative
+W2-C00702,it,hybrid,positive
+W2-C00703,it,recognition,negative
+W2-C00704,it,leadership,positive
+W2-C00705,it,tools,negative
+W2-C00706,it,recognition,negative
+W2-C00707,it,workload,positive
+W2-C00708,it,career; manager,negative
+W2-C00709,it,manager,positive
+W2-C00710,en,recognition,negative
+W2-C00711,en,inclusion; manager,positive
+W2-C00712,it,hybrid,negative
+W2-C00713,it,manager,positive
+W2-C00714,it,recognition,negative
+W2-C00715,it,inclusion,positive
+W2-C00716,it,pay,negative
+W2-C00717,it,manager,negative
+W2-C00718,it,inclusion; workload,positive
+W2-C00719,it,career; recognition,negative
+W2-C00720,it,manager,negative
+W2-C00721,it,pay,negative
+W2-C00722,it,tools,positive
+W2-C00723,it,inclusion,positive
+W2-C00724,it,tools,negative
+W2-C00725,it,pay,positive
+W2-C00726,it,recognition,negative
+W2-C00727,it,leadership,negative
+W2-C00728,it,hybrid,positive
+W2-C00729,it,tools,negative
+W2-C00730,it,career,negative
+W2-C00731,it,career; inclusion,negative
+W2-C00732,it,workload,negative
+W2-C00733,it,manager,positive
+W2-C00734,it,tools,negative
+W2-C00735,it,workload; onboarding,positive
+W2-C00736,it,manager; onboarding,positive
+W2-C00737,it,career,negative
+W2-C00738,it,career; onboarding,negative
+W2-C00739,it,onboarding; pay,positive
+W2-C00740,it,onboarding,negative
+W2-C00741,it,workload,positive
+W2-C00742,en,workload,negative
+W2-C00743,en,tools,positive
+W2-C00744,it,career; leadership,negative
+W2-C00745,it,onboarding,positive
+W2-C00746,it,recognition,negative
+W2-C00747,it,pay; workload,negative
+W2-C00748,it,tools,positive
+W2-C00749,it,career,negative
+W2-C00750,it,leadership,negative
+W2-C00751,it,inclusion,positive
+W2-C00752,it,recognition,negative
+W2-C00753,it,leadership,negative
+W2-C00754,it,inclusion,positive
+W2-C00755,it,leadership,negative
+W2-C00756,it,recognition,negative
+W2-C00757,it,career,negative
+W2-C00758,it,pay,negative
+W2-C00759,it,leadership,positive
+W2-C00760,en,recognition; tools,negative
+W2-C00761,en,inclusion,positive
+W2-C00762,it,leadership,negative
+W2-C00763,it,hybrid,positive
+W2-C00764,en,leadership,negative
+W2-C00765,it,hybrid,positive
+W2-C00766,it,pay,negative
+W2-C00767,it,leadership; tools,negative
+W2-C00768,it,manager; inclusion,negative
+W2-C00769,it,leadership,positive
+W2-C00770,en,recognition; leadership,negative
+W2-C00771,en,career,positive
+W2-C00772,en,manager,negative
+W2-C00773,pl,career,negative
+W2-C00774,pl,recognition,negative
+W2-C00775,pl,leadership,negative
+W2-C00776,pl,hybrid,positive
+W2-C00777,pl,onboarding,negative
+W2-C00778,pl,manager,negative
+W2-C00779,pl,inclusion,positive
+W2-C00780,en,recognition,negative
+W2-C00781,en,onboarding,positive
+W2-C00782,pl,manager,negative
+W2-C00783,pl,inclusion; tools,positive
+W2-C00784,en,inclusion,positive
+W2-C00785,pl,leadership,positive
+W2-C00786,pl,tools,positive
+W2-C00787,pl,tools; manager,negative
+W2-C00788,pl,recognition; workload,negative
+W2-C00789,pl,inclusion,positive
+W2-C00790,pl,recognition; hybrid,negative
+W2-C00791,pl,career,negative
+W2-C00792,pl,inclusion,negative
+W2-C00793,pl,manager,positive
+W2-C00794,pl,workload,negative
+W2-C00795,pl,recognition,negative
+W2-C00796,pl,career,negative
+W2-C00797,pl,inclusion,positive
+W2-C00798,pl,workload,negative
+W2-C00799,pl,pay,positive
+W2-C00800,pl,workload,negative
+W2-C00801,pl,inclusion; onboarding,positive
+W2-C00802,pl,pay,negative
+W2-C00803,pl,tools,positive
+W2-C00804,pl,manager,negative
+W2-C00805,pl,workload,negative
+W2-C00806,pl,manager,positive
+W2-C00807,pl,manager,negative
+W2-C00808,pl,inclusion,positive
+W2-C00809,pl,manager,negative
+W2-C00810,pl,manager,negative
+W2-C00811,pl,workload; manager,positive
+W2-C00812,pl,manager,negative
+W2-C00813,pl,inclusion,positive
+W2-C00814,pl,tools,negative
+W2-C00815,pl,tools,negative
+W2-C00816,pl,leadership,negative
+W2-C00817,pl,inclusion,positive
+W2-C00818,pl,hybrid; leadership,negative
+W2-C00819,pl,inclusion,negative
+W2-C00820,pl,pay,negative
+W2-C00821,pl,leadership,positive
+W2-C00822,en,leadership; manager,negative
+W2-C00823,en,inclusion; onboarding,positive
+W2-C00824,pl,pay; hybrid,negative
+W2-C00825,pl,leadership,positive
+W2-C00826,pl,leadership,negative
+W2-C00827,en,workload,negative
+W2-C00828,en,tools,positive
+W2-C00829,en,hybrid,positive
+W2-C00830,en,manager,positive
+W2-C00831,en,recognition,negative
+W2-C00832,en,manager; onboarding,positive
+W2-C00833,pl,manager,positive
+W2-C00834,pl,tools,negative
+W2-C00835,pl,manager; onboarding,positive
+W2-C00836,pl,workload,positive
+W2-C00837,pl,career,negative
+W2-C00838,pl,inclusion,positive
+W2-C00839,en,pay,negative
+W2-C00840,en,pay,positive
+W2-C00841,en,workload; recognition,negative
+W2-C00842,en,manager,positive
+W2-C00843,pl,leadership,negative
+W2-C00844,pl,recognition,negative
+W2-C00845,pl,recognition; manager,negative
+W2-C00846,pl,tools,positive
+W2-C00847,pl,leadership; recognition,negative
+W2-C00848,pl,recognition,positive
+W2-C00849,pl,pay,negative
+W2-C00850,pl,workload,negative
+W2-C00851,pl,leadership,positive
+W2-C00852,en,pay,negative
+W2-C00853,en,inclusion,positive
+W2-C00854,pl,career,negative
+W2-C00855,pl,hybrid,positive
+W2-C00856,pl,workload,negative
+W2-C00857,pl,inclusion,positive
+W2-C00858,pl,hybrid,negative
+W2-C00859,pl,inclusion; hybrid,positive
+W2-C00860,pl,workload,positive
+W2-C00861,pl,tools,positive
+W2-C00862,pl,manager,negative
+W2-C00863,pl,inclusion,positive
+W2-C00864,pl,leadership; career,negative
+W2-C00865,pl,recognition,negative
+W2-C00866,pl,manager,positive
+W2-C00867,pl,inclusion; onboarding,positive
+W2-C00868,pl,career,positive
+W2-C00869,pl,inclusion,positive
+W2-C00870,pl,career,negative
+W2-C00871,pl,onboarding,positive
+W2-C00872,pl,onboarding,positive
+W2-C00873,pl,tools,negative
+W2-C00874,pl,inclusion; manager,positive
+W2-C00875,en,inclusion,positive
+W2-C00876,pl,pay,negative
+W2-C00877,pl,leadership,negative
+W2-C00878,pl,onboarding,positive
+W2-C00879,pl,tools,negative
+W2-C00880,pl,career,negative
+W2-C00881,pl,inclusion,positive
+W2-C00882,en,onboarding,negative
+W2-C00883,en,inclusion; onboarding,positive
+W2-C00884,pl,manager; onboarding,positive
+W2-C00885,pl,career,negative
+W2-C00886,pl,inclusion,positive
+W2-C00887,pl,onboarding,negative
+W2-C00888,en,manager; tools,negative
+W2-C00889,en,workload; onboarding,positive
+W2-C00890,pl,career,negative
+W2-C00891,pl,inclusion,positive
+W2-C00892,pl,leadership,negative
+W2-C00893,pl,onboarding,positive
+W2-C00894,pl,career,negative
+W2-C00895,pl,onboarding,negative
+W2-C00896,pl,recognition; manager,positive
+W2-C00897,pl,inclusion,positive
+W2-C00898,pl,pay; workload,negative
+W2-C00899,pl,inclusion,positive
+W2-C00900,en,inclusion; pay,positive
+W2-C00901,pl,inclusion,positive
+W2-C00902,pl,pay,negative
+W2-C00903,pl,workload,negative
+W2-C00904,pl,manager; pay,positive
+W2-C00905,pl,manager,negative
+W2-C00906,pl,career,negative
+W2-C00907,pl,recognition; pay,positive
+W2-C00908,pl,onboarding,negative
+W2-C00909,pl,workload,negative
+W2-C00910,pl,manager,positive
+W2-C00911,pl,pay; recognition,negative
+W2-C00912,en,onboarding; recognition,negative
+W2-C00913,en,inclusion,positive
+W2-C00914,pl,recognition,negative
+W2-C00915,en,recognition,negative
+W2-C00916,en,manager,positive
+W2-C00917,pl,pay,negative
+W2-C00918,pl,inclusion,positive
+W2-C00919,pl,pay,negative
+W2-C00920,pl,pay; recognition,negative
+W2-C00921,pl,pay,negative
+W2-C00922,pl,leadership,positive
+W2-C00923,en,inclusion,positive
+W2-C00924,pl,hybrid,negative
+W2-C00925,pl,leadership; career,positive
+W2-C00926,pl,career,negative
+W2-C00927,pl,leadership,negative
+W2-C00928,pl,onboarding,negative
+W2-C00929,pl,workload,positive
+W2-C00930,pl,manager,negative
+W2-C00931,pl,onboarding,positive
+W2-C00932,pl,pay; career,negative
+W2-C00933,pl,pay,negative
+W2-C00934,pl,manager; recognition,negative
+W2-C00935,pl,recognition,negative
+W2-C00936,pl,career; workload,negative
+W2-C00937,pl,workload; hybrid,positive
+W2-C00938,pl,career,negative
+W2-C00939,pl,inclusion,positive
+W2-C00940,pl,onboarding,negative
+W2-C00941,pl,pay,negative
+W2-C00942,pl,tools,negative
+W2-C00943,pl,leadership,positive
+W2-C00944,pl,manager,positive
+W2-C00945,en,hybrid,negative
+W2-C00946,en,manager,positive
+W2-C00947,pl,recognition,negative
+W2-C00948,pl,inclusion,positive
+W2-C00949,pl,onboarding,negative
+W2-C00950,pl,manager; workload,positive
+W2-C00951,pl,onboarding,negative
+W2-C00952,pl,leadership,positive
+W2-C00953,pl,career,negative
+W2-C00954,pl,workload,negative
+W2-C00955,pl,leadership,positive
+W2-C00956,pl,workload; tools,negative
+W2-C00957,pl,career,negative
+W2-C00958,pl,hybrid,negative
+W2-C00959,pl,manager; leadership,positive
+W2-C00960,pl,hybrid; workload,negative
+W2-C00961,pl,inclusion,positive
+W2-C00962,en,leadership,positive
+W2-C00963,pl,recognition; inclusion,negative
+W2-C00964,pl,pay,negative
+W2-C00965,pl,inclusion,positive
+W2-C00966,pl,manager,negative
+W2-C00967,pl,hybrid; tools,positive
+W2-C00968,en,tools,negative
+W2-C00969,pl,pay; manager,negative
+W2-C00970,pl,tools,positive
+W2-C00971,pl,onboarding; pay,negative
+W2-C00972,en,inclusion,positive
+W2-C00973,pl,leadership,positive
+W2-C00974,pl,recognition,positive
+W2-C00975,pl,pay,negative
+W2-C00976,pl,manager; career,positive
+W2-C00977,pl,pay,negative
+W2-C00978,pl,pay,negative
+W2-C00979,pl,leadership,positive
+W2-C00980,pl,pay; onboarding,negative
+W2-C00981,pl,career,negative
+W2-C00982,pl,inclusion,positive
+W2-C00983,pl,tools,positive
+W2-C00984,pl,manager,positive
+W2-C00985,pl,manager,negative
+W2-C00986,pl,pay,positive
+W2-C00987,pl,pay,negative
+W2-C00988,pl,recognition,positive
+W2-C00989,pl,pay; hybrid,negative
+W2-C00990,pl,recognition,positive
+W2-C00991,pl,manager,positive
+W2-C00992,pl,manager,positive
+W2-C00993,pl,manager,positive
+W2-C00994,pl,recognition,positive
+W2-C00995,pl,pay,negative
+W2-C00996,pl,recognition,positive
+W2-C00997,en,recognition,negative
+W2-C00998,en,manager,positive
+W2-C00999,pl,inclusion; recognition,positive
+W2-C01000,pl,recognition,negative
+W2-C01001,pl,pay,negative
+W2-C01002,pl,manager,positive
+W2-C01003,pl,career,negative
+W2-C01004,pl,hybrid; tools,negative
+W2-C01005,pl,manager,positive
+W2-C01006,en,workload,negative
+W2-C01007,en,inclusion,positive
+W2-C01008,pl,hybrid,negative
+W2-C01009,en,recognition; hybrid,negative
+W2-C01010,en,manager,positive
+W2-C01011,pl,manager,positive
+W2-C01012,pl,hybrid,positive
+W2-C01013,en,manager,negative
+W2-C01014,en,tools,positive
+W2-C01015,pl,manager,positive
+W2-C01016,pl,career,negative
+W2-C01017,pl,pay,positive
+W2-C01018,pl,manager,positive
+W2-C01019,pl,pay,negative
+W2-C01020,pl,leadership,positive
+W2-C01021,pl,pay,negative
+W2-C01022,pl,manager; leadership,positive
+W2-C01023,pl,recognition; pay,positive
+W2-C01024,pl,pay,negative
+W2-C01025,pl,leadership; career,positive
+W2-C01026,pl,career,negative
+W2-C01027,pl,workload,positive
+W2-C01028,pl,career,negative
+W2-C01029,pl,career; workload,negative
+W2-C01030,pl,workload,negative
+W2-C01031,pl,hybrid; recognition,negative
+W2-C01032,pl,pay; onboarding,negative
+W2-C01033,pl,manager,positive
+W2-C01034,pl,tools,negative
+W2-C01035,pl,manager,positive
+W2-C01036,pl,recognition,negative
+W2-C01037,pl,manager,negative
+W2-C01038,pl,recognition,positive
+W2-C01039,pl,leadership; pay,negative
+W2-C01040,pl,manager,positive
+W2-C01041,pl,onboarding,negative
+W2-C01042,pl,inclusion,positive
+W2-C01043,pl,career,negative
+W2-C01044,pl,manager,positive
+W2-C01045,pl,pay,negative
+W2-C01046,pl,manager,positive
+W2-C01047,pl,pay,negative
+W2-C01048,pl,pay; career,negative
+W2-C01049,pl,leadership,negative
+W2-C01050,pl,career,negative
+W2-C01051,pl,tools; leadership,positive
+W2-C01052,pl,recognition,negative
+W2-C01053,pl,inclusion,positive
+W2-C01054,pl,onboarding; pay,negative
+W2-C01055,pl,leadership,positive
+W2-C01056,pl,workload; career,negative
+W2-C01057,pl,pay,positive
+W2-C01058,pl,career; inclusion,negative
+W2-C01059,pl,manager; career,positive
+W2-C01060,pl,leadership; hybrid,negative
+W2-C01061,pl,onboarding,negative
+W2-C01062,pl,recognition,negative
+W2-C01063,pl,workload,positive
+W2-C01064,pl,onboarding,negative
+W2-C01065,pl,pay; manager,positive
+W2-C01066,pl,leadership,negative
+W2-C01067,pl,career; workload,negative
+W2-C01068,pl,tools,positive
+W2-C01069,pl,pay,negative
+W2-C01070,pl,hybrid,negative
+W2-C01071,pl,manager,negative
+W2-C01072,pl,workload,positive
+W2-C01073,pl,career,negative
+W2-C01074,pl,inclusion,positive
+W2-C01075,pl,tools; hybrid,positive
+W2-C01076,pl,hybrid,negative
+W2-C01077,pl,inclusion,positive
+W2-C01078,en,career,negative
+W2-C01079,en,tools; hybrid,positive
+W2-C01080,pl,career; manager,negative
+W2-C01081,pl,pay,positive
+W2-C01082,pl,recognition,negative
+W2-C01083,pl,career,negative
+W2-C01084,pl,leadership,positive
+W2-C01085,pl,recognition,negative
+W2-C01086,pl,tools,positive
+W2-C01087,pl,pay; manager,negative
+W2-C01088,en,recognition,negative
+W2-C01089,pl,tools,positive
+W2-C01090,pl,manager,negative
+W2-C01091,pl,leadership,positive
+W2-C01092,pl,leadership,negative
+W2-C01093,pl,manager,positive
+W2-C01094,pl,workload; pay,negative
+W2-C01095,pl,inclusion,positive
+W2-C01096,pl,onboarding,negative
+W2-C01097,pl,leadership,positive
+W2-C01098,pl,hybrid,positive
+W2-C01099,en,workload,positive
+W2-C01100,pl,recognition,negative
+W2-C01101,en,pay,positive
+W2-C01102,pl,pay,negative
+W2-C01103,pl,leadership,negative
+W2-C01104,pl,recognition,negative
+W2-C01105,pl,recognition,negative
+W2-C01106,pl,workload; manager,negative
+W2-C01107,pl,career,positive
+W2-C01108,pl,tools; inclusion,negative
+W2-C01109,pl,inclusion,positive
+W2-C01110,en,pay,positive
+W2-C01111,pl,career,negative
+W2-C01112,pl,leadership,positive
+W2-C01113,pl,manager,negative
+W2-C01114,pl,workload,positive
+W2-C01115,pl,hybrid,positive
+W2-C01116,pl,hybrid,negative
+W2-C01117,pl,recognition,positive
+W2-C01118,pl,workload,negative
+W2-C01119,pl,recognition,positive
+W2-C01120,pl,manager,positive
+W2-C01121,pl,inclusion,positive
+W2-C01122,pl,pay; leadership,negative
+W2-C01123,pl,tools,positive
+W2-C01124,pl,inclusion,positive
+W2-C01125,pl,hybrid,negative
+W2-C01126,pl,inclusion; tools,positive
+W2-C01127,en,pay,negative
+W2-C01128,en,inclusion,negative
+W2-C01129,en,workload,positive
+W2-C01130,pl,leadership,negative
+W2-C01131,pl,career,positive
+W2-C01132,pl,recognition,negative
+W2-C01133,pl,pay,positive
+W2-C01134,pl,career,negative
+W2-C01135,pl,onboarding,negative
+W2-C01136,pl,recognition,positive
+W2-C01137,pl,workload,positive
+W2-C01138,pl,recognition,negative
+W2-C01139,pl,career; recognition,negative
+W2-C01140,pl,career,negative
+W2-C01141,pl,leadership,negative
+W2-C01142,pl,workload,positive
+W2-C01143,pl,pay,negative
+W2-C01144,pl,inclusion,positive
