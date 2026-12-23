@@ -1,0 +1,181 @@
+language|themes|tone|text
+en|workload|negative|We lost three colleagues since January and I'm doing two jobs for one wage.
+en|workload|negative|Weekends are no longer weekends. The deadlines keep piling up.
+en|workload|positive|Much calmer since the extra hire started, I finally leave on time.
+en|manager|negative|My boss only talks to me when there's a mistake to discuss.
+en|manager|positive|Sarah is the best supervisor I've had, she listens and follows through.
+en|manager|negative|I have not had a proper catch-up with my line manager since spring.
+en|career|negative|After six years there's nowhere left for me to go here.
+en|career|positive|The course I took in March opened the door to a senior position.
+en|career|negative|We are told to learn new skills but never given the time or the budget for it.
+en|recognition|negative|A simple thank you would go a long way.
+en|recognition|positive|Our wins get celebrated and people's names are attached to them.
+en|recognition|negative|Others take the credit for what my team does.
+en|pay|negative|The raise this year didn't even cover my rent increase.
+en|pay|positive|Meal vouchers and health insurance are better than at my last employer.
+en|pay|negative|Two people in the same job earn very different amounts and nobody can say why.
+en|leadership|negative|The directors have no idea what happens on the shop floor.
+en|leadership|positive|I like that the CEO writes to us every month and explains the numbers.
+en|leadership|negative|Nobody tells us where the company is heading.
+en|tools|negative|The laptop freezes ten times a day and IT takes a week to answer.
+en|tools|positive|The new ticketing system is quick and simple.
+en|tools|negative|Four signatures to order a mouse. Really?
+en|hybrid|negative|Three compulsory days on site make no sense for a job done entirely on a screen.
+en|hybrid|positive|Being able to work from home on Fridays changed my life.
+en|hybrid|negative|I get my roster on Sunday night for Monday morning.
+en|inclusion|negative|As the only woman in the room I get interrupted constantly.
+en|inclusion|positive|Everyone here is treated the same, wherever they come from.
+en|inclusion|negative|People speak Italian at lunch and I'm left out of everything.
+en|onboarding|negative|On day one nobody knew I was coming.
+en|onboarding|positive|I was given a mentor for my first weeks and it helped a lot.
+en|workload, pay|negative|More and more work for the same money.
+en|manager, recognition|positive|My manager always tells the rest of the company when we do well.
+en|career, leadership|negative|Management promises internal promotions and then brings in people from outside.
+en|none|negative|The canteen food is awful.
+en|none|positive|Great colleagues, good atmosphere.
+en|none|negative|Parking is a daily fight.
+en|none|positive|Nothing to add, all fine.
+it|workload|negative|Siamo sempre in meno e il lavoro aumenta, così non si può andare avanti.
+it|workload|negative|Faccio straordinari tutte le settimane e il sabato mi chiamano comunque.
+it|workload|positive|Da quando è arrivata la nuova collega i ritmi sono tornati umani.
+it|manager|negative|Il mio responsabile si fa vivo solo quando qualcosa va storto.
+it|manager|positive|La mia capa mi ascolta e mi dà consigli utili.
+it|manager|negative|Il capo non ci difende mai davanti agli altri reparti.
+it|career|negative|Dopo otto anni sono ancora allo stesso livello e nessuno mi dice perché.
+it|career|positive|Ho fatto due corsi e adesso ho cambiato ruolo, sono contento.
+it|career|negative|Chi vuole crescere deve andarsene.
+it|recognition|negative|Un grazie ogni tanto non costerebbe nulla.
+it|recognition|positive|Quando raggiungiamo un obiettivo ce lo dicono e si festeggia insieme.
+it|recognition|negative|Il merito se lo prende sempre qualcun altro.
+it|pay|negative|Lo stipendio è fermo dal 2021 mentre l'affitto è raddoppiato.
+it|pay|positive|I buoni pasto e l'assicurazione sanitaria sono un bel vantaggio.
+it|pay|negative|Chi entra oggi guadagna più di me che sono qui da dieci anni.
+it|leadership|negative|La direzione non spiega mai le sue scelte.
+it|leadership|positive|Mi piace che l'amministratore delegato ci racconti ogni mese come va l'azienda.
+it|leadership|negative|Non si capisce dove stiamo andando, ogni mese cambia la priorità.
+it|tools|negative|Il gestionale si blocca di continuo e perdiamo mezze giornate.
+it|tools|positive|Il nuovo programma per le ferie è semplice e veloce.
+it|tools|negative|Per comprare una sedia servono cinque firme, troppa burocrazia.
+it|hybrid|negative|Obbligarci a tre giorni in sede per fare videochiamate non ha senso.
+it|hybrid|positive|Lo smart working mi permette di stare con i miei figli.
+it|hybrid|negative|I turni escono il venerdì per il lunedì, impossibile organizzarsi.
+it|inclusion|negative|Nelle riunioni parlano sempre gli stessi e le donne vengono interrotte.
+it|inclusion|positive|Qui mi sento accettato per quello che sono.
+it|inclusion|negative|Se dici la tua ti guardano male.
+it|onboarding|negative|Il primo giorno nessuno sapeva che sarei arrivato.
+it|onboarding|positive|L'affiancamento delle prime settimane è stato fatto molto bene.
+it|workload, pay|negative|Sempre più lavoro per gli stessi soldi.
+it|manager, recognition|positive|Il mio responsabile ci fa i complimenti davanti a tutti quando lavoriamo bene.
+it|career, leadership|negative|I vertici promettono promozioni interne e poi assumono da fuori.
+it|none|negative|La mensa è pessima.
+it|none|positive|Bei colleghi e bell'ambiente.
+it|none|negative|Il parcheggio è un problema tutte le mattine.
+it|none|positive|Niente da segnalare, va tutto bene.
+pl|workload|negative|Jest nas za mało, a pracy ciągle przybywa.
+pl|workload|negative|Co tydzień nadgodziny, jestem przemęczona.
+pl|workload|positive|Odkąd zatrudniono drugą osobę, w końcu wychodzę o czasie.
+pl|manager|negative|Szef odzywa się tylko wtedy, gdy coś pójdzie nie tak.
+pl|manager|positive|Moja kierowniczka słucha i naprawdę pomaga.
+pl|manager|negative|Przełożony nigdy nie ma dla nas czasu.
+pl|career|negative|Od pięciu lat to samo stanowisko i żadnych perspektyw.
+pl|career|positive|Dzięki szkoleniom dostałem awans w tym roku.
+pl|career|negative|Kto chce się rozwijać, musi zmienić firmę.
+pl|recognition|negative|Zwykłe dziękuję raz na jakiś czas by wystarczyło.
+pl|recognition|positive|Nasze sukcesy są zauważane i świętujemy je razem.
+pl|recognition|negative|Zasługi zawsze przypisuje sobie ktoś inny.
+pl|pay|negative|Pensja stoi w miejscu, a czynsz wzrósł o połowę.
+pl|pay|positive|Prywatna opieka medyczna i karta sportowa to duży plus.
+pl|pay|negative|Nowi zarabiają więcej niż ja po dziesięciu latach.
+pl|leadership|negative|Zarząd nigdy nie tłumaczy swoich decyzji.
+pl|leadership|positive|Podoba mi się, że prezes co miesiąc mówi nam, jak idzie firmie.
+pl|leadership|negative|Nie wiadomo, dokąd zmierzamy, priorytety zmieniają się co miesiąc.
+pl|tools|negative|System zawiesza się kilka razy dziennie.
+pl|tools|positive|Nowy program do urlopów jest prosty i szybki.
+pl|tools|negative|Pięć podpisów, żeby zamówić krzesło. Za dużo biurokracji.
+pl|hybrid|negative|Trzy obowiązkowe dni w biurze tylko po to, żeby siedzieć na telekonferencjach.
+pl|hybrid|positive|Praca zdalna pozwala mi odbierać dzieci z przedszkola.
+pl|hybrid|negative|Grafik dostajemy w piątek na poniedziałek.
+pl|inclusion|negative|Na zebraniach ciągle mówią ci sami, a kobietom się przerywa.
+pl|inclusion|positive|Czuję się tu akceptowany taki, jaki jestem.
+pl|inclusion|negative|Kto ma inne zdanie, ten ma problem.
+pl|onboarding|negative|Pierwszego dnia nikt nie wiedział, że przychodzę.
+pl|onboarding|positive|Wdrożenie w pierwszych tygodniach było świetnie przygotowane.
+pl|workload, pay|negative|Coraz więcej pracy za te same pieniądze.
+pl|manager, recognition|positive|Mój kierownik chwali nas przy wszystkich, gdy dobrze pracujemy.
+pl|career, leadership|negative|Dyrekcja obiecuje awanse wewnętrzne, a potem zatrudnia z zewnątrz.
+pl|none|negative|Stołówka jest fatalna.
+pl|none|positive|Fajni ludzie i dobra atmosfera.
+pl|none|negative|Z parkowaniem codziennie jest kłopot.
+pl|none|positive|Nic do dodania, wszystko w porządku.
+de|workload|negative|Wir sind zu wenige und es kommt immer mehr Arbeit dazu.
+de|workload|negative|Jede Woche Überstunden, ich bin völlig erschöpft.
+de|workload|positive|Seit die neue Kollegin da ist, komme ich endlich pünktlich nach Hause.
+de|manager|negative|Mein Chef meldet sich nur, wenn etwas schiefgeht.
+de|manager|positive|Meine Vorgesetzte hört zu und gibt mir gute Ratschläge.
+de|manager|negative|Der Teamleiter hat nie Zeit für uns.
+de|career|negative|Seit acht Jahren dieselbe Stelle und keine Perspektive.
+de|career|positive|Durch die Weiterbildung konnte ich dieses Jahr aufsteigen.
+de|career|negative|Wer sich entwickeln will, muss die Firma wechseln.
+de|recognition|negative|Ein einfaches Dankeschön würde schon reichen.
+de|recognition|positive|Unsere Erfolge werden gesehen und gemeinsam gefeiert.
+de|recognition|negative|Die Lorbeeren erntet immer jemand anders.
+de|pay|negative|Das Gehalt steht still, während die Miete um ein Drittel gestiegen ist.
+de|pay|positive|Betriebliche Altersvorsorge und Jobticket sind ein echter Pluspunkt.
+de|pay|negative|Neue verdienen mehr als ich nach zehn Jahren.
+de|leadership|negative|Die Geschäftsführung erklärt ihre Entscheidungen nie.
+de|leadership|positive|Gut finde ich, dass der Vorstand uns monatlich über die Zahlen informiert.
+de|leadership|negative|Keiner weiß, wohin die Reise geht, die Prioritäten ändern sich ständig.
+de|tools|negative|Das System stürzt mehrmals am Tag ab.
+de|tools|positive|Das neue Programm für den Urlaub ist einfach und schnell.
+de|tools|negative|Fünf Unterschriften für einen Stuhl. Viel zu viel Bürokratie.
+de|hybrid|negative|Drei Pflichttage im Büro, nur um dort in Videokonferenzen zu sitzen.
+de|hybrid|positive|Dank Homeoffice kann ich meine Kinder von der Kita abholen.
+de|hybrid|negative|Der Dienstplan kommt am Freitag für den Montag.
+de|inclusion|negative|In den Meetings reden immer dieselben und Frauen werden unterbrochen.
+de|inclusion|positive|Ich werde hier so akzeptiert, wie ich bin.
+de|inclusion|negative|Wer eine andere Meinung hat, bekommt Ärger.
+de|onboarding|negative|Am ersten Tag wusste niemand, dass ich komme.
+de|onboarding|positive|Die Einarbeitung in den ersten Wochen war sehr gut vorbereitet.
+de|workload, pay|negative|Immer mehr Arbeit für dasselbe Geld.
+de|manager, recognition|positive|Mein Chef lobt uns vor allen, wenn wir gute Arbeit leisten.
+de|career, leadership|negative|Das Management verspricht interne Beförderungen und stellt dann Leute von außen ein.
+de|none|negative|Die Kantine ist furchtbar.
+de|none|positive|Nette Kollegen und gute Stimmung.
+de|none|negative|Einen Parkplatz zu finden ist jeden Morgen ein Kampf.
+de|none|positive|Nichts hinzuzufügen, alles in Ordnung.
+es|workload|negative|Cada vez somos menos y el trabajo no para de crecer.
+es|workload|negative|Hago horas extra todas las semanas y estoy agotada.
+es|workload|positive|Desde que llegó el nuevo compañero por fin salgo a mi hora.
+es|manager|negative|Mi jefe solo aparece cuando algo sale mal.
+es|manager|positive|Mi responsable me escucha y me da buenos consejos.
+es|manager|negative|La jefa nunca tiene tiempo para nosotros.
+es|career|negative|Llevo ocho años en el mismo puesto y sin perspectivas.
+es|career|positive|Gracias a los cursos este año me han ascendido.
+es|career|negative|Quien quiere crecer tiene que irse.
+es|recognition|negative|Un simple gracias de vez en cuando bastaría.
+es|recognition|positive|Nuestros logros se ven y los celebramos juntos.
+es|recognition|negative|El mérito siempre se lo lleva otro.
+es|pay|negative|El sueldo está congelado y el alquiler ha subido un tercio.
+es|pay|positive|El seguro médico y los tickets restaurante son una gran ventaja.
+es|pay|negative|Los nuevos ganan más que yo después de diez años.
+es|leadership|negative|La dirección nunca explica sus decisiones.
+es|leadership|positive|Me gusta que el director general nos cuente cada mes cómo va la empresa.
+es|leadership|negative|No sabemos hacia dónde vamos, las prioridades cambian cada mes.
+es|tools|negative|El programa se cuelga varias veces al día.
+es|tools|positive|La nueva aplicación para las vacaciones es sencilla y rápida.
+es|tools|negative|Cinco firmas para comprar una silla, demasiada burocracia.
+es|hybrid|negative|Tres días obligatorios en la oficina para estar en videollamadas.
+es|hybrid|positive|El teletrabajo me permite recoger a mis hijos del colegio.
+es|hybrid|negative|Los turnos salen el viernes para el lunes.
+es|inclusion|negative|En las reuniones hablan siempre los mismos y a las mujeres nos interrumpen.
+es|inclusion|positive|Aquí me siento aceptado tal como soy.
+es|inclusion|negative|Si das tu opinión te miran mal.
+es|onboarding|negative|El primer día nadie sabía que yo llegaba.
+es|onboarding|positive|La acogida de las primeras semanas estuvo muy bien preparada.
+es|workload, pay|negative|Cada vez más trabajo por el mismo dinero.
+es|manager, recognition|positive|Mi jefe nos felicita delante de todos cuando trabajamos bien.
+es|career, leadership|negative|Los directivos prometen promociones internas y luego contratan a gente de fuera.
+es|none|negative|El comedor es pésimo.
+es|none|positive|Buenos compañeros y buen ambiente.
+es|none|negative|Aparcar es una pelea cada mañana.
+es|none|positive|Nada que añadir, todo bien.

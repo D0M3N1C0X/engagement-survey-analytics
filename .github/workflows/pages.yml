@@ -14,8 +14,12 @@ on:
       - reports/**
       - site-assets/**
       - web/**
-      - data/survey_responses.csv
+      - deliverables/brief.*
+      - data/survey_responses*.csv
       - data/survey_instrument.csv
+      - data/survey_comments_wave2.csv
+      - data/team_actions.csv
+      - tools/build_site.py
   workflow_dispatch:
 
 permissions:
@@ -38,29 +42,8 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build the dashboard from the committed data
-        run: |
-          python3 src/build_dashboard.py
-          mkdir -p site
-          cp dashboard.html site/index.html
-          cp -r reports site/reports
-          cp deliverables/brief.pdf deliverables/brief.html site/
-          mkdir -p site/tool
-          cp -R web/* site/tool/
-          cp data/survey_responses.csv site/tool/sample_survey_responses.csv
-          cp data/survey_instrument.csv site/tool/sample_survey_instrument.csv
-
-      - name: Add the link preview
-        run: |
-          cp site-assets/og.png site/og.png
-          python3 - <<'PY'
-          from pathlib import Path
-          page = Path("site/index.html")
-          html = page.read_text(encoding="utf-8")
-          assert html.count("<head>") == 1, "expected one <head> tag"
-          meta = Path("site-assets/og-meta.html").read_text(encoding="utf-8")
-          page.write_text(html.replace("<head>", "<head>\n" + meta, 1), encoding="utf-8")
-          PY
+      - name: Build the dashboard, the report and the browser tool from the committed data
+        run: python3 tools/build_site.py
 
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

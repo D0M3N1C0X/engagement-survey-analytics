@@ -15,7 +15,7 @@ the forms are in [templates/](../templates/).
 | Week 1 after | Run the pipeline; check representation and non-response before quoting anything | People analytics | Read-out; weighted figure and sensitivity range |
 | Week 2 | Leadership read-out: the company figure as a range, the drivers, the teams | HR director | Two or three company priorities, not eight |
 | Weeks 3-6 | [Team sessions](../templates/en/action-planning-session.md) with the manager briefing page | Managers, HRBP support | One [team action plan](../templates/en/team-action-plan.md) per team |
-| Before plans start | Decide which plans will be [evaluated](../templates/en/action-evaluation-design.md), and draw the comparison group | People analytics + HR director | A list of teams starting now and teams starting later |
+| Before plans start | Decide which plans will be [evaluated](../templates/en/action-evaluation-design.md), and draw the comparison group: the [Employee survey tool](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/) does the draw and says how small an effect it could see | People analytics + HR director | A list of teams starting now and teams starting later |
 | Next wave | Compare action and comparison teams | People analytics | The effect, with its interval |
 
 ## Reading the results
@@ -28,7 +28,7 @@ the forms are in [templates/](../templates/).
 | Pay & Benefits low score, low impact | A real grievance that does not separate engaged from disengaged here | Address it through the pay process; do not expect it to move engagement |
 | A team with a low score and an interval below the company | A team to support, not a manager to blame: the report is descriptive | HRBP conversation first; the briefing page is for the manager, not for their boss |
 | Lowest-quarter teams lose 15.2% a year, highest 6.8% | Team climate and resignations travel together | Put retention resources where team climate is weakest; never use the survey to guess individuals |
-| Action teams +15 points, comparison teams +1 | The plan's effect is the difference, +14, with a wide interval | Report the difference and the interval, never the before-and-after alone |
+| Action teams +9.0 points, comparison teams +2.3 | The plan's effect is the difference, +6.8, with a wide interval | Report the difference and the interval, never the before-and-after alone |
 
 ## Questions leaders will ask
 
@@ -37,7 +37,7 @@ the forms are in [templates/](../templates/).
 | "What is our engagement?" | 57% of the people who answered; across the workforce probably between 52% and 56%, because the least engaged answer least. |
 | "Should we raise pay to fix engagement?" | Pay is a real complaint and a weak driver. A pay review buys goodwill; Manager Support, Career Growth and Recognition are what move engagement and retention here. |
 | "Which managers are the problem?" | The survey says which teams need support and on what. Scores are not adjusted for the team's work, size or history, and using them to rank managers is the fastest way to lose honest answers. |
-| "Did last year's action plans work?" | Only where some eligible teams waited. Here, +14 points on Manager Support where the plan ran, against teams that waited; a before-and-after alone would have claimed +15. |
+| "Did last year's action plans work?" | Only where some eligible teams waited. Here, +6.8 points on Manager Support where the plan ran, against teams that waited; a before-and-after alone would have claimed +9.0. |
 | "Can we replace the annual survey with a short pulse?" | For tracking between annual surveys, yes: 12 questions chosen on half the teams keep the driver ranking (0.98 against the full survey's) and the team engagement means (0.99). Not as the only survey: single-question dimensions lose precision, and a team needs more respondents for its pulse score to mean the same. |
 | "Can the survey tell us who will leave?" | Which teams, yes. Which people, no, and it must not be tried. |
 
@@ -61,6 +61,7 @@ the forms are in [templates/](../templates/).
 ## Adapting it to your organisation
 
 - **Your own survey.** `python3 src/local_run.py` runs the pipeline on your files with local-only safeguards (see
-  the README); the browser tool runs on a CSV export without sending it anywhere.
+  the README); the [browser tool](https://d0m3n1c0x.github.io/engagement-survey-analytics/tool/) follows the whole cycle from an Excel or CSV
+  export, one survey to the next, without sending it anywhere.
 - **Your instrument.** `data/survey_instrument.csv` maps items to dimensions; replace it with yours.
 - **Threshold.** `MIN_GROUP` in `src/surveylib.py`. Do not lower it below 5.

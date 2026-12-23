@@ -2,7 +2,7 @@
 
 Teams picked for a low score improve at the next survey with nothing done: part of the low score was luck, and luck
 does not repeat. A before-and-after comparison credits that bounce to the plan. In the report's two-wave example the
-before-and-after claimed +15 points where the plan's true effect was +8. The only defence is a comparison group of
+before-and-after claimed +9 points; the waiting teams alone rose by 2. The only defence is a comparison group of
 teams that were eligible and had not yet started. This form decides which teams those are, **before** any plan
 starts.
 

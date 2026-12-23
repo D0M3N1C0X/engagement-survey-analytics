@@ -71,14 +71,14 @@ comments, not the workforce.
 **Team level only.** The survey is confidential; resignations sit in the HRIS. Joining them person by person would
 break the promise that makes people answer. Team scores at fieldwork against resignations in the next twelve
 months, in a Poisson model with team headcount as exposure and department held constant; dispersion is checked
-(0.95, so no widening needed).
+(0.71, so no widening needed).
 
 ## 7. Did the action plan work? ([src/analysis_waves.py](../src/analysis_waves.py))
 
 **Difference in differences on teams**, with a comparison group of eligible teams that had no plan, drawn at
 random. Teams chosen for a low score bounce back with nothing done (regression to the mean); a before-and-after
-comparison credits the bounce to the plan. Here the naive before-and-after is 1.9 times the true effect, and the
-difference in differences covers the truth with an interval wide enough to say how little 23 teams a side can
+comparison credits the bounce to the plan. Here the naive before-and-after is 1.1 times the true effect, and the
+difference in differences covers the truth with an interval wide enough to say how little 34 teams a side can
 settle.
 
 ## 8. Manager briefings ([src/build_briefings.py](../src/build_briefings.py))
@@ -131,7 +131,44 @@ suite checks the function on pure noise (the rebound is the whole distance) and 
 **Rejected.** Weighting by size: the file has no headcounts. Comparing Velatura's scores with the Civil Service's: the
 index is built differently and the questions are not the same; only the patterns are set side by side.
 
-## 11. What changes on real data
+## 11. The browser tool: two surveys, the plans, five languages ([web/](../web/))
+
+Each calculation of the page has a twin in Python, and CI fails if one figure differs: `engine.js` and
+[tool_reference.py](../src/tool_reference.py), `followup.js` and [survey_followup.py](../src/survey_followup.py),
+`comments.js` and [comment_themes.py](../src/comment_themes.py).
+
+**What moved for the company.** The change of each score, with an interval that resamples whole teams in both surveys.
+A change is called "moved" only if it survives Holm's correction for the number of topics on the page; an interval that
+excludes zero without surviving it is "perhaps". With nothing changing, 9% of 150 simulated pairs of surveys had at
+least one topic flagged, "perhaps" included.
+
+**Which teams moved.** The change over its standard error, with one variance pooled over all teams, because eight
+answers are too few to estimate one's own. Flags follow Benjamini-Hochberg at 10%. With nothing changing, 13% of 800
+simulated surveys flagged some team.
+
+**Did the plan work?** Mean change of the plan's teams minus that of the waiting teams, with Welch's t interval. The
+read-out (section 7) resamples teams instead: +0.4 to +13.1 against Welch's +0.1 to +13.5 on the same data. The page uses
+Welch because it needs no random numbers and Excel can repeat it. With a useless plan given to the lowest teams, it
+was wrongly called better or worse in 6% of 800 simulations. When no team waited, each plan team is matched to one that
+started within ten points of it. That is weaker, and the page says so: in the same simulations 1.2 of the 6.9 points of
+pure bounce were left in the effect. Fewer than three teams on a side get no verdict.
+
+**Before a plan starts.** The teams are drawn from a numbered seed, so anyone can repeat the draw. The page shows the smallest
+effect such a pilot would see four times in five, counting only the noise of the survey; teams also change for their
+own reasons, so the real figure is somewhat larger.
+
+**Who is hidden.** No figure from fewer than five answers, for a team, a topic or the company. When the hidden teams
+together have fewer than five answers, their score could be worked out from the total, so the next smallest is hidden
+too. This does not protect against someone who combines several splits of the same file by hand.
+
+**Comments.** Word lists in English, Italian, Polish, German and Spanish
+([lexicon.txt](../data/comments/lexicon.txt)), the language told by its small words. On 180 invented comments written
+for this purpose the themes reach F1 0.93 (between 0.93 and 0.99 by language); on the example company's 1,144, precision is 0.85 and
+recall 0.98. **These figures flatter the method**: the same author wrote the comments and the lists, with the
+comments in view. On real comments expect less, above all on recall: label a sample before quoting a share. A tone is given to 72% and
+84% of the comments, and is right for 95% and 89% of those.
+
+## 12. What changes on real data
 
 | Here | In a real survey |
 |---|---|

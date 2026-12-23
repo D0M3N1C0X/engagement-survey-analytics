@@ -1,206 +1,194 @@
-// The survey check page: read the files, assign columns, run web/engine.js, show and export the results.
+// The page: what the user loaded and decided, kept in one object, and the seven sections that show it. The arithmetic is
+// in engine.js, followup.js and comments.js, each checked against its Python twin. Nothing here talks to a server.
 import { createI18n } from "./design/i18n.js";
-import { readTable, download } from "./design/table.js";
-import { writeXlsx } from "./design/xlsx.js";
-import { analyse, MIN_GROUP } from "./engine.js";
+import { download } from "./design/table.js";
+import { MIN_GROUP, analyse, shownGroups } from "./engine.js";
+import * as follow from "./followup.js";
+import { readComments } from "./comments.js";
+import { dimensions, sameQuestions, toRows } from "./survey.js";
+import { TEXT } from "./text.js";
+import * as wf from "./workfile.js";
+import * as data from "./ws/data.js";
+import * as results from "./ws/results.js";
+import * as teams from "./ws/teams.js";
+import * as comments from "./ws/comments.js";
+import * as compare from "./ws/compare.js";
+import * as plans from "./ws/plans.js";
+import * as documents from "./ws/documents.js";
 
-const T = {
-  en: {
-    brand: "Engagement survey", eyebrow: "Survey check · from your own survey export",
-    title: "What does your survey say, and what moves it?",
-    lead: "Load the answers, one row per person. You get each dimension's favourable score with an honest interval, the eNPS, what drives engagement, and results by team, with every group under five respondents hidden.",
-    privacy: "Your file stays on this computer: it is read by this page and sent nowhere. Go offline after the page has loaded and it still works.",
-    step1: "Your survey answers", step1sub: "An Excel or CSV export with one row per person: a team or department column and the questions scored 1 to 5. A questionnaire file (item, dimension, type) is optional and saves you naming the dimensions.",
-    dropA: "Answers", dropQ: "Questionnaire (optional)", dropHint: ".xlsx or .csv", sample: "Try it on the example: 3,483 invitees",
-    step2: "Check the columns", rGroup: "Team or department *", rResp: "Responded (1/0), if invitees are listed", rEnps: "eNPS question (0-10)",
-    rOutcome: "Which dimension is engagement? *", itemsSub: "Questions scored 1 to 5, and the dimension each belongs to. Clear a name to leave a question out.",
-    none: "— none —", col: "Column", dim: "Dimension", run: "Show the results",
-    errRead: "The file could not be read: {msg}", errEmpty: "The file has no rows.", errGroup: "Choose the team or department column.", errOutcome: "Choose which dimension is engagement.",
-    errItems: "No questions scored 1 to 5 were found.", errDims: "Engagement needs at least one other dimension next to it.",
-    kResp: "Response rate", kN: "Respondents", kEng: "Engagement", kEnps: "eNPS",
-    dimTitle: "Dimension scores", dimSub: "The share of each person's answers that are favourable (4 or 5), averaged over people. The interval resamples whole teams, because people in a team answer alike.",
-    dDim: "Dimension", dScore: "Favourable", dCi: "95% interval", dN: "People",
-    drvTitle: "What drives engagement", drvSub: "{n} people who answered every dimension; together the dimensions explain {r2} of the variation in engagement.",
-    drvNone: "Not run: it needs at least 50 people who answered every dimension, in five or more teams.",
-    drvNote: "Relative weights (Johnson's method): each dimension's share of the variation in engagement the dimensions explain together. Dimensions move together, so this is the honest way to rank them; it shows where to look, not what causes what.",
-    wDim: "Dimension", wShare: "Share of explained variation",
-    grpTitle: "By team", grpSub: "Favourable scores per team. Teams under five respondents are never shown, not even their number of respondents.",
-    gTeam: "Team", gN: "Respondents", hidden: "fewer than {n}: not shown", engagement: "Engagement",
-    download: "Download the results (Excel)", print: "Print",
-    foot: "The calculations are the same as the <a href=\"https://github.com/D0M3N1C0X/engagement-survey-analytics\">read-out's</a>, checked against its Python on every change. Built by Domenico Perroni.",
-    xSummary: "Summary", xDims: "Dimensions", xDrivers: "Drivers", xTeams: "Teams", xMeasure: "Measure", xValue: "Value", fileOut: "survey-check",
-  },
-  it: {
-    brand: "Sondaggio di engagement", eyebrow: "Analisi del sondaggio · dall'export del tuo sondaggio",
-    title: "Cosa dice il tuo sondaggio, e cosa lo muove?",
-    lead: "Carica le risposte, una riga per persona. Ottieni il punteggio favorevole di ogni dimensione con un intervallo onesto, l'eNPS, cosa guida l'engagement e i risultati per team, con ogni gruppo sotto i cinque rispondenti nascosto.",
-    privacy: "Il file resta su questo computer: lo legge questa pagina e non va da nessuna parte. Scollegati dalla rete dopo aver aperto la pagina: funziona lo stesso.",
-    step1: "Le risposte al sondaggio", step1sub: "Un export Excel o CSV con una riga per persona: una colonna del team o reparto e le domande da 1 a 5. Il file del questionario (domanda, dimensione, tipo) è facoltativo e ti evita di dare i nomi alle dimensioni.",
-    dropA: "Risposte", dropQ: "Questionario (facoltativo)", dropHint: ".xlsx o .csv", sample: "Prova con l'esempio: 3.483 invitati",
-    step2: "Controlla le colonne", rGroup: "Team o reparto *", rResp: "Ha risposto (1/0), se ci sono anche i non rispondenti", rEnps: "Domanda eNPS (0-10)",
-    rOutcome: "Quale dimensione è l'engagement? *", itemsSub: "Le domande da 1 a 5 e la dimensione di ciascuna. Cancella il nome per escludere una domanda.",
-    none: "— nessuna —", col: "Colonna", dim: "Dimensione", run: "Mostra i risultati",
-    errRead: "Il file non si legge: {msg}", errEmpty: "Il file non ha righe.", errGroup: "Scegli la colonna del team o reparto.", errOutcome: "Scegli quale dimensione è l'engagement.",
-    errItems: "Non ho trovato domande con punteggi da 1 a 5.", errDims: "Accanto all'engagement serve almeno un'altra dimensione.",
-    kResp: "Tasso di risposta", kN: "Rispondenti", kEng: "Engagement", kEnps: "eNPS",
-    dimTitle: "Punteggi per dimensione", dimSub: "La quota di risposte favorevoli (4 o 5) di ogni persona, mediata sulle persone. L'intervallo ricampiona team interi, perché chi lavora insieme risponde in modo simile.",
-    dDim: "Dimensione", dScore: "Favorevole", dCi: "Intervallo 95%", dN: "Persone",
-    drvTitle: "Cosa guida l'engagement", drvSub: "{n} persone che hanno risposto a tutte le dimensioni; insieme spiegano il {r2} della variazione dell'engagement.",
-    drvNone: "Non calcolato: servono almeno 50 persone che abbiano risposto a tutte le dimensioni, in cinque o più team.",
-    drvNote: "Pesi relativi (metodo di Johnson): la quota di variazione dell'engagement spiegata da ciascuna dimensione. Le dimensioni si muovono insieme, quindi è il modo onesto di ordinarle; dice dove guardare, non cosa causa cosa.",
-    wDim: "Dimensione", wShare: "Quota della variazione spiegata",
-    grpTitle: "Per team", grpSub: "Punteggi favorevoli per team. I team sotto i cinque rispondenti non sono mai mostrati, nemmeno il numero di rispondenti.",
-    gTeam: "Team", gN: "Rispondenti", hidden: "meno di {n}: non mostrato", engagement: "Engagement",
-    download: "Scarica i risultati (Excel)", print: "Stampa",
-    foot: "I calcoli sono gli stessi del <a href=\"https://github.com/D0M3N1C0X/engagement-survey-analytics\">rapporto</a>, verificati contro il suo Python a ogni modifica. Realizzato da Domenico Perroni.",
-    xSummary: "Sintesi", xDims: "Dimensioni", xDrivers: "Fattori", xTeams: "Team", xMeasure: "Misura", xValue: "Valore", fileOut: "analisi-sondaggio",
-  },
-};
-const i18n = createI18n(T, "en");
-const $ = (id) => document.getElementById(id);
-const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-let answers = null, questionnaire = null, itemDims = {}, result = null, dims = [], outcomeName = null;
-const msg = (id, t) => { const el = $(id); el.textContent = t || ""; el.classList.toggle("is-shown", !!t); };
-const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-const reveal = (id) => $(id).scrollIntoView({ behavior: still ? "auto" : "smooth", block: "start" });
+const VIEWS = { data, results, teams, comments, compare, plans, documents };
+const i18n = createI18n(TEXT, "en"), t = i18n.t, $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
-const isScale = (h) => {
-  let n = 0;
-  for (const r of answers.rows.slice(0, 500)) {
-    const v = String(r[h] ?? "").trim();
-    if (!v) continue;
-    if (!/^[1-5]$/.test(v)) return false;
-    n++;
-  }
-  return n > 0;
-};
-const prefix = (h) => (String(h).match(/^([A-Za-z]+)[_\s.-]?\d/) || [null, null])[1];
-const guess = (headers, names) => headers.find((h) => names.includes(h.toLowerCase().replace(/[^a-z]/g, ""))) || "";
+// now, before, talk: { name, headers, rows }. items: what each question is. plans: base says which survey they start from.
+const fresh = () => ({ company: "", sample: false, names: { now: "", before: "" }, now: null, before: null, quest: null, talk: null,
+  roles: { now: {}, before: {}, talk: {} }, items: {}, outcome: "", plans: [], words: [] });
+const A = { i18n, t, $, esc, download, fresh, S: fresh(), view: "data", MIN: MIN_GROUP, lexicon: await fetch("./lexicon.json").then((r) => r.json()) };
 
-function setupColumns() {
-  const headers = answers.headers;
-  const items = headers.filter(isScale);
-  itemDims = {};
-  const qMap = {};
-  if (questionnaire) for (const r of questionnaire.rows) {
-    const id = String(r.item_id ?? r.item ?? r.id ?? "").trim(), dim = String(r.dimension ?? r.dimensione ?? "").trim();
-    if (id && dim) qMap[id] = dim;
-  }
-  for (const h of items) itemDims[h] = qMap[h] || prefix(h) || h;
-  const opts = (sel) => `<option value="">${esc(i18n.t("none"))}</option>` + headers.map((h) => `<option${h === sel ? " selected" : ""}>${esc(h)}</option>`).join("");
-  $("r-group").innerHTML = opts(guess(headers, ["teamid", "team", "department", "reparto", "dept", "group"]));
-  $("r-resp").innerHTML = opts(guess(headers, ["responded", "risposto", "response"]));
-  $("r-enps").innerHTML = opts(guess(headers, ["enps", "nps"]));
-  $("tab-items").innerHTML = `<thead><tr><th>${i18n.t("col")}</th><th>${i18n.t("dim")}</th></tr></thead><tbody>` +
-    items.map((h) => `<tr><td>${esc(h)}</td><td><input data-item="${esc(h)}" value="${esc(itemDims[h])}" list="dimlist"></td></tr>`).join("") + "</tbody>";
-  $("tab-items").querySelectorAll("input").forEach((el) => el.addEventListener("input", () => { itemDims[el.dataset.item] = el.value.trim(); drawOutcome(); }));
-  drawOutcome();
-  $("colonne").style.display = "block";
-  reveal("colonne");
-}
-function drawOutcome() {
-  const names = [...new Set(Object.values(itemDims).filter(Boolean))];
-  const current = $("r-outcome").value || names.find((n) => /engag|eng$|outcome/i.test(n)) || "";
-  $("r-outcome").innerHTML = `<option value="">${esc(i18n.t("none"))}</option>` + names.map((n) => `<option${n === current ? " selected" : ""}>${esc(n)}</option>`).join("");
-}
+// ---- words and figures ------------------------------------------------------------------------------------------
+const nb = (s) => s.replace(/ /g, "\u00a0");
+A.pct = (x, d = 0) => (x == null ? "–" : nb(i18n.percent(Math.abs(x) < 0.5 * 10 ** (-d - 2) ? 0 : x, d)).replace("-", "−"));
+A.n = (x, d = 0) => i18n.number(Math.abs(x) < 0.5 * 10 ** -d ? 0 : x, d).replace("-", "−");
+A.signed = (x, d = 1) => { const v = Math.round(x * 10 ** d) / 10 ** d; return `${v > 0 ? "+" : v < 0 ? "−" : ""}${i18n.number(Math.abs(v), d)}`; };
+A.points = (x) => t("points", { x: A.signed(x * 100) }).replace(/ /g, "\u00a0");
+A.enps = (x) => (x == null ? "–" : A.signed(x * 100, 0));
+A.range = ([a, b]) => t("range", { a: A.signed(a * 100), b: A.signed(b * 100) });
+A.dim = (name) => (name === "engagement" ? t("engagement") : name === "enps" ? "eNPS" : name);
+A.name = (k) => A.S.names[k] || t(k === "now" ? "nowName" : "beforeName");
+A.date = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString(i18n.lang === "it" ? "it-IT" : "en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+A.today = () => new Date().toISOString().slice(0, 10);
+A.fail = (text) => { const m = $("error"); m.textContent = text || ""; m.className = `s-msg is-error${text ? " is-shown" : ""}`; if (text) m.scrollIntoView({ block: "center" }); };
 
-// The columns that tell the header from a title standing above it
-const KNOWN = {
-  q: [{ key: "item_id", aliases: ["item", "id"] }, { key: "dimension", aliases: ["dimensione"] }],
-  a: [{ key: "response_id" }, { key: "team_id", aliases: ["team"] }, { key: "department", aliases: ["reparto", "dept"] },
-    { key: "country", aliases: ["paese"] }, { key: "responded", aliases: ["risposto"] }, { key: "enps", aliases: ["nps"] }],
-};
-async function load(file, which) {
-  msg("errore", "");
-  try {
-    const t = await readTable(file, { fields: KNOWN[which] });
-    if (!t.rows.length) return msg("errore", i18n.t("errEmpty"));
-    if (which === "q") { questionnaire = t; $("name-q").textContent = file.name; $("drop-q").classList.add("is-done"); if (answers) setupColumns(); return; }
-    answers = t; $("name-a").textContent = file.name; $("drop-a").classList.add("is-done"); setupColumns();
-  } catch (e) { msg("errore", i18n.t("errRead", { msg: e.message })); }
-}
-
-function run() {
-  msg("avviso", "");
-  const group = $("r-group").value, resp = $("r-resp").value, enps = $("r-enps").value;
-  outcomeName = $("r-outcome").value;
-  if (!group) return msg("avviso", i18n.t("errGroup"));
-  if (!Object.keys(itemDims).length) return msg("avviso", i18n.t("errItems"));
-  if (!outcomeName) return msg("avviso", i18n.t("errOutcome"));
-  const byDim = new Map();
-  for (const [item, d] of Object.entries(itemDims)) if (d) { if (!byDim.has(d)) byDim.set(d, []); byDim.get(d).push(item); }
-  const outcome = byDim.get(outcomeName) || [];
-  dims = [...byDim].filter(([d]) => d !== outcomeName);
-  if (!dims.length) return msg("avviso", i18n.t("errDims"));
-  const items = [...dims.flatMap(([, i]) => i), ...outcome];
-  const rows = answers.rows.map((r) => {
-    const vals = Object.fromEntries(items.map((i) => { const v = String(r[i] ?? "").trim(); return [i, /^[1-5]$/.test(v) ? Number(v) : null]; }));
-    const responded = resp ? /^(1|yes|si|sì|true|y)$/i.test(String(r[resp]).trim()) : true;
-    const e = enps ? String(r[enps] ?? "").trim() : "";
-    return { group: String(r[group] ?? "").trim() || "—", responded, enps: /^(10|[0-9])$/.test(e) ? Number(e) : null, items: vals };
-  });
-  result = analyse(rows, dims, outcome);
-  draw();
-  $("risultati").style.display = "block";
-  reveal("risultati");
-}
-
-const pct = (x, d = 0) => (x == null ? "–" : i18n.percent(x, d));
-function draw() {
-  const r = result;
-  $("kpis").innerHTML = [[i18n.t("kResp"), pct(r.response_rate, 1)], [i18n.t("kN"), i18n.number(r.respondents)],
-    [i18n.t("kEng"), pct(r.engagement.score)], [i18n.t("kEnps"), r.enps ? i18n.number(r.enps.score) : "–"]]
-    .map(([k, v]) => `<div class="s-kpi"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div></div>`).join("");
-  const rowsDim = [{ dimension: outcomeName, ...r.engagement }, ...r.dimensions];
-  $("tab-dim").innerHTML = `<thead><tr><th>${i18n.t("dDim")}</th><th class="num">${i18n.t("dScore")}</th><th class="num">${i18n.t("dCi")}</th><th class="num">${i18n.t("dN")}</th><th></th></tr></thead><tbody>` +
-    rowsDim.map((d, k) => `<tr><td>${k === 0 ? "<strong>" : ""}${esc(d.dimension)}${k === 0 ? "</strong>" : ""}</td><td class="num">${pct(d.score)}</td>
-      <td class="num">${d.ci ? `${pct(d.ci[0])}–${pct(d.ci[1])}` : "–"}</td><td class="num">${i18n.number(d.people)}</td>
-      <td style="width:28%"><span class="bar" style="width:${Math.round(100 * (d.score || 0))}%"></span></td></tr>`).join("") + "</tbody>";
-  if (r.drivers) {
-    $("drv-sub").textContent = i18n.t("drvSub", { n: i18n.number(r.drivers.n), r2: pct(r.drivers.r2) });
-    $("tab-drv").innerHTML = `<thead><tr><th>${i18n.t("wDim")}</th><th class="num">${i18n.t("wShare")}</th><th></th></tr></thead><tbody>` +
-      Object.entries(r.drivers.weights).sort((a, b) => b[1] - a[1]).map(([d, w]) => `<tr><td>${esc(d)}</td><td class="num">${pct(w)}</td>
-        <td style="width:40%"><span class="bar" style="width:${Math.round(100 * w)}%"></span></td></tr>`).join("") + "</tbody>";
-  } else { $("drv-sub").textContent = i18n.t("drvNone"); $("tab-drv").innerHTML = ""; }
-  const names = ["engagement", ...dims.map(([d]) => d)];
-  $("tab-grp").innerHTML = `<thead><tr><th>${i18n.t("gTeam")}</th><th class="num">${i18n.t("gN")}</th>${names.map((n) => `<th class="num">${esc(n === "engagement" ? i18n.t("engagement") : n)}</th>`).join("")}</tr></thead><tbody>` +
-    r.groups.map((g) => g.respondents == null
-      ? `<tr><td>${esc(g.group)}</td><td class="muted-cell" colspan="${names.length + 1}">${esc(i18n.t("hidden", { n: MIN_GROUP }))}</td></tr>`
-      : `<tr><td>${esc(g.group)}</td><td class="num">${g.respondents}</td>${names.map((n) => `<td class="num">${pct(g[n])}</td>`).join("")}</tr>`).join("") + "</tbody>";
-}
-
-function exportXlsx() {
-  const r = result, t = i18n.t, names = ["engagement", ...dims.map(([d]) => d)];
-  const sheets = [
-    { name: t("xSummary"), widths: [30, 14], rows: [[t("xMeasure"), t("xValue")], [t("kResp"), r.response_rate], [t("kN"), r.respondents],
-      [t("kEng"), r.engagement.score], [t("kEnps"), r.enps ? r.enps.score : null]] },
-    { name: t("xDims"), widths: [30, 12, 12, 12, 10], rows: [[t("dDim"), t("dScore"), "low", "high", t("dN")],
-      ...[{ dimension: outcomeName, ...r.engagement }, ...r.dimensions].map((d) => [d.dimension, d.score, d.ci?.[0] ?? null, d.ci?.[1] ?? null, d.people])] },
-    { name: t("xTeams"), widths: [24, 12, ...names.map(() => 14)], rows: [[t("gTeam"), t("gN"), ...names],
-      ...r.groups.map((g) => g.respondents == null ? [g.group, t("hidden", { n: MIN_GROUP })] : [g.group, g.respondents, ...names.map((n) => g[n])])] },
-  ];
-  if (r.drivers) sheets.splice(2, 0, { name: t("xDrivers"), widths: [30, 16], rows: [[t("wDim"), t("wShare")], ...Object.entries(r.drivers.weights)] });
-  download(writeXlsx(sheets), `${t("fileOut")}.xlsx`, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
-}
-
-$("file-a").addEventListener("change", (e) => e.target.files[0] && load(e.target.files[0], "a"));
-$("file-q").addEventListener("change", (e) => e.target.files[0] && load(e.target.files[0], "q"));
-for (const [id, w] of [["drop-a", "a"], ["drop-q", "q"]]) {
-  const el = $(id);
-  el.addEventListener("dragover", (e) => { e.preventDefault(); el.classList.add("is-over"); });
-  el.addEventListener("dragleave", () => el.classList.remove("is-over"));
-  el.addEventListener("drop", (e) => { e.preventDefault(); el.classList.remove("is-over"); if (e.dataTransfer.files[0]) load(e.dataTransfer.files[0], w); });
-}
-$("esempio").addEventListener("click", async () => {
-  const [a, q] = await Promise.all(["sample_survey_responses.csv", "sample_survey_instrument.csv"].map((f) => fetch(f)));
-  if (!a.ok || !q.ok) return msg("errore", i18n.t("errRead", { msg: a.status }));
-  await load(new File([await q.text()], "survey_instrument.csv"), "q");
-  await load(new File([await a.text()], "survey_responses.csv"), "a");
-  $("r-outcome").value = "Engagement (outcome)";
+// ---- the figures, computed once until something changes -----------------------------------------------------------
+let memo = new Map();
+A.once = (key, make) => { if (!memo.has(key)) memo.set(key, make()); return memo.get(key); };
+A.sets = () => A.once("sets", () => { const all = dimensions(A.S.items); return { outcome: (all.find(([d]) => d === A.S.outcome) || [0, []])[1], dims: all.filter(([d]) => d !== A.S.outcome) }; });
+A.named = () => [["engagement", A.sets().outcome], ...A.sets().dims];
+A.rows = (split) => A.once(`rows ${split || ""}`, () => { const rows = A.once("rows", () => toRows(A.S.now, A.S.roles.now, A.S.items)); return split ? rows.map((r) => ({ ...r, group: String(r.source[split] ?? "").trim() || "—" })) : rows; });
+A.res = (split) => A.once(`res ${split || ""}`, () => analyse(A.rows(split), A.sets().dims, A.sets().outcome));
+A.priorities = () => A.once("priorities", () => {
+  const r = A.res(); if (!r.drivers) return null;
+  return r.dimensions.map((d) => ({ name: d.dimension, score: d.score, weight: r.drivers.weights[d.dimension] })).filter((d) => d.score != null).sort((a, b) => b.weight * (1 - b.score) - a.weight * (1 - a.score));
 });
-$("calcola").addEventListener("click", run);
-$("scarica").addEventListener("click", exportXlsx);
-$("stampa").addEventListener("click", () => window.print());
+// The two surveys on the questions they share.
+A.pair = () => A.once("pair", () => {
+  if (!A.S.before) return null;
+  const alias = sameQuestions(A.S.items, A.S.before.headers), among = new Set(Object.keys(alias)), all = dimensions(A.S.items, among);
+  const first = toRows(A.S.before, A.S.roles.before, Object.fromEntries(Object.entries(A.S.items).filter(([q]) => among.has(q))), alias), second = A.rows();
+  const sets = [["engagement", (all.find(([d]) => d === A.S.outcome) || [0, []])[1]], ...all.filter(([d]) => d !== A.S.outcome)].filter(([, i]) => i.length && [first, second].every((rows) => rows.filter((r) => r.responded && i.some((q) => r.items[q] != null)).length >= A.MIN));
+  const missing = Object.entries(A.S.items).filter(([q, i]) => i.use && i.dim && !among.has(q)).map(([q]) => q);
+  const g1 = new Set(first.map((r) => r.group)), g2 = new Set(second.map((r) => r.group));
+  return { first, second, sets, enps: Boolean(A.S.roles.before.enps && A.S.roles.now.enps), missing, gone: [...g1].filter((g) => !g2.has(g)), born: [...g2].filter((g) => !g1.has(g)), both: [...g1].filter((g) => g2.has(g)) };
+});
+A.changes = () => A.once("changes", () => { const p = A.pair(); return follow.changes(p.first, p.second, p.enps ? [...p.sets, ["enps", []]] : p.sets); });
+A.teamChanges = (name) => A.once(`tc ${name}`, () => { const p = A.pair(), set = p.sets.find(([d]) => d === name); return set ? follow.teamChanges(p.first, p.second, name, set[1]) : []; });
+A.rolesOf = (plan) => {
+  const role = { ...plan.role };
+  for (const o of A.S.plans) if (o !== plan && o.base === plan.base && o.dimension === plan.dimension) for (const [g, r] of Object.entries(o.role)) if (r === "plan" && !role[g]) role[g] = "other_plan";
+  return role;
+};
+A.evaluate = (plan) => A.once(`plan ${plan.id}`, () => {
+  if (plan.base !== "before" || !A.S.before || !plan.dimension) return null;
+  const teamsOf = A.teamChanges(plan.dimension);
+  if (!teamsOf.length) return null;
+  const role = A.rolesOf(plan), e = follow.evaluatePlan(teamsOf, role), other = follow.evaluatePlan(A.teamChanges("engagement"), role, e.against);
+  const p = A.pair(), rate = (rows, k) => { const r = rows.filter((x) => role[x.group] === k); return r.length ? r.filter((x) => x.responded).length / r.length : null; };
+  const drop = ["plan", "waiting"].map((k) => rate(p.second, k) - rate(p.first, k));
+  return { ...e, engagement: other, uneven: e.against === "waiting" && Math.abs(drop[0] - drop[1]) > 0.1 };
+});
+A.follow = follow;
+A.shown = () => A.once("shown", () => shownGroups(A.rows()));
+A.talk = () => A.once("talk", () => {
+  const S = A.S, m = S.roles.talk;
+  if (!S.talk || !m.comment_text) return null;
+  const rows = S.talk.rows.map((r, i) => ({ text: String(r[m.comment_text] ?? "").trim(), who: m.response_id ? String(r[m.response_id] ?? "").trim() || `row ${i}` : `row ${i}`, question: m.question ? String(r[m.question] ?? "").trim() : "" })).filter((r) => r.text);
+  return readComments(rows.map((r) => r.text), A.lexicon, S.words).map((x, i) => ({ ...rows[i], ...x }));
+});
+
+// ---- what the page shows ------------------------------------------------------------------------------------------
+let dirty = false, fileName = "";
+A.ready = () => Boolean(A.S.now && A.res().engagement.score != null);
+A.changed = () => { memo = new Map(); dirty = true; chrome(); };
+A.touched = () => { dirty = true; chrome(); };
+A.render = () => { VIEWS[A.view].render(A); chrome(); };
+function chrome() {
+  const ok = A.ready();
+  document.querySelectorAll("#line button").forEach((b) => {
+    b.disabled = b.dataset.v !== "data" && !ok;
+    if (b.dataset.v === A.view) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  });
+  document.querySelectorAll("[data-view]").forEach((v) => { v.hidden = v.dataset.view !== A.view; });
+  const any = Boolean(A.S.now || A.S.before);
+  $("save").disabled = $("clear").disabled = !any;
+  $("save-state").textContent = !any || A.S.sample ? "" : dirty ? t("unsaved") : fileName ? t("saved") : "";
+  document.title = A.S.company ? `${A.S.company} · ${t("docTitle")}` : t("docTitle");
+}
+A.go = (view, push = true) => {
+  if (!VIEWS[view] || (view !== "data" && !A.ready())) view = "data";
+  A.view = view;
+  A.render();
+  if (push) { history.pushState({ view }, "", `#${view}`); scrollTo({ top: 0 }); }
+  document.querySelector(`#line [data-v="${view}"]`).scrollIntoView({ block: "nearest", inline: "center" });
+};
+// Buttons that lead to another section, wherever a section draws them.
+document.addEventListener("click", (e) => { const b = e.target.closest?.("[data-go]"); if (b) A.go(b.dataset.go); });
+document.querySelectorAll("#line button").forEach((b) => b.addEventListener("click", () => A.go(b.dataset.v)));
+addEventListener("popstate", () => A.go(location.hash.slice(1) || "data", false));
+$("company").addEventListener("input", (e) => { A.S.company = e.target.value.trim(); A.touched(); });
+
+// a small label beside the pointer, for the charts
+const tip = $("tip");
+document.addEventListener("pointermove", (e) => {
+  const at = e.target.closest?.("[data-tip]");
+  tip.hidden = !at;
+  if (!at) return;
+  tip.textContent = at.dataset.tip;
+  const r = tip.getBoundingClientRect();
+  tip.style.left = `${Math.min(innerWidth - r.width - 8, e.clientX + 14)}px`;
+  tip.style.top = `${e.clientY + 20 + r.height > innerHeight ? e.clientY - r.height - 12 : e.clientY + 20}px`;
+});
+
+// ---- the working file ---------------------------------------------------------------------------------------------
+const dialog = $("dialog");
+let onPassword = null;
+function ask(title, text, twice, action) {
+  $("dialog-title").textContent = $("dialog-ok").textContent = title;
+  $("dialog-text").textContent = text;
+  $("twice").hidden = $("password-help").hidden = !twice;
+  $("password").value = $("password-2").value = "";
+  $("password").autocomplete = twice ? "new-password" : "current-password";
+  $("dialog-error").className = "s-msg is-error";
+  onPassword = action;
+  dialog.showModal();
+}
+$("dialog-cancel").addEventListener("click", () => dialog.close());
+$("dialog-form").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  $("dialog-ok").disabled = true;
+  try { await onPassword($("password").value); dialog.close(); } catch (err) {
+    $("dialog-error").textContent = { short: t("eShort"), different: t("eDifferent"), format: t("e_format"), version: t("e_version"), password: t("e_password") }[err.message] || err.message;
+    $("dialog-error").className = "s-msg is-error is-shown";
+  } finally { $("dialog-ok").disabled = false; }
+});
+$("save").addEventListener("click", () => ask(t("lSaveT"), t("lSaveP"), true, async (pw) => {
+  if (pw.length < wf.MIN_PASSWORD) throw new Error("short");
+  if (pw !== $("password-2").value) throw new Error("different");
+  fileName = `${t("fileName")}_${A.today()}.survey`;
+  download(await wf.lock({ state: A.S }, pw), fileName, "application/json");
+  dirty = false;
+  chrome();
+}));
+$("open").addEventListener("click", () => $("file-work").click());
+$("file-work").addEventListener("change", async (e) => {
+  const f = e.target.files[0];
+  e.target.value = "";
+  if (!f) return;
+  const text = await f.text();
+  ask(t("lOpenT"), t("lOpenP"), false, async (pw) => {
+    const { state } = await wf.unlock(text, pw);
+    A.S = { ...fresh(), ...state };
+    fileName = f.name;
+    A.fail("");
+    A.changed();
+    dirty = false;
+    $("company").value = A.S.company;
+    A.go(A.ready() ? "results" : "data");
+  });
+});
+A.reset = () => { A.S = { ...fresh(), company: A.S.company }; fileName = ""; memo = new Map(); };
+$("clear").addEventListener("click", () => {
+  if (!confirm(t("clearAsk"))) return;
+  A.S.company = $("company").value = "";
+  A.reset(); A.fail(""); dirty = false;
+  A.go("data");
+});
+addEventListener("beforeunload", (e) => { if (dirty && (A.S.now || A.S.before) && !A.S.sample) e.preventDefault(); });
+
+// ---- start --------------------------------------------------------------------------------------------------------
 i18n.apply();
-i18n.onChange(() => { if (answers) { const sel = ["r-group", "r-resp", "r-enps"].map((i) => $(i).value), o = $("r-outcome").value;
-  setupColumns(); ["r-group", "r-resp", "r-enps"].forEach((i, k) => ($(i).value = sel[k])); $("r-outcome").value = o; } if (result) draw(); });
+i18n.onChange(() => A.render());
+matchMedia("(max-width: 599px)").addEventListener("change", () => A.render());
+data.start(A);
+document.querySelectorAll("[data-wait]").forEach((b) => { b.disabled = false; });
+A.render();
+if (location.protocol === "https:" && "serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

@@ -7,11 +7,28 @@
 export const MIN_GROUP = 5;
 const REPS = 1000, SEED = 31, MIN_DRIVER_RESPONDENTS = 50, MIN_DRIVER_GROUPS = 5;
 
+// The page's random numbers (xorshift32), the same sequence in Python: index(n) is a whole number below n.
+export function generator(seed) {
+  let state = seed >>> 0 || SEED;
+  return (n) => { state ^= state << 13; state >>>= 0; state ^= state >>> 17; state ^= state << 5; state >>>= 0; return state % n; };
+}
+
+// The groups whose results may be read: five respondents or more, and never leaving a hidden rest smaller than five,
+// which the total minus the groups on the page would give away.
+export function shownGroups(rows) {
+  const count = new Map();
+  for (const r of rows) count.set(r.group, (count.get(r.group) || 0) + (r.responded ? 1 : 0));
+  const order = [...count.keys()].sort((a, b) => count.get(a) - count.get(b) || (a < b ? -1 : 1));
+  const small = order.filter((g) => count.get(g) < MIN_GROUP), rest = order.slice(small.length);
+  let hidden = small.reduce((s, g) => s + count.get(g), 0);
+  while (rest.length && hidden > 0 && hidden < MIN_GROUP) hidden += count.get(rest.shift());
+  return new Set(rest);
+}
+
 export function bootstrap(values, clusters) {
   if (!values.length) return null;
   if (values.length === 1) return [values[0], values[0]];
-  let state = SEED >>> 0;
-  const index = (n) => { state ^= state << 13; state >>>= 0; state ^= state >>> 17; state ^= state << 5; state >>>= 0; return state % n; };
+  const index = generator(SEED);
   const groups = new Map();
   values.forEach((v, i) => { if (!groups.has(clusters[i])) groups.set(clusters[i], []); groups.get(clusters[i]).push(v); });
   const draws = [];
@@ -29,9 +46,9 @@ export function bootstrap(values, clusters) {
   return [draws[Math.floor(0.025 * (REPS - 1))], draws[Math.ceil(0.975 * (REPS - 1))]];
 }
 
-const mean = (xs) => xs.reduce((s, v) => s + v, 0) / xs.length;
-const answers = (r, items) => items.map((i) => r.items[i]).filter((v) => v != null && v !== 0);
-const share = (a) => (a.length ? a.filter((v) => v >= 4).length / a.length : null);
+export const mean = (xs) => xs.reduce((s, v) => s + v, 0) / xs.length;
+export const answers = (r, items) => items.map((i) => r.items[i]).filter((v) => v != null && v !== 0);
+export const share = (a) => (a.length ? a.filter((v) => v >= 4).length / a.length : null);
 
 // ---------------------------------------------------------------- Johnson's relative weights (statlib.py)
 function zscores(xs) {
@@ -99,24 +116,26 @@ export function analyse(rows, dims, outcome) {
   const scored = (items) => {
     const vals = [], clus = [];
     for (const r of resp) { const s = share(answers(r, items)); if (s != null) { vals.push(s); clus.push(r.group); } }
-    return [vals, clus];
+    return vals.length >= MIN_GROUP ? [vals, clus] : [[], []];          // nor a company figure from four people
   };
   const [ev, ec] = scored(outcome);
   out.engagement = { score: ev.length ? mean(ev) : null, people: ev.length, ci: bootstrap(ev, ec) };
   out.dimensions = dims.map(([d, items]) => { const [v, c] = scored(items); return { dimension: d, score: v.length ? mean(v) : null, people: v.length, ci: bootstrap(v, c) }; });
   const rated = resp.map((r) => r.enps).filter((e) => e != null);
   out.enps = null;
-  if (rated.length) {
+  if (rated.length >= MIN_GROUP) {
     const pro = rated.filter((e) => e >= 9).length, det = rated.filter((e) => e <= 6).length;
     out.enps = { score: (pro - det) / rated.length * 100, rated: rated.length, promoters: pro, detractors: det };
   }
-  out.groups = [...new Set(rows.map((r) => r.group))].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0)).map((g) => {
-    const members = resp.filter((r) => r.group === g), invited = rows.filter((r) => r.group === g).length;
-    if (members.length < MIN_GROUP) return { group: g, invited, respondents: null };
+  const shown = shownGroups(rows), byGroup = new Map();
+  for (const r of rows) { if (!byGroup.has(r.group)) byGroup.set(r.group, []); byGroup.get(r.group).push(r); }
+  out.groups = [...byGroup.keys()].sort((a, b) => (a < b ? -1 : a > b ? 1 : 0)).map((g) => {
+    const members = byGroup.get(g).filter((r) => r.responded), invited = byGroup.get(g).length;
+    if (!shown.has(g)) return { group: g, invited, respondents: null };
     const entry = { group: g, invited, respondents: members.length };
     for (const [name, items] of [["engagement", outcome], ...dims]) {
       const s = members.map((r) => share(answers(r, items))).filter((x) => x != null);
-      entry[name] = s.length ? mean(s) : null;
+      entry[name] = s.length >= MIN_GROUP ? mean(s) : null;
     }
     return entry;
   });

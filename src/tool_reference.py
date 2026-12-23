@@ -8,7 +8,9 @@ an eNPS column. These are the same definitions as the read-out:
   - a respondent's favourable share in a dimension is the share of their answers at 4 or 5;
   - a score is the mean of respondents' shares, its interval a percentile bootstrap that resamples groups,
     drawn with the xorshift generator the dashboard uses so JavaScript can reproduce it exactly;
-  - groups under five respondents are never shown;
+  - groups under five respondents are never shown, and neither is the next smallest one when the hidden ones together
+    are fewer than five: otherwise the total minus the groups on the page gives them away;
+  - in a group that is shown, a dimension fewer than five people answered is not;
   - key drivers are Johnson's relative weights of the dimension means on the engagement mean, run only with
     50 complete respondents in five or more groups.
 
@@ -77,6 +79,19 @@ def share(answers: list[int]) -> float | None:
     return sum(1 for a in answers if a >= 4) / len(answers) if answers else None
 
 
+def shown_groups(rows: list[dict]) -> set[str]:
+    """The groups whose results may be read."""
+    count = dict.fromkeys((r["group"] for r in rows), 0)
+    for r in rows:
+        count[r["group"]] += bool(r["responded"])
+    order = sorted(count, key=lambda g: (count[g], g))
+    hidden = [g for g in order if count[g] < MIN_GROUP]
+    rest = order[len(hidden):]
+    while rest and 0 < sum(count[g] for g in hidden) < MIN_GROUP:
+        hidden.append(rest.pop(0))
+    return set(rest)
+
+
 def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) -> dict:
     """rows: {"group", "responded", "enps", "items": {item: 1-5 or None}}; dims: dimension -> items, in order."""
     resp = [r for r in rows if r["responded"]]
@@ -90,7 +105,7 @@ def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) ->
             if s is not None:
                 vals.append(s)
                 clus.append(r["group"])
-        return vals, clus
+        return (vals, clus) if len(vals) >= MIN_GROUP else ([], [])          # nor a company figure from four people
 
     vals, clus = scored(outcome)
     out["engagement"] = {"score": mean(vals) if vals else None, "people": len(vals), "ci": bootstrap(vals, clus)}
@@ -101,21 +116,22 @@ def analyse(rows: list[dict], dims: dict[str, list[str]], outcome: list[str]) ->
                                   "ci": bootstrap(v, c)})
     rated = [r["enps"] for r in resp if r.get("enps") is not None]
     out["enps"] = None
-    if rated:
+    if len(rated) >= MIN_GROUP:
         pro, det = sum(1 for e in rated if e >= 9), sum(1 for e in rated if e <= 6)
         out["enps"] = {"score": (pro - det) / len(rated) * 100, "rated": len(rated), "promoters": pro, "detractors": det}
 
     out["groups"] = []
+    shown = shown_groups(rows)
     for g in sorted({r["group"] for r in rows}):
         members = [r for r in resp if r["group"] == g]
         invited = sum(1 for r in rows if r["group"] == g)
-        if len(members) < MIN_GROUP:
+        if g not in shown:
             out["groups"].append({"group": g, "invited": invited, "respondents": None})
             continue
         entry = {"group": g, "invited": invited, "respondents": len(members)}
         for name, items in [("engagement", outcome), *dims.items()]:
             s = [x for r in members if (x := share([r["items"][i] for i in items if r["items"].get(i)])) is not None]
-            entry[name] = mean(s) if s else None
+            entry[name] = mean(s) if len(s) >= MIN_GROUP else None
         out["groups"].append(entry)
 
     # Key drivers: respondent dimension means (1-5) against the engagement mean, complete cases only
@@ -172,15 +188,24 @@ def random_case(rng: random.Random) -> tuple[list[dict], dict, list[str]]:
     return rows, dims, outcome
 
 
+def settled(x):
+    """Ten significant digits: the last ones depend on the processor and on how each Python version adds."""
+    if isinstance(x, float):
+        return float(f"{x:.10g}") if abs(x) > 1e-12 else 0.0
+    if isinstance(x, dict):
+        return {k: settled(v) for k, v in x.items()}
+    return [settled(v) for v in x] if isinstance(x, (list, tuple)) else x
+
+
 def write_vectors() -> int:
     rng = random.Random(2026)
     rows, dims, outcome = repo_case()
     cases = [{"name": "repository data", "source": "data", "dims": list(dims.items()), "outcome": outcome,
-              "result": analyse(rows, dims, outcome)}]
+              "result": settled(analyse(rows, dims, outcome))}]
     for k in range(25):
         rows, dims, outcome = random_case(rng)
         cases.append({"name": f"random {k + 1}", "rows": rows, "dims": list(dims.items()), "outcome": outcome,
-                      "result": analyse(rows, dims, outcome)})
+                      "result": settled(analyse(rows, dims, outcome))})
     VECTORS.parent.mkdir(parents=True, exist_ok=True)
     VECTORS.write_text(json.dumps({"cases": cases}, sort_keys=True, separators=(",", ":")) + "\n", encoding="utf-8")
     return len(cases)

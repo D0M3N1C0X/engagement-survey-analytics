@@ -628,6 +628,40 @@ def make_comments(responses: list[dict]) -> list[dict]:
     return comments
 
 
+def translate_comment(text: str, lang: str, bank: dict[str, dict[str, str]]) -> str:
+    """The same comment in another language, piece by piece: every sentence the generator can write has its translation."""
+    out, rest = [], text
+    while rest:
+        piece = next((p for p in bank if rest.lower().startswith(p.lower())), None)
+        if piece is None:
+            raise ValueError(f"no translation for: {rest}")
+        out.append(bank[piece][lang].strip())
+        rest = rest[len(piece):].lstrip()
+    return " ".join(out)
+
+
+def second_wave_comments(rows: list[dict]) -> list[dict]:
+    """The comments of the second survey, each in the language its author works in.
+
+    Managers and senior leaders write in English, everyone else in the language of their country. A separate random
+    stream, drawn after everything else."""
+    global rng
+    rng = random.Random(SEED + 4)
+    with (DATA / "comments" / "translations.psv").open(encoding="utf-8") as fh:
+        head, *lines = [line.rstrip("\n").split("|") for line in fh]
+    bank = {line[0]: dict(zip(head, line, strict=True)) for line in lines}
+    people = {r["response_id"]: r for r in rows}
+    comments = make_comments(rows)
+    for c in comments:
+        who = people[c["response_id"]]
+        c["comment_id"] = "W2-" + c["comment_id"]
+        c["team_id"] = who["team_id"]
+        c["_language"] = "en" if who["job_level"] in ("Manager", "Senior leader") else who["country"].lower()
+        if c["_language"] != "en":
+            c["comment_text"] = translate_comment(c["comment_text"], c["_language"], bank)
+    return comments
+
+
 def comment_probability(row: dict) -> float:
     """Unhappy people and long-tenure people write more; new joiners write less."""
     p = 0.42 - 0.12 * row["_engagement"]
@@ -832,6 +866,12 @@ def main() -> None:
     write_csv(DATA / "action_truth.csv", [{"dimension": "Manager Support", "true_effect": round(truth, 6)}])
     print(f"survey_responses_wave2 : {len(wave2):>6,} invited, {sum(r['responded'] for r in wave2):,} responded; "
           f"{sum(a['action'] for a in actions)} teams had the action plan (true effect +{truth:.1%})")
+
+    spoken = second_wave_comments(wave2)
+    write_csv(DATA / "survey_comments_wave2.csv", spoken)
+    write_csv(DATA / "comment_themes_truth_wave2.csv",
+              [{"comment_id": c["comment_id"], "true_language": c["_language"], "true_themes": "; ".join(c["_true_themes"]),
+                "true_tone": c["_true_tone"]} for c in spoken])
 
     # What the whole invite list would have answered, from the generator's own probabilities: the yardstick for the
     # non-response analysis. Derived from rows already drawn, so it uses no random numbers.
