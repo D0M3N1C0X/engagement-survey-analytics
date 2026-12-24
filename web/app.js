@@ -7,6 +7,7 @@ import * as follow from "./followup.js";
 import { readComments } from "./comments.js";
 import { dimensions, sameQuestions, toRows } from "./survey.js";
 import { TEXT } from "./text.js";
+import { onChange, peek } from "./shelf/peek.js";
 import * as wf from "./workfile.js";
 import * as data from "./ws/data.js";
 import * as results from "./ws/results.js";
@@ -84,6 +85,13 @@ A.talk = () => A.once("talk", () => {
   const rows = S.talk.rows.map((r, i) => ({ text: String(r[m.comment_text] ?? "").trim(), who: m.response_id ? String(r[m.response_id] ?? "").trim() || `row ${i}` : `row ${i}`, question: m.question ? String(r[m.question] ?? "").trim() : "" })).filter((r) => r.text);
   return readComments(rows.map((r) => r.text), A.lexicon, S.words).map((x, i) => ({ ...rows[i], ...x }));
 });
+
+// The staff list another HR tool may have kept on this device. This page reads only how many people it counts and on which
+// day, never the list: with a file that holds only the people who answered, that is enough to estimate the response rate.
+let staff = null;
+const lookAtStaff = async () => { const x = await peek(); staff = x && x.people >= A.MIN ? { people: x.people, asOf: x.asOf } : null; };
+A.known = () => Boolean(A.S.roles.now.responded) || A.res().respondents < A.res().invited;
+A.estimate = () => (staff && A.S.now && !A.S.sample && !A.known() ? { ...staff, rate: A.res().respondents <= staff.people ? A.res().respondents / staff.people : null } : null);
 
 // ---- what the page shows ------------------------------------------------------------------------------------------
 let dirty = false, fileName = "";
@@ -189,6 +197,8 @@ i18n.apply();
 i18n.onChange(() => A.render());
 matchMedia("(max-width: 599px)").addEventListener("change", () => A.render());
 data.start(A);
+onChange(() => lookAtStaff().then(A.render));
+lookAtStaff().then(() => { if (staff) A.render(); });
 document.querySelectorAll("[data-wait]").forEach((b) => { b.disabled = false; });
 A.render();
 if (location.protocol === "https:" && "serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

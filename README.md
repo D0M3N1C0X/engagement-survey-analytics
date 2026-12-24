@@ -87,7 +87,9 @@ leaves the computer.
 | **Documents** | A Word note for management, an Excel workbook, one Word page per team |
 
 No figure comes from fewer than five answers, and when hiding one team would let you work it out from the total, a second
-is hidden too. The work can be saved in one file encrypted with your password.
+is hidden too. The work can be saved in one file encrypted with your password. When the file holds only the people who
+answered and another HR tool keeps your [staff list](https://d0m3n1c0x.github.io/staff/) on the device, the response rate is
+estimated from its number of people, the only thing this page can read of it.
 
 Every calculation has a twin in Python and CI compares the two on this repository's data and on random surveys:
 [`src/tool_reference.py`](src/tool_reference.py) for the scores (3,782 values), [`src/survey_followup.py`](src/survey_followup.py)

@@ -3,6 +3,11 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
+## [Unreleased]
+
+- **An estimated response rate** for files that hold only the people who answered, when another HR tool of the site keeps
+  the staff list on the device. Only the number of people comes through, never the list.
+
 ## [3.0.0] - 2026-12-24: from one survey to the next
 
 **The browser tool becomes a product: Employee survey.** Seven sections in English and Italian, on the same address.

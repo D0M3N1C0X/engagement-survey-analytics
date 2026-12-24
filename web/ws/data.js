@@ -103,6 +103,8 @@ function check() {
   else if (A.res().engagement.score == null) add("stop", t("k_few", { m: A.MIN }));
   if (!A.sets().dims.length) add("look", t("k_dims"));
   if (!S.roles.now.team) add("look", t("k_team"));
+  const guess = A.sets().outcome.length ? A.estimate() : null;
+  if (guess) add(guess.rate ? "ok" : "look", t(guess.rate ? "k_staff" : "k_staffOver", { a: A.n(A.res().respondents), b: A.n(guess.people), d: A.date(guess.asOf) }));
   for (const h of S.now.headers.filter((x) => PERSONAL.test(normalise(x)))) add("look", t("k_personal", { d: h }));
   if (S.roles.now.id) {
     const seen = new Map(); for (const r of S.now.rows) { const v = String(r[S.roles.now.id] ?? "").trim(); if (v) seen.set(v, (seen.get(v) || 0) + 1); }

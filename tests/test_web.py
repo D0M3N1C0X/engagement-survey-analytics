@@ -46,6 +46,13 @@ class Site(unittest.TestCase):
         self.assertEqual(sorted(files - {"sw.js"} - listed), [])
         self.assertEqual(sorted(listed - files), [])
 
+    def test_the_staff_list_cannot_be_opened_from_here(self):
+        self.assertEqual([p.name for p in (WEB / "shelf").iterdir()], ["peek.js"])
+        text = (WEB / "shelf" / "peek.js").read_text(encoding="utf-8")
+        self.assertIsNone(re.search(r"decrypt|deriveKey|crypto", text))
+        imports = re.findall(r'import \{([^}]*)\} from "\./shelf/', (WEB / "app.js").read_text(encoding="utf-8"))
+        self.assertEqual(imports, [" onChange, peek "])
+
     def test_nothing_comes_from_or_goes_outside(self):
         self.assertIsNone(re.search(r'(src|href)="https?://(?!github\.com/D0M3N1C0X/)', PAGE))
         self.assertIn("connect-src 'self'", PAGE)

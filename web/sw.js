@@ -3,7 +3,7 @@
 const CACHE = "employee-survey-tool", SCOPE = new URL(self.registration.scope);
 const FILES = ["./", "index.html", "app.css", "app.js", "survey.js", "engine.js", "followup.js", "comments.js", "lexicon.json", "text.js", "charts.js",
   "docx.js", "workfile.js", "ws/data.js", "ws/results.js", "ws/teams.js", "ws/comments.js", "ws/compare.js", "ws/plans.js", "ws/documents.js",
-  "design/strumenti.css", "design/i18n.js", "design/table.js", "design/xlsx.js", "sample_survey_responses.csv", "sample_survey_responses_wave2.csv",
+  "shelf/peek.js", "design/strumenti.css", "design/i18n.js", "design/table.js", "design/xlsx.js", "sample_survey_responses.csv", "sample_survey_responses_wave2.csv",
   "sample_survey_instrument.csv", "sample_survey_comments.csv", "sample_team_actions.csv", "template_answers.csv", "template_questionnaire.csv",
   "template_comments.csv", "template_plans.csv",
   "fonts/cabin-latin-wght-normal.woff2", "fonts/cabin-latin-ext-wght-normal.woff2", "icon.svg", "manifest.webmanifest"];
