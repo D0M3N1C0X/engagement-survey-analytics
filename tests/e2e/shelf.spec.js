@@ -36,6 +36,7 @@ test("a file with only the people who answered gets an estimated response rate",
   const rate = await results(page);
   await expect(rate).toContainText("≈ 50%");
   await expect(rate).toContainText("30 Nov 2026");
+  await expect(page.locator("#view-results .warn").first()).toContainText("Only ≈ 50% answered");
 });
 
 test("more answers than people, or no list at all: no estimate", async ({ page }) => {
