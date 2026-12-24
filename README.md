@@ -408,7 +408,7 @@ push to `main`.
   <img alt="Map of the portfolio with engagement-survey-analytics highlighted: takes from hr-people-analytics, excel-twin; gives to nothing, it is where the chain ends." src="https://d0m3n1c0x.github.io/map/img/engagement-survey-analytics-light.svg" width="100%">
 </picture></a>
 
-**On its own:** A survey analysed end to end: non-response bias, key drivers with bootstrap stability, a text pipeline scored against labelled data, and a dashboard that hides groups under five respondents.
+**On its own:** A survey analysed end to end: non-response bias, key drivers with bootstrap stability, a text pipeline scored against labelled data, a dashboard that hides groups under five respondents, and a browser tool that compares two surveys and tells whether the action plans worked.
 **In the system:** It surveys Velatura's own people, team by team in the org chart of hr-people-analytics, and the link it finds there holds in the employee file too: low engagement goes with 1.77 times the odds of resigning.
 
 | | |

@@ -3,7 +3,7 @@
 What changed in the analysis, newest first. Figures move only when the data or the method does, and every change
 that moves a published number says so here.
 
-## [3.0.0] - Unreleased: from one survey to the next
+## [3.0.0] - 2026-12-24: from one survey to the next
 
 **The browser tool becomes a product: Employee survey.** Seven sections in English and Italian, on the same address.
 No figure already published in the read-out moves.
