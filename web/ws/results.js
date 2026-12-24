@@ -10,16 +10,16 @@ export const sentence = (A) => {
 };
 export function kpis(A) {
   const { t } = A, r = A.res(), c = A.S.before && A.pair().sets.length ? A.changes() : [], vs = (k) => { const x = c.find((m) => m.measure === k); return x?.change == null ? "" : t("vsBefore", { x: k === "enps" ? A.enps(x.change) : A.points(x.change), b: A.name("before") }); };
-  const known = Boolean(A.S.roles.now.responded) || r.respondents < r.invited;
+  const known = A.known(), guess = A.estimate();
   return [[t("engagement"), A.pct(r.engagement.score), vs("engagement") || t("favourable"), true],
-    [t("kResp"), known ? A.pct(r.response_rate) : "–", known ? t("kRespSub", { a: A.n(r.respondents), b: A.n(r.invited) }) : t("kRespNone")],
+    [t("kResp"), known ? A.pct(r.response_rate) : guess?.rate ? `≈ ${A.pct(guess.rate)}` : "–", known ? t("kRespSub", { a: A.n(r.respondents), b: A.n(r.invited) }) : guess?.rate ? t("kRespStaff", { b: A.n(guess.people), d: A.date(guess.asOf) }) : t("kRespNone")],
     ["eNPS", r.enps ? A.signed(r.enps.score, 0) : "–", r.enps ? vs("enps") || t("kEnpsSub", { p: A.pct(r.enps.promoters / r.enps.rated), d: A.pct(r.enps.detractors / r.enps.rated) }) : t("kEnpsNone")],
     [t("kPeople"), A.n(r.respondents), t("kTeams", { n: A.n(A.shown().size) })]];
 }
 export function render(A) {
   const { t, esc, $ } = A, r = A.res(), top = A.priorities(), lead = { dimension: "engagement", ...r.engagement };
   const rows = [lead, ...r.dimensions.filter((d) => d.score != null).sort((a, b) => b.score - a.score)], ci = (d) => (d.ci ? `${A.pct(d.ci[0])}–${A.pct(d.ci[1])}` : "–");
-  const known = Boolean(A.S.roles.now.responded) || r.respondents < r.invited, act = top?.slice(0, 2).map((d) => d.name) || [];
+  const known = A.known(), act = top?.slice(0, 2).map((d) => d.name) || [];
   const cx = top ? top.reduce((s, d) => s + d.score, 0) / top.length : 0, cy = top ? 1 / top.length : 0;
   $("view-results").innerHTML = `<h1 class="view-title">${esc(t("reTitle", { s: A.name("now") }))}</h1>
   <div class="s-kpis">${kpis(A).map(([k, v, s, on]) => `<div class="s-kpi ${on ? "is-lead" : ""}"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><small>${esc(s)}</small></div>`).join("")}</div>

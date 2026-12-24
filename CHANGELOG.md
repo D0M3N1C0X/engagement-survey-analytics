@@ -21,6 +21,8 @@ No figure already published in the read-out moves.
   the total would give them away. A topic, eNPS or company score from fewer than five answers is hidden too.
 - [`src/survey_followup.py`](src/survey_followup.py), [`src/comment_themes.py`](src/comment_themes.py): the references in Python;
   `tests/e2e/`: the page in a real browser; `tools/build_site.py`: the site that is tested is the one published.
+- **An estimated response rate** for files that hold only the people who answered, when another HR tool of the site keeps
+  the staff list on the device. Only the number of people comes through, never the list.
 - New data: `survey_comments_wave2.csv` with its labels, and `data/comments/`. The other files are unchanged.
 
 Fixed: the playbook, the methodology and the evaluation template still quoted the action plan and the exits as they were before 2.0.0
