@@ -1,9 +1,11 @@
-// strumenti-design 1.1.1 · xlsx.js
+// strumenti-design 2.0.0 · xlsx.js
 // Reads and writes .xlsx files in the browser with no library: an .xlsx is a zip of XML files, and the browser
 // already knows how to inflate zip entries (DecompressionStream "deflate-raw"). Nothing is sent anywhere.
 //
 //   readXlsx(arrayBuffer)  -> [{ name, rows: [[cell, ...], ...] }]   one entry per sheet, in workbook order
 //   writeXlsx(sheets)      -> Uint8Array of a valid .xlsx            sheets: [{ name, rows, widths?, header? }]
+//
+// A cell to write is a value, or { v, s, f }: s one of STYLE's names, f a formula (without "=") whose cached value is v.
 //
 // Cells come back as numbers, booleans or strings; cells formatted as dates come back as "YYYY-MM-DD". Formulas
 // return their cached value when the file was saved by Excel, LibreOffice or Google Sheets.
@@ -146,12 +148,13 @@ const unescapeXml = (s) => s.replace(/&(#x[0-9a-f]+|#\d+|\w+);/gi, (m, e) =>
   e[0] === "#" ? String.fromCodePoint(e[1].toLowerCase() === "x" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10))
     : ENTITY[e] ?? m);
 const attr = (tag, name) => { const m = tag.match(new RegExp(`\\s${name}="([^"]*)"`)); return m ? unescapeXml(m[1]) : null; };
-const textOf = (xml) => [...xml.matchAll(/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g)].map((m) => unescapeXml(m[1])).join("");
+// Japanese files repeat each word in phonetic script (rPh): not part of the text.
+const textOf = (xml) => [...xml.replace(/<rPh\b[\s\S]*?<\/rPh>/g, "").matchAll(/<t(?:\s[^>]*)?>([\s\S]*?)<\/t>/g)].map((m) => unescapeXml(m[1])).join("");
 
 // Built-in number formats that Excel shows as dates (ECMA-376, 18.8.30), and custom formats with date parts.
 const DATE_IDS = new Set([14, 15, 16, 17, 18, 19, 20, 21, 22, 27, 30, 36, 45, 46, 47, 50, 57]);
 function isDateFormat(code) {
-  const s = code.replace(/"[^"]*"|\[[^\]]*\]|\\./g, "");
+  const s = code.split(";")[0].replace(/"[^"]*"|\[[^\]]*\]|\\.|_./g, "");         // _x is a space as wide as x: "_D_M" is no date
   return /[dmy]/i.test(s) && !/^general$/i.test(s.trim());
 }
 
@@ -168,13 +171,14 @@ function serialToIso(serial, date1904) {
 
 export async function readXlsx(buffer) {
   const files = await unzip(buffer);
-  const get = (n) => (files[n] ? td.decode(files[n]) : "");
+  // some software names its tags <x:row>: the prefix says nothing, r:id apart
+  const get = (n) => (files[n] ? td.decode(files[n]).replace(/<(\/?)[A-Za-z][\w.-]*:(?=[A-Za-z])/g, "<$1") : "");
   const workbook = get("xl/workbook.xml");
   if (!workbook) throw new Error("not an .xlsx file");
   const date1904 = /<workbookPr[^>]*date1904="(1|true)"/.test(workbook);
   const rels = Object.fromEntries([...get("xl/_rels/workbook.xml.rels").matchAll(/<Relationship\b[^>]*>/g)]
     .map(([t]) => [attr(t, "Id"), attr(t, "Target")]));
-  const shared = [...get("xl/sharedStrings.xml").matchAll(/<si>([\s\S]*?)<\/si>/g)].map((m) => textOf(m[1]));
+  const shared = [...get("xl/sharedStrings.xml").matchAll(/<si\b[^>]*?(?:\/>|>([\s\S]*?)<\/si>)/g)].map((m) => textOf(m[1] || ""));
   const styles = get("xl/styles.xml");
   const custom = Object.fromEntries([...styles.matchAll(/<numFmt\b[^>]*>/g)]
     .map(([t]) => [Number(attr(t, "numFmtId")), attr(t, "formatCode") || ""]));
@@ -226,18 +230,25 @@ const escapeXml = (s) => String(s).replace(/[<>&"]/g, (c) => ({ "<": "&lt;", ">"
   .replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "");
 const columnName = (i) => { let s = ""; for (i += 1; i > 0; i = Math.floor((i - 1) / 26)) s = String.fromCharCode(65 + ((i - 1) % 26)) + s; return s; };
 
-// styles: 0 plain, 1 bold header with a light fill, 2 number with two decimals, 3 date
+// Cell styles, in the order of cellXfs below. The first four are chosen from the value when a cell names none.
+const STYLE = { plain: 0, head: 1, dec: 2, date: 3, pct: 4, p: 5, int: 6, eur: 7, title: 8, wrap: 9, inEur: 10, inPct: 11, signed: 12, bold: 13 };
 const STYLES = `<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="1"><numFmt numFmtId="164" formatCode="#,##0.00"/></numFmts><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="3"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF2F2F7"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="4"><xf/><xf fontId="1" fillId="2" applyFont="1" applyFill="1"/><xf numFmtId="164" applyNumberFormat="1"/><xf numFmtId="14" applyNumberFormat="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
+<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><numFmts count="5"><numFmt numFmtId="164" formatCode="#,##0.00"/><numFmt numFmtId="165" formatCode="0.0%"/><numFmt numFmtId="166" formatCode="0.000"/><numFmt numFmtId="167" formatCode="#,##0\\ &quot;€&quot;"/><numFmt numFmtId="168" formatCode="+0.0;\\-0.0;0.0"/></numFmts><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="16"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF2F2F7"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFFFF4C2"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="14"><xf/><xf fontId="1" fillId="2" applyFont="1" applyFill="1" applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="164" applyNumberFormat="1"/><xf numFmtId="14" applyNumberFormat="1"/><xf numFmtId="165" applyNumberFormat="1"/><xf numFmtId="166" applyNumberFormat="1"/><xf numFmtId="3" applyNumberFormat="1"/><xf numFmtId="167" applyNumberFormat="1"/><xf fontId="2" applyFont="1"/><xf applyAlignment="1"><alignment vertical="top" wrapText="1"/></xf><xf numFmtId="167" fillId="3" applyNumberFormat="1" applyFill="1"/><xf numFmtId="165" fillId="3" applyNumberFormat="1" applyFill="1"/><xf numFmtId="168" applyNumberFormat="1"/><xf fontId="1" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`;
 
 function sheetXml({ rows, widths = [], header = true }) {
   const isoDate = /^\d{4}-\d{2}-\d{2}$/;
   const cols = widths.length
     ? `<cols>${widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join("")}</cols>` : "";
-  const body = rows.map((row, r) => `<row r="${r + 1}">${row.map((v, c) => {
+  const body = rows.map((row, r) => `<row r="${r + 1}">${row.map((cell, c) => {
     const ref = `${columnName(c)}${r + 1}`;
+    const { v, s = null, f = null } = cell && typeof cell === "object" ? cell : { v: cell };
     if (v === null || v === undefined || v === "") return "";
     if (header && r === 0) return `<c r="${ref}" s="1" t="inlineStr"><is><t>${escapeXml(v)}</t></is></c>`;
+    if (s !== null || f !== null) {
+      const at = `<c r="${ref}" s="${STYLE[s] ?? 0}"`;
+      return typeof v === "number" ? `${at}>${f === null ? "" : `<f>${escapeXml(f)}</f>`}${Number.isFinite(v) ? `<v>${v}</v>` : ""}</c>`
+        : `${at} t="inlineStr"><is><t xml:space="preserve">${escapeXml(v)}</t></is></c>`;
+    }
     if (typeof v === "number" && Number.isFinite(v)) return `<c r="${ref}"${Number.isInteger(v) ? "" : ' s="2"'}><v>${v}</v></c>`;
     if (typeof v === "boolean") return `<c r="${ref}" t="b"><v>${v ? 1 : 0}</v></c>`;
     if (typeof v === "string" && isoDate.test(v)) {
