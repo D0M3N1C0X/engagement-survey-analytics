@@ -38,6 +38,9 @@ jobs:
       - name: Tests (standard library only)
         run: python3 -m unittest discover -s tests -v
 
+      - name: The shared modules are the originals
+        run: cd web && sha256sum --check --quiet ../tests/shared.sha256
+
       - name: The browser tool's engine gives Python's answers
         run: node tests/js/check_engine.mjs
 

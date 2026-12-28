@@ -32,7 +32,7 @@ assert.deepEqual([sheet.sheet, sheet.headers, sheet.rows.length], ["Staff", ["id
 assert.deepEqual([sheet.decimalComma, sheet.rows[1].salary], [true, 31000.5], "figures typed as text next to real numbers");
 await assert.rejects(read("staff.xlsx", Buffer.from("not a workbook")), "a file that is not a workbook is refused");
 
-const twice = parseCsv("id,comment,comment,\nW1,first,second,extra\n");
+const twice = parseCsv("id,comment,comment,\nW1,first,second,extra\n", undefined, { loose: true });
 assert.deepEqual(twice.rows, [{ id: "W1", comment: "first", "comment (2)": "second", "Column 4": "extra" }], "no column replaces another");
 const plain = parseCsv("name,team\nA,id\n", FIELDS);
 assert.deepEqual(plain.headers, ["name", "team"], "one known word in a cell does not make a header");

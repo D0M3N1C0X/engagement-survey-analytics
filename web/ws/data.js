@@ -8,7 +8,7 @@ const PERSONAL = /^(nome|cognome|name|surname|first_name|last_name|full_name|nom
 let A, allQuestions = false;
 
 function rolesFor(file) {
-  const { mapping: m } = matchColumns(file.headers, FIELDS), team = m.team_id || m.department || "";
+  const { mapping: m } = matchColumns(file.headers, FIELDS, undefined, { loose: true }), team = m.team_id || m.department || "";
   return { team, responded: m.responded || "", enps: m.enps || "", id: m.response_id || "" };
 }
 
@@ -31,7 +31,7 @@ function questions() {
 export async function load(kind, file, quiet) {
   const S = A.S, t = A.t;
   try {
-    const table = await readTable(file, { fields: KNOWN[kind] });
+    const table = await readTable(file, { fields: KNOWN[kind], loose: true });
     if (!table.rows.length) throw new Error(t("eEmpty"));
     const f = { name: file.name, headers: table.headers, rows: table.rows };
     if (!quiet && S.sample) { A.reset(); }
@@ -42,20 +42,20 @@ export async function load(kind, file, quiet) {
       Z[kind] = f;
       if (kind === "now") questions();
     } else if (kind === "quest") {
-      const { mapping, missing } = matchColumns(f.headers, QUESTION_FIELDS);
+      const { mapping, missing } = matchColumns(f.headers, QUESTION_FIELDS, undefined, { loose: true });
       if (missing.length) throw new Error(t("eQuest"));
       Z.quest = f.rows.map((r) => Object.fromEntries(Object.entries(mapping).map(([k, h]) => [k, r[h]])));
       Z.questName = f.name;
       Z.items = {}; Z.outcome = "";
       questions();
     } else if (kind === "talk") {
-      const { mapping } = matchColumns(f.headers, COMMENT_FIELDS);
+      const { mapping } = matchColumns(f.headers, COMMENT_FIELDS, undefined, { loose: true });
       // without a known name, the column with the longest texts
       const long = (h) => f.rows.reduce((s, r) => s + String(r[h] ?? "").length, 0);
       mapping.comment_text ||= [...f.headers].sort((a, b) => long(b) - long(a))[0];
       Z.talk = f; Z.roles.talk = mapping;
     } else {
-      const { mapping, missing } = matchColumns(f.headers, PLAN_FIELDS);
+      const { mapping, missing } = matchColumns(f.headers, PLAN_FIELDS, undefined, { loose: true });
       if (missing.length) throw new Error(t("ePlans"));
       const plans = readPlans(f.rows.map((r) => Object.fromEntries(Object.entries(mapping).map(([k, h]) => [k, r[h]]))), t("planOne"));
       if (!plans.length) throw new Error(t("ePlans"));

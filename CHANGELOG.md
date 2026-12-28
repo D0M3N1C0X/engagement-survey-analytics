@@ -5,6 +5,9 @@ that moves a published number says so here.
 
 ## [Unreleased]
 
+- **Files are read by the same code in every HR tool** ([design/](https://github.com/D0M3N1C0X/d0m3n1c0x.github.io/tree/main/design)): figures, dates, women and men, countries. CI
+  checks that the copy here is the original.
+- A CSV with a quotation mark never closed swallowed the rows after it; it is now refused, with the line. Empty shared texts in an Excel file shifted the ones after them.
 - **An estimated response rate** for files that hold only the people who answered, when another HR tool of the site keeps
   the staff list on the device. Only the number of people comes through, never the list.
 
